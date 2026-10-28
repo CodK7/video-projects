@@ -1,0 +1,17 @@
+{
+ "source": "x-avatar-400.jpg",
+ "size": [
+  400,
+  400
+ ],
+ "upscale": 4,
+ "palette": {
+  "white": "#ffffff",
+  "gold": "#dbca7b",
+  "brown": "#865f56"
+ },
+ "fills": [
+  "#865F56",
+  "#DBCA7B"
+ ]
+}

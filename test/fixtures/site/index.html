@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fixture Co — capture test page</title>
+<meta name="description" content="Local test page for tools/capture.mjs (no real brand).">
+<meta property="og:site_name" content="Fixture Co">
+<meta property="og:image" content="/img/share.png">
+<meta name="twitter:image" content="/img/share.png">
+<meta name="theme-color" content="#e4002b">
+<link rel="apple-touch-icon" sizes="180x180" href="/img/icon-180.png">
+<style>
+  :root { --brand-red: #e4002b; --brand-ink: #1d2b53; }
+  body { margin: 0; font: 18px/1.5 Georgia, serif; color: var(--brand-ink); background: #fbf7f0; }
+  header { position: sticky; top: 0; height: 72px; display: flex; align-items: center; gap: 32px; padding: 0 40px; background: #fff; z-index: 5; }
+  header a.home { color: var(--brand-red); display: block; }
+  nav a { color: var(--brand-ink); margin-right: 20px; font: 600 15px Arial, sans-serif; }
+  section { min-height: 760px; padding: 80px 40px; box-sizing: border-box; }
+  .hero { background: url("/img/hero.jpg") center / cover; color: #fff; }
+  .hero h1 { font: 700 88px/1 Arial, sans-serif; margin: 0; }
+  .btn { background: var(--brand-red); color: #fff; border: 0; padding: 14px 28px; font: 600 16px Arial, sans-serif; }
+  .grid img { width: 300px; margin-right: 16px; }
+  footer { background: var(--brand-ink); color: #fff; padding: 60px 40px; min-height: 240px; }
+  #consent { position: fixed; left: 24px; right: 24px; bottom: 24px; background: #222; color: #fff; padding: 20px; z-index: 9; }
+</style>
+</head>
+<body>
+  <header>
+    <a class="home" href="/" aria-label="Fixture Co home">
+      <svg class="logo" viewBox="0 0 120 32" width="120" height="32"><rect width="32" height="32" rx="6" fill="currentColor"/><text x="40" y="23" font-family="Arial" font-weight="700" font-size="20" fill="#1d2b53">FIXT</text></svg>
+    </a>
+    <nav><a href="#a">Product</a><a href="#b">Stories</a><a href="#c">About</a></nav>
+  </header>
+  <section class="hero"><h1>Capture fixture</h1><p>Hero with a CSS background image.</p><button class="btn">Get started</button></section>
+  <section id="a" class="grid">
+    <h2>Responsive images</h2>
+    <img src="/img/photo-300x200.jpg" srcset="/img/photo-300x200.jpg 300w, /img/photo-768x512.jpg 768w" sizes="300px" alt="WordPress style">
+    <img src="/img/product_400x.png" alt="Shopify style">
+    <img src="/img/card.jpg?w=320&q=60" alt="query resize">
+  </section>
+  <section id="b">
+    <h2>Video</h2>
+    <video src="/media/clip.mp4" poster="/img/poster.jpg" muted playsinline width="640" height="360"></video>
+  </section>
+  <section id="c" style="margin-top: 1200px">
+    <h2>Lazy loaded below the fold</h2>
+    <img class="lazy" data-src="/img/lazy.jpg" alt="lazy" width="700">
+  </section>
+  <footer>Fixture Co footer</footer>
+  <div id="consent">We use cookies. <button>Accept all</button> <button onclick="document.getElementById('consent').remove()">Reject all</button></div>
+  <script>
+    const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.src = e.target.dataset.src; io.unobserve(e.target); } }));
+    document.querySelectorAll('img.lazy').forEach((i) => io.observe(i));
+  </script>
+</body>
+</html>

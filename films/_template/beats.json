@@ -1,0 +1,86 @@
+{
+ "version": 1,
+ "audio": "audio.wav",
+ "source": "synth",
+ "duration": 3.0,
+ "sampleRate": 48000,
+ "bpm": 120.0,
+ "bpmNominal": 120,
+ "beatsPerBar": 4,
+ "beats": [
+  0.0,
+  0.4995,
+  0.9995,
+  1.4995,
+  1.9995,
+  2.4995
+ ],
+ "downbeats": [
+  0.0,
+  1.9995
+ ],
+ "estimated": [],
+ "sfx": [
+  {
+   "type": "whoosh",
+   "beat": 1,
+   "offset": -0.21,
+   "length": 0.5,
+   "t": 0.2895
+  },
+  {
+   "type": "hit",
+   "beat": 1,
+   "t": 0.4995
+  },
+  {
+   "type": "click",
+   "beat": 2,
+   "t": 0.9995
+  },
+  {
+   "type": "type",
+   "beat": 2,
+   "offset": 0.06,
+   "count": 10,
+   "interval": 0.08,
+   "t": 1.0595
+  },
+  {
+   "type": "pop",
+   "beat": 3,
+   "t": 1.4995
+  },
+  {
+   "type": "impact",
+   "beat": 4,
+   "t": 1.9995
+  },
+  {
+   "type": "tick",
+   "beat": 5,
+   "t": 2.4995
+  }
+ ],
+ "loudness": {
+  "integratedLUFS": -14.0,
+  "truePeakDBTP": -1.0,
+  "target": -14.0,
+  "gainDB": -7.12
+ },
+ "measured": {
+  "librosa": "1.0.0",
+  "trackerBpm": 119.68,
+  "trackerBeats": [
+   0.032,
+   0.512,
+   1.0133,
+   1.5147,
+   2.0107,
+   2.512
+  ],
+  "method": "synth grid: each beat = librosa onset (+/-60 ms) refined to its attack sample (>1.5 kHz envelope); trackerBeats = librosa.beat.beat_track for reference",
+  "maxDriftMs": 0.5,
+  "trackerAgreement": 1.0
+ }
+}

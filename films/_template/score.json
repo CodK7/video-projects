@@ -1,0 +1,29 @@
+{
+  "duration": 3,
+  "bpm": 120,
+  "seed": 11,
+  "key": "D",
+  "scale": "minor",
+  "chords": [1, 6],
+  "sections": [
+    {
+      "bar": 0,
+      "kick": "x...x...x...x...",
+      "clap": "....x.......x...",
+      "hat":  "..x...x...x...x.",
+      "bass": "x..x..x...x..x..",
+      "arp":  "x.xx.x.xx.x.x.x.",
+      "pad": true
+    }
+  ],
+  "mix": { "arp": -14 },
+  "sfx": [
+    { "type": "whoosh", "beat": 1, "offset": -0.21, "length": 0.5 },
+    { "type": "hit", "beat": 1 },
+    { "type": "click", "beat": 2 },
+    { "type": "type", "beat": 2, "offset": 0.06, "count": 10, "interval": 0.08 },
+    { "type": "pop", "beat": 3 },
+    { "type": "impact", "beat": 4 },
+    { "type": "tick", "beat": 5 }
+  ]
+}
