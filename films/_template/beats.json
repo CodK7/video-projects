@@ -63,8 +63,8 @@
   }
  ],
  "loudness": {
-  "integratedLUFS": -14.0,
-  "truePeakDBTP": -1.0,
+  "integratedLUFS": -14.02,
+  "truePeakDBTP": -1.5,
   "target": -14.0,
   "gainDB": -7.12
  },
