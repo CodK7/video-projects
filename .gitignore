@@ -27,3 +27,12 @@ assets/*/*
 # never commit login sessions or keys
 *cookies*.txt
 .env
+
+# film research (regenerable from the captured reels): cut clips, cleaned clips, sheets, grids, OCR crops.
+# The scripts, notes, labels, candidates, per-reel data and before/after comparisons stay tracked.
+films/*/media/
+films/*/research/sheets/
+films/*/research/text/
+films/*/research/shots/*.jpg
+films/*/research/shots/thumbs/
+films/*/research/*.log

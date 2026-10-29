@@ -159,6 +159,9 @@ export async function openFilmPage(ctx, url) {
       tree = await Promise.race([got, new Promise((r) => setTimeout(() => r([]), 3000))]);
       const reasons = new Set();
       for (const l of tree) {
+        // A layer that fills the viewport at 0,0 untransformed (the DOM above a <canvas>, squashed into one "Overlap"
+        // layer) has no edge inside the frame, so it composites the same in any order (ratio-v2: 2970 frames, 4 vs 3 workers).
+        if (l.offsetX === 0 && l.offsetY === 0 && l.width === vp.width && l.height === vp.height && !l.transform) continue;
         try {
           const { compositingReasonIds: ids = [] } = await cdp.send('LayerTree.compositingReasons', { layerId: l.layerId });
           for (const id of ids) if (!BENIGN_LAYER_REASONS.has(id)) reasons.add(id);

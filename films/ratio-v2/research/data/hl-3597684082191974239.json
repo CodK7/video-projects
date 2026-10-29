@@ -1,0 +1,179 @@
+{
+ "id": "hl-3597684082191974239",
+ "file": "C:/Users/Almoayad/OneDrive/Desktop/Video Projects/ratio video tast/assets/ratio/ig-highlights/18036316100281418/3597684082191974239.mp4",
+ "group": "story",
+ "source": "https://www.instagram.com/stories/highlights/18036316100281418/",
+ "takenAt": "2025-03-27T17:43:02.000Z",
+ "meta": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30.0,
+  "fps_str": "30/1",
+  "duration": 2.833,
+  "codec": "h264",
+  "audio": true
+ },
+ "n_shots": 1,
+ "shot_len": {
+  "mean": 2.83,
+  "median": 2.83,
+  "min": 2.83,
+  "max": 2.83
+ },
+ "shots": [
+  {
+   "i": 0,
+   "t0": 0.0,
+   "t1": 2.833,
+   "dur": 2.833,
+   "camera": {
+    "class": "move",
+    "speed": 3.79,
+    "jitter": 0.249,
+    "zoom": 1.41,
+    "consistency": 0.87,
+    "tracked": 1.0
+   },
+   "colour": {
+    "brightness": 38.5,
+    "contrast": 48.3,
+    "saturation": 55.6,
+    "warmth": 16.5
+   },
+   "sharpness": 479.6
+  }
+ ],
+ "transitions": [],
+ "text": {
+  "overlay_s": 3.0,
+  "overlay_or_static_s": 3.0,
+  "tracks": [
+   {
+    "t0": 0.0,
+    "t1": 3.0,
+    "box": [
+     0.8389,
+     0.0259,
+     0.9596,
+     0.0771
+    ],
+    "height_px1920": 98.3,
+    "kind": "overlay",
+    "drift": 0.001,
+    "cam_speed": 3.79,
+    "text": "ra",
+    "conf": 0.63
+   },
+   {
+    "t0": 0.0,
+    "t1": 3.0,
+    "box": [
+     0.8444,
+     0.0552,
+     0.9556,
+     0.0958
+    ],
+    "height_px1920": 78.0,
+    "kind": "overlay",
+    "drift": 0.0,
+    "cam_speed": 3.79,
+    "text": "tio",
+    "conf": 0.65
+   },
+   {
+    "t0": 0.0,
+    "t1": 3.0,
+    "box": [
+     0.8407,
+     0.8731,
+     0.9022,
+     0.9042
+    ],
+    "height_px1920": 59.7,
+    "kind": "noise",
+    "drift": 0.0031,
+    "cam_speed": 3.79,
+    "text": "+",
+    "conf": 0.22
+   },
+   {
+    "t0": 0.0,
+    "t1": 3.0,
+    "box": [
+     0.8537,
+     0.95,
+     0.8907,
+     0.9844
+    ],
+    "height_px1920": 66.0,
+    "kind": "noise",
+    "drift": 0.0,
+    "cam_speed": 3.79,
+    "text": "",
+    "conf": 0.0
+   }
+  ]
+ },
+ "palette": [
+  {
+   "hex": "#060306",
+   "share": 0.476
+  },
+  {
+   "hex": "#221712",
+   "share": 0.195
+  },
+  {
+   "hex": "#886150",
+   "share": 0.134
+  },
+  {
+   "hex": "#3a2f28",
+   "share": 0.098
+  },
+  {
+   "hex": "#585145",
+   "share": 0.055
+  },
+  {
+   "hex": "#cfc188",
+   "share": 0.041
+  }
+ ],
+ "colour": {
+  "brightness": 38.5,
+  "contrast": 48.3,
+  "saturation": 55.6,
+  "warmth": 16.5
+ },
+ "audio": {
+  "key": "F# minor",
+  "key_corr": 0.44,
+  "silent": false,
+  "bpm": 137.7,
+  "bpm_ac": 134.5,
+  "tempo_agree": true,
+  "beats": [
+   0.064,
+   0.604,
+   1.004,
+   1.422,
+   1.863,
+   2.276
+  ],
+  "percussive": 0.317,
+  "centroid_hz": 1302,
+  "onset_rate": 7.06,
+  "dyn_range_db": 8.0,
+  "pulse_clarity": 0.097
+ },
+ "beat_sync": null,
+ "first2s": {
+  "cuts": 0,
+  "shots": 1,
+  "camera": [
+   "move"
+  ],
+  "overlay_text": true
+ }
+}

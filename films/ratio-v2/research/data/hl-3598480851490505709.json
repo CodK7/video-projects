@@ -1,0 +1,145 @@
+{
+ "id": "hl-3598480851490505709",
+ "file": "C:/Users/Almoayad/OneDrive/Desktop/Video Projects/ratio video tast/assets/ratio/ig-highlights/18036316100281418/3598480851490505709.mp4",
+ "group": "story",
+ "source": "https://www.instagram.com/stories/highlights/18036316100281418/",
+ "takenAt": "2025-03-28T20:06:05.000Z",
+ "meta": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30.0,
+  "fps_str": "30/1",
+  "duration": 5.0,
+  "codec": "h264",
+  "audio": false
+ },
+ "n_shots": 1,
+ "shot_len": {
+  "mean": 5.0,
+  "median": 5.0,
+  "min": 5.0,
+  "max": 5.0
+ },
+ "shots": [
+  {
+   "i": 0,
+   "t0": 0.0,
+   "t1": 5.0,
+   "dur": 5.0,
+   "camera": {
+    "class": "static",
+    "speed": 0.08,
+    "jitter": 0.005,
+    "zoom": -0.02,
+    "consistency": 0.07,
+    "tracked": 1.0
+   },
+   "colour": {
+    "brightness": 97.9,
+    "contrast": 57.3,
+    "saturation": 37.1,
+    "warmth": 34.3
+   },
+   "sharpness": 1628.1
+  }
+ ],
+ "transitions": [],
+ "text": {
+  "overlay_s": 0.0,
+  "overlay_or_static_s": 5.0,
+  "tracks": [
+   {
+    "t0": 0.0,
+    "t1": 5.0,
+    "box": [
+     0.8296,
+     0.0354,
+     0.9667,
+     0.1156
+    ],
+    "height_px1920": 154.0,
+    "kind": "noise",
+    "drift": 0.0,
+    "cam_speed": 0.08,
+    "text": "",
+    "conf": 0.0
+   },
+   {
+    "t0": 0.0,
+    "t1": 5.0,
+    "box": [
+     0.0019,
+     0.724,
+     0.2185,
+     0.7677
+    ],
+    "height_px1920": 84.0,
+    "kind": "static?",
+    "drift": 0.0,
+    "cam_speed": 0.08,
+    "text": "'t Miss",
+    "conf": 0.8
+   },
+   {
+    "t0": 0.0,
+    "t1": 5.0,
+    "box": [
+     0.8457,
+     0.8815,
+     0.8963,
+     0.9083
+    ],
+    "height_px1920": 51.6,
+    "kind": "noise",
+    "drift": 0.001,
+    "cam_speed": 0.08,
+    "text": "+",
+    "conf": 0.08
+   }
+  ]
+ },
+ "palette": [
+  {
+   "hex": "#836a5d",
+   "share": 0.276
+  },
+  {
+   "hex": "#1b1a1f",
+   "share": 0.248
+  },
+  {
+   "hex": "#4d4645",
+   "share": 0.183
+  },
+  {
+   "hex": "#c0b79c",
+   "share": 0.17
+  },
+  {
+   "hex": "#e0a830",
+   "share": 0.063
+  },
+  {
+   "hex": "#7e5811",
+   "share": 0.06
+  }
+ ],
+ "colour": {
+  "brightness": 97.9,
+  "contrast": 57.3,
+  "saturation": 37.1,
+  "warmth": 34.3
+ },
+ "audio": {
+  "silent": true
+ },
+ "beat_sync": null,
+ "first2s": {
+  "cuts": 0,
+  "shots": 1,
+  "camera": [
+   "static"
+  ],
+  "overlay_text": false
+ }
+}

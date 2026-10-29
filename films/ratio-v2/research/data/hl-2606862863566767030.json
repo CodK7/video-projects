@@ -1,0 +1,385 @@
+{
+ "id": "hl-2606862863566767030",
+ "file": "C:/Users/Almoayad/OneDrive/Desktop/Video Projects/ratio video tast/assets/ratio/ig-highlights/17875065035386958/2606862863566767030.mp4",
+ "group": "story",
+ "source": "https://www.instagram.com/stories/highlights/17875065035386958/",
+ "takenAt": "2021-06-29T15:58:09.000Z",
+ "meta": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30.0,
+  "fps_str": "30/1",
+  "duration": 3.0,
+  "codec": "h264",
+  "audio": false
+ },
+ "n_shots": 1,
+ "shot_len": {
+  "mean": 3.0,
+  "median": 3.0,
+  "min": 3.0,
+  "max": 3.0
+ },
+ "shots": [
+  {
+   "i": 0,
+   "t0": 0.0,
+   "t1": 3.0,
+   "dur": 3.0,
+   "camera": {
+    "class": "static",
+    "speed": 0.42,
+    "jitter": 0.056,
+    "zoom": -0.08,
+    "consistency": 0.28,
+    "tracked": 1.0
+   },
+   "colour": {
+    "brightness": 131.7,
+    "contrast": 62.7,
+    "saturation": 27.5,
+    "warmth": 32.2
+   },
+   "sharpness": 1033.2
+  }
+ ],
+ "transitions": [],
+ "text": {
+  "overlay_s": 3.0,
+  "overlay_or_static_s": 3.0,
+  "tracks": [
+   {
+    "t0": 0.0,
+    "t1": 0.5,
+    "box": [
+     0.5667,
+     0.6208,
+     0.637,
+     0.6656
+    ],
+    "height_px1920": 86.0,
+    "kind": "noise",
+    "drift": 0.0,
+    "cam_speed": 0.66,
+    "text": "福",
+    "conf": 0.14
+   },
+   {
+    "t0": 0.0,
+    "t1": 0.5,
+    "box": [
+     0.4667,
+     0.7052,
+     0.6426,
+     0.7469
+    ],
+    "height_px1920": 80.0,
+    "kind": "scene",
+    "drift": 0.0,
+    "cam_speed": 0.66,
+    "text": "Inspiratio",
+    "conf": 0.79
+   },
+   {
+    "t0": 0.0,
+    "t1": 1.0,
+    "box": [
+     0.475,
+     0.7599,
+     0.5991,
+     0.7812
+    ],
+    "height_px1920": 41.0,
+    "kind": "overlay",
+    "drift": 0.0204,
+    "cam_speed": 0.7,
+    "text": "Ratio ice Fur",
+    "conf": 0.68
+   },
+   {
+    "t0": 0.0,
+    "t1": 1.5,
+    "box": [
+     0.4883,
+     0.7028,
+     0.592,
+     0.7299
+    ],
+    "height_px1920": 52.0,
+    "kind": "overlay",
+    "drift": 0.0222,
+    "cam_speed": 0.6,
+    "text": "Inspira",
+    "conf": 0.77
+   },
+   {
+    "t0": 0.0,
+    "t1": 2.0,
+    "box": [
+     0.4903,
+     0.6716,
+     0.6185,
+     0.7068
+    ],
+    "height_px1920": 67.5,
+    "kind": "overlay",
+    "drift": 0.0167,
+    "cam_speed": 0.57,
+    "text": "Expand",
+    "conf": 0.8
+   },
+   {
+    "t0": 0.5,
+    "t1": 2.0,
+    "box": [
+     0.5272,
+     0.4639,
+     0.6846,
+     0.492
+    ],
+    "height_px1920": 54.0,
+    "kind": "overlay",
+    "drift": 0.013,
+    "cam_speed": 0.53,
+    "text": "SISSANI",
+    "conf": 0.69
+   },
+   {
+    "t0": 1.0,
+    "t1": 2.0,
+    "box": [
+     0.4833,
+     0.6911,
+     0.5769,
+     0.7188
+    ],
+    "height_px1920": 53.0,
+    "kind": "overlay",
+    "drift": 0.0052,
+    "cam_speed": 0.44,
+    "text": "Inspi",
+    "conf": 0.72
+   },
+   {
+    "t0": 1.0,
+    "t1": 2.0,
+    "box": [
+     0.4852,
+     0.7313,
+     0.5611,
+     0.7531
+    ],
+    "height_px1920": 42.0,
+    "kind": "overlay",
+    "drift": 0.0146,
+    "cam_speed": 0.44,
+    "text": "Rorio ice",
+    "conf": 0.46
+   },
+   {
+    "t0": 0.0,
+    "t1": 3.0,
+    "box": [
+     0.2426,
+     0.1521,
+     0.4299,
+     0.1714
+    ],
+    "height_px1920": 37.0,
+    "kind": "static?",
+    "drift": 0.0042,
+    "cam_speed": 0.42,
+    "text": "alshima228",
+    "conf": 0.86
+   },
+   {
+    "t0": 0.0,
+    "t1": 3.0,
+    "box": [
+     0.55,
+     0.7778,
+     0.85,
+     0.7991
+    ],
+    "height_px1920": 41.0,
+    "kind": "static?",
+    "drift": 0.0031,
+    "cam_speed": 0.42,
+    "text": "ClyiHialls",
+    "conf": 0.44
+   },
+   {
+    "t0": 0.0,
+    "t1": 3.0,
+    "box": [
+     0.6136,
+     0.7984,
+     0.7623,
+     0.8191
+    ],
+    "height_px1920": 39.7,
+    "kind": "static?",
+    "drift": 0.0031,
+    "cam_speed": 0.42,
+    "text": "@ratio_om",
+    "conf": 0.86
+   },
+   {
+    "t0": 0.0,
+    "t1": 3.0,
+    "box": [
+     0.3278,
+     0.9677,
+     0.6648,
+     0.9927
+    ],
+    "height_px1920": 48.0,
+    "kind": "static?",
+    "drift": 0.0,
+    "cam_speed": 0.42,
+    "text": "Muscat, Qurum",
+    "conf": 0.86
+   },
+   {
+    "t0": 1.5,
+    "t1": 2.5,
+    "box": [
+     0.5139,
+     0.6469,
+     0.6056,
+     0.6828
+    ],
+    "height_px1920": 69.0,
+    "kind": "overlay",
+    "drift": 0.0185,
+    "cam_speed": 0.38,
+    "text": "Expan",
+    "conf": 0.58
+   },
+   {
+    "t0": 2.0,
+    "t1": 3.0,
+    "box": [
+     0.5472,
+     0.6672,
+     0.6019,
+     0.6911
+    ],
+    "height_px1920": 46.0,
+    "kind": "overlay",
+    "drift": 0.0062,
+    "cam_speed": 0.34,
+    "text": "You",
+    "conf": 0.63
+   },
+   {
+    "t0": 2.0,
+    "t1": 2.5,
+    "box": [
+     0.5315,
+     0.6875,
+     0.5981,
+     0.7146
+    ],
+    "height_px1920": 52.0,
+    "kind": "scene",
+    "drift": 0.0,
+    "cam_speed": 0.42,
+    "text": "Insp",
+    "conf": 0.72
+   },
+   {
+    "t0": 2.0,
+    "t1": 3.0,
+    "box": [
+     0.4657,
+     0.9099,
+     0.5352,
+     0.9469
+    ],
+    "height_px1920": 71.0,
+    "kind": "overlay",
+    "drift": 0.001,
+    "cam_speed": 0.34,
+    "text": "tio",
+    "conf": 0.73
+   },
+   {
+    "t0": 2.5,
+    "t1": 3.0,
+    "box": [
+     0.587,
+     0.4729,
+     0.6667,
+     0.4906
+    ],
+    "height_px1920": 34.0,
+    "kind": "scene",
+    "drift": 0.0,
+    "cam_speed": 0.28,
+    "text": "SAN",
+    "conf": 0.69
+   },
+   {
+    "t0": 2.5,
+    "t1": 3.0,
+    "box": [
+     0.5537,
+     0.6802,
+     0.6019,
+     0.7042
+    ],
+    "height_px1920": 46.0,
+    "kind": "scene",
+    "drift": 0.0,
+    "cam_speed": 0.28,
+    "text": "Yo",
+    "conf": 0.63
+   }
+  ]
+ },
+ "palette": [
+  {
+   "hex": "#989e7e",
+   "share": 0.345
+  },
+  {
+   "hex": "#d5c877",
+   "share": 0.219
+  },
+  {
+   "hex": "#3d4043",
+   "share": 0.151
+  },
+  {
+   "hex": "#111314",
+   "share": 0.116
+  },
+  {
+   "hex": "#71655a",
+   "share": 0.109
+  },
+  {
+   "hex": "#d9d1c8",
+   "share": 0.06
+  }
+ ],
+ "colour": {
+  "brightness": 131.7,
+  "contrast": 62.7,
+  "saturation": 27.5,
+  "warmth": 32.2
+ },
+ "audio": {
+  "silent": true
+ },
+ "beat_sync": null,
+ "first2s": {
+  "cuts": 0,
+  "shots": 1,
+  "camera": [
+   "static"
+  ],
+  "overlay_text": true
+ }
+}

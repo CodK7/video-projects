@@ -1,0 +1,151 @@
+{
+ "id": "DdCDXBtovOO",
+ "file": "C:/Users/Almoayad/OneDrive/Desktop/Video Projects/ratio video tast/assets/ratio/ig-reels/social/Instagram\\30518805107\\DdCDXBtovOO.mp4",
+ "group": "reel-own",
+ "source": "https://www.instagram.com/reel/DdCDXBtovOO/",
+ "uploader_id": "30518805107",
+ "title": "Video by ratio_om",
+ "meta": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 25.0,
+  "fps_str": "25/1",
+  "duration": 6.52,
+  "codec": "vp9",
+  "audio": true
+ },
+ "n_shots": 1,
+ "shot_len": {
+  "mean": 6.52,
+  "median": 6.52,
+  "min": 6.52,
+  "max": 6.52
+ },
+ "shots": [
+  {
+   "i": 0,
+   "t0": 0.0,
+   "t1": 6.52,
+   "dur": 6.52,
+   "camera": {
+    "class": "move",
+    "speed": 3.36,
+    "jitter": 0.142,
+    "zoom": 0.47,
+    "consistency": 0.95,
+    "tracked": 1.0
+   },
+   "colour": {
+    "brightness": 58.4,
+    "contrast": 48.7,
+    "saturation": 67.8,
+    "warmth": 68.6
+   },
+   "sharpness": 238.0
+  }
+ ],
+ "transitions": [],
+ "text": {
+  "overlay_s": 6.72,
+  "overlay_or_static_s": 6.72,
+  "tracks": [
+   {
+    "t0": 0.0,
+    "t1": 6.72,
+    "box": [
+     0.1655,
+     0.79,
+     0.2644,
+     0.8142
+    ],
+    "height_px1920": 46.6,
+    "kind": "overlay",
+    "drift": 0.0042,
+    "cam_speed": 3.36,
+    "text": "Ratio",
+    "conf": 0.82
+   },
+   {
+    "t0": 0.0,
+    "t1": 6.72,
+    "box": [
+     0.7242,
+     0.7909,
+     0.837,
+     0.8159
+    ],
+    "height_px1920": 48.0,
+    "kind": "overlay",
+    "drift": 0.0021,
+    "cam_speed": 3.36,
+    "text": "Bakery",
+    "conf": 0.8
+   }
+  ]
+ },
+ "palette": [
+  {
+   "hex": "#1d0f1c",
+   "share": 0.373
+  },
+  {
+   "hex": "#421d1e",
+   "share": 0.241
+  },
+  {
+   "hex": "#76331c",
+   "share": 0.144
+  },
+  {
+   "hex": "#b75a10",
+   "share": 0.115
+  },
+  {
+   "hex": "#e7920f",
+   "share": 0.114
+  },
+  {
+   "hex": "#f8cc77",
+   "share": 0.012
+  }
+ ],
+ "colour": {
+  "brightness": 58.4,
+  "contrast": 48.7,
+  "saturation": 67.8,
+  "warmth": 68.6
+ },
+ "audio": {
+  "key": "F minor",
+  "key_corr": 0.76,
+  "silent": false,
+  "bpm": 84.6,
+  "bpm_ac": 83.8,
+  "tempo_agree": true,
+  "beats": [
+   0.279,
+   1.01,
+   1.701,
+   2.438,
+   3.152,
+   3.86,
+   4.592,
+   5.3,
+   5.898
+  ],
+  "percussive": 0.033,
+  "centroid_hz": 1007,
+  "onset_rate": 4.91,
+  "dyn_range_db": 8.3,
+  "pulse_clarity": 0.382
+ },
+ "beat_sync": null,
+ "first2s": {
+  "cuts": 0,
+  "shots": 1,
+  "camera": [
+   "move"
+  ],
+  "overlay_text": true
+ }
+}
