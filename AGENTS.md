@@ -75,6 +75,7 @@
 - Supersampled delivery for a 1080×1920 film at 60 fps: frames at 2160×3840, the 1080 file from the same frames in the same pass:
   `node render.mjs films/<film> out/<film>-4k60.mp4 --width 2160 --height 3840 --fps 60 --also out/<film>-1080p60.mp4 --preset veryslow --crf 12 --profile high --x264-params aq-mode=3:deblock=-1,-1:keyint=120:min-keyint=60:ref=4 --strict`
   (`ref=4` keeps the 4K file at H.264 level 5.2 and the 1080 file at 4.2; veryslow's default 16 reference frames push them to 6.0 and 5.1, above what many phone decoders accept. Downscale flags `lanczos+accurate_rnd+full_chroma_int`). Acceptance: ffprobe 60/1, both sizes, yuv420p, bt709. The 1080 file vs the raw 2x frames run through the same downscale must give PSNR ≥ 45 dB and SSIM ≥ 0.99 (≥ 12 frames, motion included). Zoomed 300% on the smallest text and the logo: no colour fringes, no blocks, smooth edges.
+- The 4K file is only the supersampling source: the user keeps the 1080 file alone. After the acceptance checks pass, send the 4K file to the Recycle Bin; never deliver it or copy it to `out/old/`.
 - UI text is Bold and never under 52 px at a 1080-wide design (Reels on a phone shows it at about a third of that).
 - Reels safe area (1080×1920 design): keep text above y ≈ 1520 (caption, username and audio line sit below it), and in the y 1080–1720 band keep x ≈ 940 and beyond clear (the action buttons).
 
