@@ -1,0 +1,38 @@
+# dependencies
+node_modules/
+__pycache__/
+*.pyc
+
+# renders and review output (regenerable)
+out/
+*.partial.mp4
+films/*/review/
+films/*/stems/
+
+# smoke test output (the fixture site and the scripts stay tracked)
+test/smoke*.mp4
+test/smoke*.json
+test/smoke-*.wav
+test/smoke-*.png
+test/smoke-report.md
+test/capture-fixture/
+
+# captured brand media is regenerable with tools/capture.mjs; keep logos, fonts and manifests
+assets/*/*
+!assets/*/logo.svg
+!assets/*/logo-src/
+!assets/*/fonts/
+!assets/*/manifest.json
+
+# never commit login sessions or keys
+*cookies*.txt
+.env
+
+# film research (regenerable from the captured reels): cut clips, cleaned clips, sheets, grids, OCR crops.
+# The scripts, notes, labels, candidates, per-reel data and before/after comparisons stay tracked.
+films/*/media/
+films/*/research/sheets/
+films/*/research/text/
+films/*/research/shots/*.jpg
+films/*/research/shots/thumbs/
+films/*/research/*.log

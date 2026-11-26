@@ -1,0 +1,601 @@
+{
+ "segments": [
+  {
+   "shot": "DX4ec0HNi6b-s13",
+   "from": 0,
+   "to": 2,
+   "trans": "cut",
+   "tags": [
+    "coffee",
+    "drink"
+   ],
+   "speed": 1.0,
+   "in": 0.0
+  },
+  {
+   "shot": "DNlCuXtIxY_-s20",
+   "from": 2,
+   "to": 3,
+   "trans": "cut",
+   "tags": [
+    "friends",
+    "crowd"
+   ],
+   "speed": 0.95,
+   "in": 0.002
+  },
+  {
+   "shot": "DFrs5oPqztF-s03",
+   "from": 3,
+   "to": 4,
+   "trans": "cut",
+   "tags": [
+    "art"
+   ],
+   "speed": 1.0,
+   "in": 0.096,
+   "move": {
+    "s": [
+     1.0,
+     1.08
+    ]
+   }
+  },
+  {
+   "shot": "DQmbLqxDL4l-s23",
+   "from": 4,
+   "to": 5,
+   "trans": "zoom",
+   "tags": [
+    "place",
+    "sign"
+   ],
+   "speed": 1.0,
+   "in": 0.058
+  },
+  {
+   "shot": "DUabB7piAXt-s04",
+   "from": 5,
+   "to": 8,
+   "trans": "cut",
+   "tags": [
+    "place",
+    "people",
+    "art",
+    "food"
+   ],
+   "speed": 1.0,
+   "in": 0.317
+  },
+  {
+   "shot": "C7JHG5kqsGG-s07",
+   "from": 8,
+   "to": 10,
+   "trans": "whip",
+   "tags": [
+    "coffee",
+    "drink"
+   ],
+   "speed": 1.0,
+   "in": 0.19,
+   "move": {
+    "s": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "shot": "DYWwUg1oHgs-s04",
+   "from": 10,
+   "to": 12,
+   "trans": "cut",
+   "tags": [
+    "coffee"
+   ],
+   "speed": 0.96,
+   "in": 0.0
+  },
+  {
+   "shot": "Dd8UtZ9uykX-s08",
+   "from": 12,
+   "to": 14,
+   "trans": "cut",
+   "tags": [
+    "coffee"
+   ],
+   "speed": 0.94,
+   "in": 0.002
+  },
+  {
+   "shot": "DQUEdU3iKBb-s10",
+   "from": 14,
+   "to": 16,
+   "trans": "zoom",
+   "tags": [
+    "coffee",
+    "barista"
+   ],
+   "speed": 0.52,
+   "in": 0.013
+  },
+  {
+   "shot": "DUabB7piAXt-s13",
+   "from": 16,
+   "to": 18,
+   "trans": "cut",
+   "tags": [
+    "barista",
+    "people"
+   ],
+   "speed": 1.0,
+   "in": 0.0,
+   "move": {
+    "s": [
+     1.04,
+     1.0
+    ]
+   }
+  },
+  {
+   "shot": "DS4Mz1biOT9-s05",
+   "from": 18,
+   "to": 21,
+   "trans": "cut",
+   "tags": [
+    "coffee"
+   ],
+   "speed": 1.0,
+   "in": 0.146
+  },
+  {
+   "shot": "DTKS0BACGd3-s08",
+   "from": 21,
+   "to": 23,
+   "trans": "flash",
+   "tags": [
+    "food"
+   ],
+   "speed": 1.0,
+   "in": 0.323
+  },
+  {
+   "shot": "DVWIo7eiMz5-s05",
+   "from": 23,
+   "to": 25,
+   "trans": "cut",
+   "tags": [
+    "barista",
+    "people",
+    "place"
+   ],
+   "speed": 0.87,
+   "in": 0.003
+  },
+  {
+   "shot": "DLAqtfNojx3-s15",
+   "from": 25,
+   "to": 28,
+   "trans": "cut",
+   "tags": [
+    "drink"
+   ],
+   "speed": 1.0,
+   "in": 0.148
+  },
+  {
+   "shot": "post-Da0d8EXDLnE-02",
+   "from": 28,
+   "to": 30,
+   "trans": "card",
+   "tags": [
+    "friends"
+   ],
+   "move": {
+    "s": [
+     1.0,
+     1.1
+    ],
+    "x": [
+     20,
+     -20
+    ]
+   }
+  },
+  {
+   "shot": "C9sSwl6qJKZ-s23",
+   "from": 30,
+   "to": 32,
+   "trans": "cut",
+   "tags": [
+    "friends"
+   ],
+   "speed": 1.0,
+   "in": 0.104,
+   "move": {
+    "s": [
+     1.0,
+     1.05
+    ]
+   }
+  },
+  {
+   "shot": "DQUEdU3iKBb-s23",
+   "from": 32,
+   "to": 34,
+   "trans": "cut",
+   "tags": [
+    "friends",
+    "art"
+   ],
+   "speed": 0.78,
+   "in": 0.003,
+   "move": {
+    "s": [
+     1.0,
+     1.07
+    ]
+   }
+  },
+  {
+   "shot": "DNlCuXtIxY_-s18",
+   "from": 34,
+   "to": 36,
+   "trans": "whip",
+   "tags": [
+    "friends",
+    "crowd"
+   ],
+   "speed": 1.0,
+   "in": 0.213
+  },
+  {
+   "shot": "DYzsq38oKWm-s02",
+   "from": 36,
+   "to": 37,
+   "trans": "cut",
+   "tags": [
+    "friends"
+   ],
+   "speed": 1.0,
+   "in": 0.026
+  },
+  {
+   "shot": "C9sSwl6qJKZ-s26",
+   "from": 37,
+   "to": 38,
+   "trans": "cut",
+   "tags": [
+    "friends"
+   ],
+   "speed": 1.0,
+   "in": 0.105
+  },
+  {
+   "shot": "C9sSwl6qJKZ-s25",
+   "from": 38,
+   "to": 40,
+   "trans": "zoom",
+   "tags": [
+    "friends",
+    "crowd"
+   ],
+   "speed": 1.0,
+   "in": 0.508,
+   "move": {
+    "s": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "shot": "DQUEdU3iKBb-s21",
+   "from": 40,
+   "to": 42,
+   "trans": "cut",
+   "tags": [
+    "friends",
+    "food"
+   ],
+   "speed": 0.53,
+   "in": 0.002,
+   "move": {
+    "s": [
+     1.06,
+     1.0
+    ]
+   }
+  },
+  {
+   "shot": "DYzsq38oKWm-s18",
+   "from": 42,
+   "to": 44,
+   "trans": "cut",
+   "tags": [
+    "friends",
+    "art"
+   ],
+   "speed": 0.84,
+   "in": 0.0
+  },
+  {
+   "shot": "DYzsq38oKWm-s09",
+   "from": 44,
+   "to": 46,
+   "trans": "flash",
+   "tags": [
+    "friends",
+    "food"
+   ],
+   "speed": 0.87,
+   "in": 0.001
+  },
+  {
+   "shot": "C9sSwl6qJKZ-s27",
+   "from": 46,
+   "to": 48,
+   "trans": "cut",
+   "tags": [
+    "friends",
+    "crowd"
+   ],
+   "speed": 1.0,
+   "in": 0.374,
+   "move": {
+    "s": [
+     1.06,
+     1.0
+    ]
+   }
+  },
+  {
+   "shot": "DQUEdU3iKBb-s04",
+   "from": 48,
+   "to": 50,
+   "trans": "split",
+   "tags": [
+    "art",
+    "people"
+   ],
+   "speed": 0.69,
+   "in": 0.002
+  },
+  {
+   "shot": "DL601U_KQkR-s03",
+   "from": 50,
+   "to": 52,
+   "trans": "cut",
+   "tags": [
+    "art"
+   ],
+   "speed": 1.0,
+   "in": 0.501
+  },
+  {
+   "shot": "DbGJhqpoWIg-s20",
+   "from": 52,
+   "to": 54,
+   "trans": "cut",
+   "tags": [
+    "art"
+   ],
+   "speed": 1.0,
+   "in": 0.027
+  },
+  {
+   "shot": "DVjIz1BCGX4-s07",
+   "from": 54,
+   "to": 56,
+   "trans": "zoom",
+   "tags": [
+    "art"
+   ],
+   "speed": 1.0,
+   "in": 0.109
+  },
+  {
+   "shot": "DbGJhqpoWIg-s13",
+   "from": 56,
+   "to": 58,
+   "trans": "cut",
+   "tags": [
+    "art",
+    "coffee",
+    "drink"
+   ],
+   "speed": 0.96,
+   "in": 0.003
+  },
+  {
+   "shot": "C_-kikaqs4h-s12",
+   "from": 58,
+   "to": 60,
+   "trans": "cut",
+   "tags": [
+    "art",
+    "drink",
+    "place"
+   ],
+   "speed": 1.0,
+   "in": 0.104
+  },
+  {
+   "shot": "DYWwUg1oHgs-s08",
+   "from": 60,
+   "to": 62,
+   "trans": "black",
+   "tags": [
+    "art",
+    "people",
+    "place"
+   ],
+   "speed": 1.0,
+   "in": 0.12
+  },
+  {
+   "shot": "post-DaieRQcCLhL-07",
+   "from": 62,
+   "to": 65,
+   "trans": "cut",
+   "tags": [
+    "art"
+   ],
+   "move": {
+    "s": [
+     1.12,
+     1.0
+    ]
+   }
+  },
+  {
+   "shot": "DVjIz1BCGX4-s08",
+   "from": 65,
+   "to": 68,
+   "trans": "cut",
+   "tags": [
+    "art"
+   ],
+   "speed": 1.0,
+   "in": 0.277
+  },
+  {
+   "shot": "DbGJhqpoWIg-s01",
+   "from": 68,
+   "to": 70,
+   "trans": "whip",
+   "tags": [
+    "place"
+   ],
+   "speed": 0.9,
+   "in": 0.133
+  },
+  {
+   "shot": "DQd-zDviFOJ-s19",
+   "from": 70,
+   "to": 72,
+   "trans": "cut",
+   "tags": [
+    "place"
+   ],
+   "speed": 0.86,
+   "in": 0.003
+  },
+  {
+   "shot": "DPRH7Z0CMP5-s03",
+   "from": 72,
+   "to": 74,
+   "trans": "cut",
+   "tags": [
+    "place",
+    "people"
+   ],
+   "speed": 1.0,
+   "in": 0.375
+  },
+  {
+   "shot": "DQMXAj0jHBk-s13",
+   "from": 74,
+   "to": 76,
+   "trans": "zoom",
+   "tags": [
+    "carpet",
+    "people",
+    "place"
+   ],
+   "speed": 1.0,
+   "in": 0.108
+  },
+  {
+   "shot": "DWElOtQiJfA-s13",
+   "from": 76,
+   "to": 78,
+   "trans": "cut",
+   "tags": [
+    "place",
+    "people"
+   ],
+   "speed": 1.0,
+   "in": 0.056,
+   "move": {
+    "s": [
+     1.0,
+     1.07
+    ]
+   }
+  },
+  {
+   "shot": "DPRH7Z0CMP5-s06",
+   "from": 78,
+   "to": 82,
+   "trans": "cut",
+   "tags": [
+    "place",
+    "people"
+   ],
+   "speed": 1.0,
+   "in": 0.121
+  },
+  {
+   "shot": "DPRH7Z0CMP5-s01",
+   "from": 82,
+   "to": 88,
+   "trans": "flash",
+   "tags": [
+    "place",
+    "people"
+   ],
+   "speed": 0.92,
+   "in": 0.003
+  }
+ ],
+ "words": [
+  {
+   "text": "Coffee,",
+   "from": 10,
+   "to": 12,
+   "tag": "coffee"
+  },
+  {
+   "text": "قهوة",
+   "from": 12,
+   "to": 14,
+   "tag": "coffee",
+   "cls": "ui"
+  },
+  {
+   "text": "friends,",
+   "from": 30,
+   "to": 32,
+   "tag": "friends"
+  },
+  {
+   "text": "أصحاب",
+   "from": 32,
+   "to": 34,
+   "tag": "friends",
+   "cls": "ui"
+  },
+  {
+   "text": "Art.",
+   "from": 50,
+   "to": 52,
+   "tag": "art"
+  },
+  {
+   "text": "فن",
+   "from": 52,
+   "to": 54,
+   "tag": "art",
+   "cls": "ui"
+  }
+ ],
+ "stamp": {
+  "from": 82,
+  "to": 88,
+  "w": 360
+ },
+ "card": {
+  "from": 88
+ }
+}

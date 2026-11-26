@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ratio</title>
+<style>
+  /* Ratio cafe (@ratio_om). Accent = the logo's gold (#D9C977, sampled from the Instagram profile picture).
+     The brand has no website and no published type. Display (headings) = Newsreader, an open-licence serif
+     chosen at the client's request as the closest match to Anthropic Serif (Anthropic's in-house face, not
+     licensed for outside use). UI = Dubai Bold (Latin + Arabic). Both load from assets/ratio/fonts with url(),
+     so a render does not depend on the fonts installed on this machine (boot() fails if a face does not load). */
+  @font-face { font-family: "Ratio Display"; src: url("../../assets/ratio/fonts/Newsreader-Variable.ttf") format("truetype"); font-weight: 200 800; }
+  @font-face { font-family: "Ratio UI"; src: url("../../assets/ratio/fonts/Dubai-Bold.ttf") format("truetype"); font-weight: 700; }
+  :root {
+    --paper: #FBF7EC;
+    --ink: #2A1E17;
+    --accent: #D9C977;
+    --display: "Ratio Display", serif;
+    --ui: "Ratio UI", sans-serif;
+  }
+  html, body { margin: 0; background: #000; overflow: hidden; }
+  #stage { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden;
+           background: var(--ink); transform-origin: 0 0; }
+  #stage div, #stage img { position: absolute; }
+  .scene { left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; }
+  .win { overflow: hidden; }
+  .win img { left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; transform-origin: 50% 50%; }
+  .display { font-family: var(--display); font-weight: 600; line-height: 1; white-space: nowrap; letter-spacing: -0.01em;
+              font-optical-sizing: auto; font-variant-numeric: lining-nums; }
+  .ui { font-family: var(--ui); font-weight: 700; line-height: 1.15; white-space: nowrap; }   /* UI text: Bold, never under 52 px */
+  .mask { overflow: hidden; }
+  .shadow { box-shadow: 0 28px 60px rgba(20, 12, 8, 0.45); }
+  .star { width: 64px; height: 64px; background: var(--ink);
+          clip-path: polygon(50% 0%, 61.8% 35.4%, 100% 38.2%, 69.1% 61.8%, 80.9% 100%, 50% 76.4%, 19.1% 100%, 30.9% 61.8%, 0% 38.2%, 38.2% 35.4%); }
+  .dot { border-radius: 50%; background: var(--accent); }
+  .ring { border-radius: 50%; border: 14px solid var(--accent); box-sizing: border-box; }
+</style>
+</head>
+<body>
+  <div id="stage"></div>
+  <script type="module" src="film.js"></script>
+</body>
+</html>

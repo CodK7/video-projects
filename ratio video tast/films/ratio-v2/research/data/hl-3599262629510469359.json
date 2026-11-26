@@ -1,0 +1,277 @@
+{
+ "id": "hl-3599262629510469359",
+ "file": "C:/Users/Almoayad/OneDrive/Desktop/Video Projects/ratio video tast/assets/ratio/ig-highlights/18036316100281418/3599262629510469359.mp4",
+ "group": "story",
+ "source": "https://www.instagram.com/stories/highlights/18036316100281418/",
+ "takenAt": "2025-03-29T21:59:19.000Z",
+ "meta": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30.0,
+  "fps_str": "30/1",
+  "duration": 10.833,
+  "codec": "h264",
+  "audio": true
+ },
+ "n_shots": 2,
+ "shot_len": {
+  "mean": 5.42,
+  "median": 5.42,
+  "min": 1.1,
+  "max": 9.73
+ },
+ "shots": [
+  {
+   "i": 0,
+   "t0": 0.0,
+   "t1": 1.1,
+   "dur": 1.1,
+   "camera": {
+    "class": "drift",
+    "speed": 2.72,
+    "jitter": 0.182,
+    "zoom": -1.06,
+    "consistency": 0.84,
+    "tracked": 1.0
+   },
+   "colour": {
+    "brightness": 69.6,
+    "contrast": 68.3,
+    "saturation": 51.4,
+    "warmth": 23.8
+   },
+   "sharpness": 752.2
+  },
+  {
+   "i": 1,
+   "t0": 1.1,
+   "t1": 10.833,
+   "dur": 9.733,
+   "camera": {
+    "class": "handheld",
+    "speed": 8.56,
+    "jitter": 4.571,
+    "zoom": 0.1,
+    "consistency": 0.4,
+    "tracked": 1.0
+   },
+   "colour": {
+    "brightness": 45.6,
+    "contrast": 53.1,
+    "saturation": 51.4,
+    "warmth": 15.3
+   },
+   "sharpness": 651.7
+  }
+ ],
+ "transitions": [
+  {
+   "t": 1.1,
+   "kind": "cut",
+   "score": 12.6
+  }
+ ],
+ "text": {
+  "overlay_s": 11.0,
+  "overlay_or_static_s": 11.0,
+  "tracks": [
+   {
+    "t0": 0.0,
+    "t1": 0.5,
+    "box": [
+     0.0,
+     0.5698,
+     0.0648,
+     0.5854
+    ],
+    "height_px1920": 30.0,
+    "kind": "scene",
+    "drift": 0.0,
+    "cam_speed": 4.58,
+    "text": "m'tMiss",
+    "conf": 0.67
+   },
+   {
+    "t0": 0.0,
+    "t1": 1.0,
+    "box": [
+     0.8407,
+     0.8766,
+     0.9019,
+     0.9089
+    ],
+    "height_px1920": 62.0,
+    "kind": "noise",
+    "drift": 0.0146,
+    "cam_speed": 2.72,
+    "text": "X",
+    "conf": 0.19
+   },
+   {
+    "t0": 2.5,
+    "t1": 3.0,
+    "box": [
+     0.4722,
+     0.3979,
+     0.9019,
+     0.4646
+    ],
+    "height_px1920": 128.0,
+    "kind": "noise",
+    "drift": 0.0,
+    "cam_speed": 0.22,
+    "text": "UAC",
+    "conf": 0.25
+   },
+   {
+    "t0": 0.0,
+    "t1": 6.0,
+    "box": [
+     0.8511,
+     0.9536,
+     0.8898,
+     0.985
+    ],
+    "height_px1920": 60.2,
+    "kind": "noise",
+    "drift": 0.0021,
+    "cam_speed": 0.38,
+    "text": "",
+    "conf": 0.0
+   },
+   {
+    "t0": 7.5,
+    "t1": 10.0,
+    "box": [
+     0.8504,
+     0.9533,
+     0.8904,
+     0.9852
+    ],
+    "height_px1920": 61.2,
+    "kind": "noise",
+    "drift": 0.0021,
+    "cam_speed": 37.27,
+    "text": "小",
+    "conf": 0.05
+   },
+   {
+    "t0": 9.5,
+    "t1": 10.0,
+    "box": [
+     0.8426,
+     0.8792,
+     0.8981,
+     0.9083
+    ],
+    "height_px1920": 56.0,
+    "kind": "noise",
+    "drift": 0.0,
+    "cam_speed": 20.96,
+    "text": "+",
+    "conf": 0.18
+   },
+   {
+    "t0": 0.0,
+    "t1": 11.0,
+    "box": [
+     0.8315,
+     0.0281,
+     0.9667,
+     0.1094
+    ],
+    "height_px1920": 156.0,
+    "kind": "noise",
+    "drift": 0.0,
+    "cam_speed": 4.58,
+    "text": "",
+    "conf": 0.0
+   },
+   {
+    "t0": 0.0,
+    "t1": 11.0,
+    "box": [
+     0.1944,
+     0.8253,
+     0.3763,
+     0.8521
+    ],
+    "height_px1920": 51.4,
+    "kind": "overlay",
+    "drift": 0.0019,
+    "cam_speed": 4.58,
+    "text": "@ratio_om",
+    "conf": 0.84
+   }
+  ]
+ },
+ "palette": [
+  {
+   "hex": "#050307",
+   "share": 0.435
+  },
+  {
+   "hex": "#846452",
+   "share": 0.191
+  },
+  {
+   "hex": "#1f1717",
+   "share": 0.171
+  },
+  {
+   "hex": "#463a31",
+   "share": 0.131
+  },
+  {
+   "hex": "#cab67d",
+   "share": 0.049
+  },
+  {
+   "hex": "#c5c2c1",
+   "share": 0.023
+  }
+ ],
+ "colour": {
+  "brightness": 48.0,
+  "contrast": 55.4,
+  "saturation": 51.4,
+  "warmth": 16.1
+ },
+ "audio": {
+  "key": "D minor",
+  "key_corr": 0.81,
+  "silent": false,
+  "bpm": 74.2,
+  "bpm_ac": 65.9,
+  "tempo_agree": false,
+  "beats": [
+   1.091,
+   1.753,
+   2.537,
+   3.251,
+   3.878,
+   4.65,
+   5.532,
+   6.438,
+   7.367,
+   8.278,
+   9.079,
+   9.816
+  ],
+  "percussive": 0.544,
+  "centroid_hz": 1290,
+  "onset_rate": 5.54,
+  "dyn_range_db": 24.1,
+  "pulse_clarity": 0.112
+ },
+ "beat_sync": null,
+ "first2s": {
+  "cuts": 1,
+  "shots": 2,
+  "camera": [
+   "drift",
+   "handheld"
+  ],
+  "overlay_text": true
+ }
+}

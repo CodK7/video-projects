@@ -1,0 +1,21 @@
+{
+  "name": "ratio-video-tast",
+  "version": "1.0.0",
+  "description": "Reusable motion design studio: films are pure functions of time rendered by Playwright + ffmpeg",
+  "scripts": {
+    "render": "node render.mjs",
+    "sheet": "node tools/contact-sheet.mjs",
+    "capture": "node tools/capture.mjs",
+    "serve": "node tools/serve.mjs",
+    "smoke": "node test/smoke.mjs",
+    "test:capture": "node test/capture-fixture.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "playwright": "^1.64.1"
+  },
+  "private": true
+}

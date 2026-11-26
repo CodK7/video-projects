@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>_template</title>
+<style>
+  /* One display face, one UI face, one accent. Swap these for the brand's real fonts/colors.
+     Brand fonts captured by tools/capture.mjs live in assets/<brand>/fonts/; declare them like:
+     @font-face { font-family: "Brand Display"; src: url("../../assets/<brand>/fonts/Display.woff2") format("woff2"); font-weight: 700; }
+     and list them in boot({ fonts: ['700 100px "Brand Display"'] }) so render waits for them. */
+  :root {
+    --paper: #ECE8DF;
+    --ink: #121212;
+    --accent: #FF4A1C;
+    --display: "Bahnschrift", "Arial Narrow", sans-serif;
+    --ui: "Segoe UI", system-ui, sans-serif;
+  }
+  html, body { margin: 0; background: #000; overflow: hidden; }
+  #stage { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: hidden;
+           background: var(--paper); transform-origin: 0 0; }
+  #stage > * { position: absolute; }
+  .display { font-family: var(--display); font-weight: 700; font-stretch: 75%; line-height: 0.8; }
+  .ui { font-family: var(--ui); font-weight: 500; }
+
+  #word { left: 108px; top: 236px; font-size: 420px; color: var(--ink); white-space: nowrap;
+          display: flex; clip-path: inset(-40px -200px 0 -200px); padding-bottom: 6px; }
+  #word span { display: block; }
+  #rule { left: 120px; top: 628px; width: 1680px; height: 10px; background: var(--ink); transform-origin: 0 50%; }
+  #ui { left: 120px; top: 672px; font-size: 56px; color: var(--ink); white-space: pre; }
+  #ui b { display: inline-block; width: 0.55em; height: 1em; vertical-align: -0.15em; background: var(--accent); margin-left: 4px; }
+  #tiles { left: 1288px; top: 720px; width: 512px; height: 160px; }
+  #tiles i { position: absolute; width: 72px; height: 72px; }
+  #wipe { inset: 0; background: var(--accent); overflow: hidden; }
+  #giant { left: 0; top: 140px; font-size: 1100px; color: var(--ink); white-space: nowrap; position: absolute; }
+  #grain { inset: 0; width: 1920px; height: 1080px; opacity: 0.07; pointer-events: none; }
+</style>
+</head>
+<body>
+  <div id="stage">
+    <div id="word" class="display"></div>
+    <div id="rule"></div>
+    <div id="ui" class="ui"></div>
+    <div id="tiles"></div>
+    <div id="wipe"><div id="giant" class="display">SEEK(T)</div></div>
+    <canvas id="grain" width="480" height="270"></canvas>
+  </div>
+  <script type="module" src="film.js"></script>
+</body>
+</html>

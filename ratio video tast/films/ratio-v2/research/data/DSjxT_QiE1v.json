@@ -1,0 +1,463 @@
+{
+ "id": "DSjxT_QiE1v",
+ "file": "C:/Users/Almoayad/OneDrive/Desktop/Video Projects/ratio video tast/assets/ratio/ig-reels/social/Instagram\\30518805107\\DSjxT_QiE1v.mp4",
+ "group": "reel-own",
+ "source": "https://www.instagram.com/reel/DSjxT_QiE1v/",
+ "uploader_id": "30518805107",
+ "title": "Video by ratio_om",
+ "meta": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 25.0,
+  "fps_str": "25/1",
+  "duration": 19.08,
+  "codec": "vp9",
+  "audio": true
+ },
+ "n_shots": 9,
+ "shot_len": {
+  "mean": 2.12,
+  "median": 1.92,
+  "min": 0.2,
+  "max": 4.84
+ },
+ "shots": [
+  {
+   "i": 0,
+   "t0": 0.0,
+   "t1": 1.76,
+   "dur": 1.76,
+   "camera": {
+    "class": "pull-out",
+    "speed": 4.58,
+    "jitter": 0.16,
+    "zoom": -24.19,
+    "consistency": 0.99,
+    "tracked": 1.0
+   },
+   "colour": {
+    "brightness": 97.4,
+    "contrast": 73.4,
+    "saturation": 42.3,
+    "warmth": 40.5
+   },
+   "sharpness": 340.9
+  },
+  {
+   "i": 1,
+   "t0": 1.76,
+   "t1": 2.04,
+   "dur": 0.28,
+   "camera": {
+    "class": "n/a",
+    "tracked": 1.0
+   },
+   "colour": {
+    "brightness": 66.8,
+    "contrast": 70.9,
+    "saturation": 34.8,
+    "warmth": 26.7
+   },
+   "sharpness": 194.2
+  },
+  {
+   "i": 2,
+   "t0": 2.04,
+   "t1": 2.24,
+   "dur": 0.2,
+   "camera": {
+    "class": "n/a",
+    "tracked": 0.0
+   },
+   "colour": {
+    "brightness": 103.6,
+    "contrast": 80.8,
+    "saturation": 32.3,
+    "warmth": -8.5
+   },
+   "sharpness": 262.8
+  },
+  {
+   "i": 3,
+   "t0": 2.24,
+   "t1": 7.08,
+   "dur": 4.84,
+   "camera": {
+    "class": "pull-out",
+    "speed": 2.1,
+    "jitter": 0.185,
+    "zoom": -4.91,
+    "consistency": 0.21,
+    "tracked": 0.98
+   },
+   "colour": {
+    "brightness": 122.9,
+    "contrast": 62.5,
+    "saturation": 58.8,
+    "warmth": 88.0
+   },
+   "sharpness": 138.3
+  },
+  {
+   "i": 4,
+   "t0": 7.08,
+   "t1": 8.36,
+   "dur": 1.28,
+   "camera": {
+    "class": "handheld",
+    "speed": 45.98,
+    "jitter": 3.323,
+    "zoom": 9.72,
+    "consistency": 0.59,
+    "tracked": 1.0
+   },
+   "colour": {
+    "brightness": 88.6,
+    "contrast": 60.5,
+    "saturation": 53.1,
+    "warmth": 62.3
+   },
+   "sharpness": 44.5
+  },
+  {
+   "i": 5,
+   "t0": 8.36,
+   "t1": 10.4,
+   "dur": 2.04,
+   "camera": {
+    "class": "static",
+    "speed": 0.15,
+    "jitter": 0.011,
+    "zoom": -1.06,
+    "consistency": 0.37,
+    "tracked": 1.0
+   },
+   "colour": {
+    "brightness": 112.3,
+    "contrast": 66.7,
+    "saturation": 56.3,
+    "warmth": 72.4
+   },
+   "sharpness": 164.2
+  },
+  {
+   "i": 6,
+   "t0": 10.4,
+   "t1": 13.4,
+   "dur": 3.0,
+   "camera": {
+    "class": "n/a",
+    "tracked": 0.0
+   },
+   "colour": {
+    "brightness": 63.8,
+    "contrast": 38.8,
+    "saturation": 66.8,
+    "warmth": 78.0
+   },
+   "sharpness": 130.6
+  },
+  {
+   "i": 7,
+   "t0": 13.4,
+   "t1": 15.32,
+   "dur": 1.92,
+   "camera": {
+    "class": "pull-out",
+    "speed": 0.94,
+    "jitter": 0.073,
+    "zoom": -3.04,
+    "consistency": 0.09,
+    "tracked": 1.0
+   },
+   "colour": {
+    "brightness": 117.9,
+    "contrast": 55.8,
+    "saturation": 64.0,
+    "warmth": 104.2
+   },
+   "sharpness": 174.5
+  },
+  {
+   "i": 8,
+   "t0": 15.32,
+   "t1": 19.08,
+   "dur": 3.76,
+   "camera": {
+    "class": "pull-out",
+    "speed": 2.54,
+    "jitter": 0.076,
+    "zoom": -3.91,
+    "consistency": 0.87,
+    "tracked": 1.0
+   },
+   "colour": {
+    "brightness": 60.4,
+    "contrast": 61.3,
+    "saturation": 45.7,
+    "warmth": 25.6
+   },
+   "sharpness": 1276.5
+  }
+ ],
+ "transitions": [
+  {
+   "t": 1.76,
+   "kind": "zoom",
+   "score": 33.1
+  },
+  {
+   "t": 2.04,
+   "kind": "cut",
+   "score": 22.6
+  },
+  {
+   "t": 2.24,
+   "kind": "cut",
+   "score": 19.3
+  },
+  {
+   "t": 7.08,
+   "kind": "zoom",
+   "score": 26.5
+  },
+  {
+   "t": 8.36,
+   "kind": "cut",
+   "score": 25.4
+  },
+  {
+   "t": 10.4,
+   "kind": "cut",
+   "score": 22.3
+  },
+  {
+   "t": 13.4,
+   "kind": "cut",
+   "score": 17.5
+  },
+  {
+   "t": 15.32,
+   "kind": "cut",
+   "score": 27.6
+  }
+ ],
+ "text": {
+  "overlay_s": 0.0,
+  "overlay_or_static_s": 0.0,
+  "tracks": [
+   {
+    "t0": 0.0,
+    "t1": 1.92,
+    "box": [
+     0.4338,
+     0.4221,
+     0.6394,
+     0.4852
+    ],
+    "height_px1920": 121.0,
+    "kind": "noise",
+    "drift": 0.0505,
+    "cam_speed": 4.58,
+    "text": "61",
+    "conf": 0.21
+   },
+   {
+    "t0": 0.0,
+    "t1": 1.92,
+    "box": [
+     0.2505,
+     0.4862,
+     0.6356,
+     0.5596
+    ],
+    "height_px1920": 141.0,
+    "kind": "scene",
+    "drift": 0.0406,
+    "cam_speed": 4.58,
+    "text": "sit",
+    "conf": 0.41
+   },
+   {
+    "t0": 8.64,
+    "t1": 10.56,
+    "box": [
+     0.3364,
+     0.617,
+     0.3728,
+     0.6458
+    ],
+    "height_px1920": 55.3,
+    "kind": "noise",
+    "drift": 0.0052,
+    "cam_speed": 0.15,
+    "text": "茶",
+    "conf": 0.03
+   },
+   {
+    "t0": 10.56,
+    "t1": 11.04,
+    "box": [
+     0.1148,
+     0.3615,
+     0.8593,
+     0.7771
+    ],
+    "height_px1920": 798.0,
+    "kind": "noise",
+    "drift": 0.0,
+    "cam_speed": 0.0,
+    "text": "",
+    "conf": 0.0
+   },
+   {
+    "t0": 11.52,
+    "t1": 12.0,
+    "box": [
+     0.2963,
+     0.6125,
+     0.6259,
+     0.8042
+    ],
+    "height_px1920": 368.0,
+    "kind": "noise",
+    "drift": 0.0,
+    "cam_speed": 0.0,
+    "text": "公",
+    "conf": 0.06
+   },
+   {
+    "t0": 16.8,
+    "t1": 17.28,
+    "box": [
+     0.4852,
+     0.4531,
+     0.5889,
+     0.4948
+    ],
+    "height_px1920": 80.0,
+    "kind": "scene",
+    "drift": 0.0,
+    "cam_speed": 2.29,
+    "text": "es",
+    "conf": 0.35
+   },
+   {
+    "t0": 16.32,
+    "t1": 19.2,
+    "box": [
+     0.4022,
+     0.4448,
+     0.5846,
+     0.5059
+    ],
+    "height_px1920": 117.3,
+    "kind": "scene",
+    "drift": 0.0417,
+    "cam_speed": 2.31,
+    "text": "hrello",
+    "conf": 0.41
+   },
+   {
+    "t0": 17.76,
+    "t1": 19.2,
+    "box": [
+     0.3691,
+     0.4948,
+     0.6247,
+     0.5594
+    ],
+    "height_px1920": 124.0,
+    "kind": "scene",
+    "drift": 0.0229,
+    "cam_speed": 1.97,
+    "text": "uintey",
+    "conf": 0.65
+   }
+  ]
+ },
+ "palette": [
+  {
+   "hex": "#18130f",
+   "share": 0.23
+  },
+  {
+   "hex": "#8c4e19",
+   "share": 0.226
+  },
+  {
+   "hex": "#483623",
+   "share": 0.22
+  },
+  {
+   "hex": "#ca8635",
+   "share": 0.149
+  },
+  {
+   "hex": "#d3b695",
+   "share": 0.115
+  },
+  {
+   "hex": "#edf2ef",
+   "share": 0.061
+  }
+ ],
+ "colour": {
+  "brightness": 93.9,
+  "contrast": 65.7,
+  "saturation": 55.3,
+  "warmth": 65.4
+ },
+ "audio": {
+  "key": "F# minor",
+  "key_corr": 0.43,
+  "silent": false,
+  "bpm": 90.0,
+  "bpm_ac": 90.1,
+  "tempo_agree": true,
+  "beats": [
+   3.071,
+   3.744,
+   4.406,
+   5.079,
+   5.741,
+   6.409,
+   7.07,
+   7.744,
+   8.4,
+   9.079,
+   9.741,
+   10.414,
+   11.076,
+   11.732,
+   12.411,
+   13.079,
+   13.74,
+   14.414,
+   15.076,
+   15.749,
+   16.411,
+   17.084,
+   17.74
+  ],
+  "percussive": 0.208,
+  "centroid_hz": 1563,
+  "onset_rate": 2.52,
+  "dyn_range_db": 16.6,
+  "pulse_clarity": 0.488
+ },
+ "beat_sync": {
+  "share": 0.38,
+  "chance": 0.24,
+  "n": 8
+ },
+ "first2s": {
+  "cuts": 1,
+  "shots": 2,
+  "camera": [
+   "pull-out",
+   "n/a"
+  ],
+  "overlay_text": false
+ }
+}

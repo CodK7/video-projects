@@ -1,0 +1,396 @@
+{
+ "version": 1,
+ "audio": "audio.wav",
+ "source": "synth",
+ "duration": 26.8,
+ "sampleRate": 48000,
+ "bpm": 104.001,
+ "bpmNominal": 104,
+ "beatsPerBar": 4,
+ "beats": [
+  0.0,
+  0.5765,
+  1.1534,
+  1.7303,
+  2.3072,
+  2.8843,
+  3.4611,
+  4.038,
+  4.6149,
+  5.1918,
+  5.7688,
+  6.3457,
+  6.9226,
+  7.4995,
+  8.0765,
+  8.6534,
+  9.2303,
+  9.8075,
+  10.3841,
+  10.9611,
+  11.538,
+  12.1149,
+  12.6918,
+  13.2689,
+  13.8456,
+  14.4227,
+  14.9996,
+  15.5765,
+  16.1534,
+  16.7303,
+  17.3073,
+  17.8842,
+  18.461,
+  19.038,
+  19.6149,
+  20.1919,
+  20.7689,
+  21.3457,
+  21.9227,
+  22.4996,
+  23.0765,
+  23.6534,
+  24.2303,
+  24.8072,
+  25.3841,
+  25.9615,
+  26.5385
+ ],
+ "downbeats": [
+  0.0,
+  2.3072,
+  4.6149,
+  6.9226,
+  9.2303,
+  11.538,
+  13.8456,
+  16.1534,
+  18.461,
+  20.7689,
+  23.0765,
+  25.3841
+ ],
+ "estimated": [
+  45,
+  46
+ ],
+ "sfx": [
+  {
+   "type": "impact",
+   "beat": 0,
+   "gain": -2,
+   "t": 0.0
+  },
+  {
+   "type": "tick",
+   "beat": 1,
+   "t": 0.5765
+  },
+  {
+   "type": "tick",
+   "beat": 2,
+   "t": 1.1534
+  },
+  {
+   "type": "tick",
+   "beat": 3,
+   "t": 1.7303
+  },
+  {
+   "type": "hit",
+   "beat": 4,
+   "gain": -2,
+   "t": 2.3072
+  },
+  {
+   "type": "whoosh",
+   "beat": 4,
+   "offset": -0.21,
+   "length": 0.55,
+   "t": 2.0972
+  },
+  {
+   "type": "whoosh",
+   "beat": 6,
+   "offset": -0.21,
+   "length": 0.45,
+   "gain": -5,
+   "panFrom": 0.6,
+   "panTo": -0.6,
+   "t": 3.2511
+  },
+  {
+   "type": "whoosh",
+   "beat": 8,
+   "offset": -0.21,
+   "length": 0.45,
+   "gain": -5,
+   "panFrom": 0.6,
+   "panTo": -0.6,
+   "t": 4.4049
+  },
+  {
+   "type": "whoosh",
+   "beat": 10,
+   "offset": -0.21,
+   "length": 0.45,
+   "gain": -5,
+   "panFrom": 0.6,
+   "panTo": -0.6,
+   "t": 5.5588
+  },
+  {
+   "type": "hit",
+   "beat": 12,
+   "t": 6.9226
+  },
+  {
+   "type": "whoosh",
+   "beat": 14,
+   "offset": -0.21,
+   "length": 0.4,
+   "gain": -6,
+   "t": 7.8665
+  },
+  {
+   "type": "whoosh",
+   "beat": 16,
+   "offset": -0.21,
+   "length": 0.4,
+   "gain": -6,
+   "t": 9.0203
+  },
+  {
+   "type": "whoosh",
+   "beat": 18,
+   "offset": -0.21,
+   "length": 0.4,
+   "gain": -6,
+   "t": 10.1741
+  },
+  {
+   "type": "impact",
+   "beat": 20,
+   "gain": -4,
+   "length": 1.2,
+   "t": 11.538
+  },
+  {
+   "type": "whoosh",
+   "beat": 22,
+   "offset": -0.22,
+   "length": 0.45,
+   "gain": -5,
+   "panFrom": 0.6,
+   "panTo": -0.6,
+   "t": 12.4718
+  },
+  {
+   "type": "hit",
+   "beat": 24,
+   "gain": -7,
+   "t": 13.8456
+  },
+  {
+   "type": "whoosh",
+   "beat": 24,
+   "offset": -0.06,
+   "length": 0.45,
+   "gain": -5,
+   "panFrom": 0.6,
+   "panTo": -0.6,
+   "t": 13.7856
+  },
+  {
+   "type": "hit",
+   "beat": 26,
+   "gain": -7,
+   "t": 14.9996
+  },
+  {
+   "type": "whoosh",
+   "beat": 26,
+   "offset": -0.06,
+   "length": 0.45,
+   "gain": -5,
+   "panFrom": 0.6,
+   "panTo": -0.6,
+   "t": 14.9396
+  },
+  {
+   "type": "sub",
+   "beat": 28,
+   "gain": -3,
+   "t": 16.1534
+  },
+  {
+   "type": "whoosh",
+   "beat": 28,
+   "offset": -0.21,
+   "length": 0.55,
+   "panFrom": 0,
+   "panTo": 0,
+   "t": 15.9434
+  },
+  {
+   "type": "type",
+   "beat": 28.25,
+   "count": 6,
+   "interval": 0.07,
+   "t": 16.2976
+  },
+  {
+   "type": "chime",
+   "beat": 30,
+   "t": 17.3073
+  },
+  {
+   "type": "impact",
+   "beat": 32,
+   "gain": -3,
+   "t": 18.461
+  },
+  {
+   "type": "riser",
+   "beat": 32,
+   "length": 1.7,
+   "gain": 0,
+   "t": 18.461
+  },
+  {
+   "type": "pop",
+   "beat": 35.5,
+   "gain": -2,
+   "t": 20.4804
+  },
+  {
+   "type": "hit",
+   "beat": 36,
+   "gain": -3,
+   "t": 20.7689
+  },
+  {
+   "type": "whoosh",
+   "beat": 36,
+   "offset": -0.21,
+   "length": 0.55,
+   "t": 20.5589
+  },
+  {
+   "type": "chime",
+   "beat": 36.5,
+   "gain": 2,
+   "t": 21.0573
+  },
+  {
+   "type": "pop",
+   "beat": 37.5,
+   "gain": -3,
+   "t": 21.6342
+  },
+  {
+   "type": "pop",
+   "beat": 38,
+   "gain": -3,
+   "t": 21.9227
+  },
+  {
+   "type": "pop",
+   "beat": 38.5,
+   "gain": -3,
+   "t": 22.2111
+  },
+  {
+   "type": "pop",
+   "beat": 39.5,
+   "gain": -3,
+   "t": 22.788
+  },
+  {
+   "type": "pop",
+   "beat": 40,
+   "gain": -3,
+   "t": 23.0765
+  },
+  {
+   "type": "hit",
+   "beat": 42,
+   "gain": -2,
+   "t": 24.2303
+  },
+  {
+   "type": "click",
+   "beat": 43,
+   "t": 24.8072
+  },
+  {
+   "type": "impact",
+   "beat": 44,
+   "gain": -6,
+   "length": 2.0,
+   "t": 25.3841
+  }
+ ],
+ "loudness": {
+  "integratedLUFS": -14.02,
+  "truePeakDBTP": -1.5,
+  "target": -14.0,
+  "gainDB": -7.06
+ },
+ "measured": {
+  "librosa": "1.0.0",
+  "trackerBpm": 104.17,
+  "trackerBeats": [
+   0.0373,
+   0.592,
+   1.168,
+   1.744,
+   2.32,
+   2.896,
+   3.472,
+   4.0533,
+   4.6293,
+   5.2053,
+   5.7813,
+   6.3573,
+   6.9333,
+   7.5147,
+   8.0907,
+   8.6667,
+   9.248,
+   9.8187,
+   10.3947,
+   10.976,
+   11.552,
+   12.128,
+   12.704,
+   13.28,
+   13.8613,
+   14.4373,
+   15.0133,
+   15.5893,
+   16.1707,
+   16.7413,
+   17.3173,
+   17.8987,
+   18.4747,
+   19.0507,
+   19.632,
+   20.2027,
+   20.784,
+   21.36,
+   21.936,
+   22.512,
+   23.0933,
+   23.664,
+   24.24,
+   24.8213,
+   25.3973,
+   26.0107,
+   26.6027
+  ],
+  "method": "synth grid: each beat = librosa onset (+/-60 ms) refined to its attack sample (>1.5 kHz envelope); trackerBeats = librosa.beat.beat_track for reference",
+  "maxDriftMs": 0.51,
+  "trackerAgreement": 1.0
+ }
+}

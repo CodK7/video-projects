@@ -1,0 +1,209 @@
+{
+ "id": "hl-2895788506467730174",
+ "file": "C:/Users/Almoayad/OneDrive/Desktop/Video Projects/ratio video tast/assets/ratio/ig-highlights/17875065035386958/2895788506467730174.mp4",
+ "group": "story",
+ "source": "https://www.instagram.com/stories/highlights/17875065035386958/",
+ "takenAt": "2022-08-02T07:21:47.000Z",
+ "meta": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30.0,
+  "fps_str": "30/1",
+  "duration": 5.0,
+  "codec": "h264",
+  "audio": false
+ },
+ "n_shots": 1,
+ "shot_len": {
+  "mean": 5.0,
+  "median": 5.0,
+  "min": 5.0,
+  "max": 5.0
+ },
+ "shots": [
+  {
+   "i": 0,
+   "t0": 0.0,
+   "t1": 5.0,
+   "dur": 5.0,
+   "camera": {
+    "class": "static",
+    "speed": 0.0,
+    "jitter": 0.001,
+    "zoom": 0.0,
+    "consistency": 0.19,
+    "tracked": 1.0
+   },
+   "colour": {
+    "brightness": 173.2,
+    "contrast": 42.5,
+    "saturation": 30.3,
+    "warmth": 56.6
+   },
+   "sharpness": 566.3
+  }
+ ],
+ "transitions": [],
+ "text": {
+  "overlay_s": 0.0,
+  "overlay_or_static_s": 5.0,
+  "tracks": [
+   {
+    "t0": 0.0,
+    "t1": 5.0,
+    "box": [
+     0.2426,
+     0.1521,
+     0.4315,
+     0.1708
+    ],
+    "height_px1920": 36.0,
+    "kind": "static?",
+    "drift": 0.0,
+    "cam_speed": 0.0,
+    "text": "alshima228",
+    "conf": 0.84
+   },
+   {
+    "t0": 0.0,
+    "t1": 5.0,
+    "box": [
+     0.3444,
+     0.744,
+     0.7167,
+     0.7719
+    ],
+    "height_px1920": 53.6,
+    "kind": "static?",
+    "drift": 0.001,
+    "cam_speed": 0.0,
+    "text": "Welcome to the family",
+    "conf": 0.87
+   },
+   {
+    "t0": 0.0,
+    "t1": 5.0,
+    "box": [
+     0.5307,
+     0.7769,
+     0.7222,
+     0.7969
+    ],
+    "height_px1920": 38.4,
+    "kind": "static?",
+    "drift": 0.001,
+    "cam_speed": 0.0,
+    "text": "Thanks Bratio_om",
+    "conf": 0.84
+   },
+   {
+    "t0": 0.0,
+    "t1": 5.0,
+    "box": [
+     0.5628,
+     0.892,
+     0.6998,
+     0.9314
+    ],
+    "height_px1920": 75.6,
+    "kind": "static?",
+    "drift": 0.0042,
+    "cam_speed": 0.0,
+    "text": "r.a",
+    "conf": 0.69
+   },
+   {
+    "t0": 0.0,
+    "t1": 5.0,
+    "box": [
+     0.3704,
+     0.906,
+     0.5226,
+     0.9408
+    ],
+    "height_px1920": 66.8,
+    "kind": "static?",
+    "drift": 0.0021,
+    "cam_speed": 0.0,
+    "text": "ciw",
+    "conf": 0.48
+   },
+   {
+    "t0": 0.0,
+    "t1": 5.0,
+    "box": [
+     0.5583,
+     0.9247,
+     0.7009,
+     0.9743
+    ],
+    "height_px1920": 95.2,
+    "kind": "static?",
+    "drift": 0.0021,
+    "cam_speed": 0.0,
+    "text": "tio",
+    "conf": 0.74
+   },
+   {
+    "t0": 0.0,
+    "t1": 5.0,
+    "box": [
+     0.2833,
+     0.9417,
+     0.5185,
+     0.975
+    ],
+    "height_px1920": 64.0,
+    "kind": "static?",
+    "drift": 0.0,
+    "cam_speed": 0.0,
+    "text": "lio sjz lguilg",
+    "conf": 0.68
+   }
+  ]
+ },
+ "palette": [
+  {
+   "hex": "#d5c677",
+   "share": 0.493
+  },
+  {
+   "hex": "#a5a4a3",
+   "share": 0.176
+  },
+  {
+   "hex": "#d3cdb1",
+   "share": 0.142
+  },
+  {
+   "hex": "#8a887a",
+   "share": 0.083
+  },
+  {
+   "hex": "#72742f",
+   "share": 0.066
+  },
+  {
+   "hex": "#20201b",
+   "share": 0.04
+  }
+ ],
+ "colour": {
+  "brightness": 173.2,
+  "contrast": 42.5,
+  "saturation": 30.3,
+  "warmth": 56.6
+ },
+ "audio": {
+  "silent": true
+ },
+ "beat_sync": null,
+ "first2s": {
+  "cuts": 0,
+  "shots": 1,
+  "camera": [
+   "static"
+  ],
+  "overlay_text": false
+ }
+}

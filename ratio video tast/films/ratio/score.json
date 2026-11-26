@@ -1,0 +1,325 @@
+{
+  "duration": 26.8,
+  "bpm": 104,
+  "seed": 23,
+  "key": "F",
+  "scale": "major",
+  "chords": [
+    2,
+    5,
+    1,
+    6,
+    2,
+    5,
+    1,
+    6,
+    4,
+    5,
+    1,
+    1
+  ],
+  "swing": 0.08,
+  "fadeOut": 1.4,
+  "sections": [
+    {
+      "bar": 0,
+      "kick": "x...x...x...x...",
+      "hat": "..x...x...x...x.",
+      "bass": "x..x..x...x..x..",
+      "arp": "x.xx.x.x.xx.x.x.",
+      "pad": true
+    },
+    {
+      "bar": 1,
+      "kick": "x...x...x...x...",
+      "clap": "....x.......x...",
+      "hat": "..x...x...x...x.",
+      "bass": "x..x..x...x..x..",
+      "arp": "x.xx.x.x.xx.x.x.",
+      "pad": true
+    },
+    {
+      "bar": 3,
+      "kick": "x...x...x...x..x",
+      "clap": "....x.......x...",
+      "hat": "o.x.o.x.o.x.o.xo",
+      "ohat": "..............x.",
+      "perc": "...x.....x....x.",
+      "bass": "x..x..x...x..x..",
+      "arp": "x.xx.x.x.xx.x.x.",
+      "pad": true
+    },
+    {
+      "bar": 5,
+      "kick": "x...x...x...x..x",
+      "clap": "....x.......x...",
+      "hat": "o.x.o.x.o.x.o.xo",
+      "ohat": "......x.......x.",
+      "perc": "..x....x..x...x.",
+      "bass": "x.x...x.x.x..x..",
+      "arp": "x.x.xx.x.x.xx.x.",
+      "pad": true
+    },
+    {
+      "bar": 7,
+      "kick": "x...x...x...x...",
+      "hat": "..o...o...o...o.",
+      "bass": "x.....x.x.....x.",
+      "arp": "x.xx.x.x.xx.x.x.",
+      "pad": true
+    },
+    {
+      "bar": 8,
+      "kick": "x...x...x...x..x",
+      "clap": "....x.......x...",
+      "hat": "o.x.o.x.o.x.o.xo",
+      "ohat": "......x.......x.",
+      "perc": "...x.....x....x.",
+      "bass": "x..x..x...x..x..",
+      "arp": "x.xx.x.x.xx.x.x.",
+      "pad": true
+    },
+    {
+      "bar": 10,
+      "kick": "x...x...x...x...",
+      "hat": "..x...x...x...x.",
+      "bass": "x.......x.......",
+      "arp": "x.x.x.x.x.x.x...",
+      "pad": true
+    },
+    {
+      "bar": 11,
+      "kick": "x...............",
+      "bass": "x...............",
+      "arp": "x...............",
+      "pad": true
+    }
+  ],
+  "mix": {
+    "arp": -13,
+    "pad": -15,
+    "perc": -12
+  },
+  "sfx": [
+    {
+      "type": "impact",
+      "beat": 0,
+      "gain": -2
+    },
+    {
+      "type": "tick",
+      "beat": 1
+    },
+    {
+      "type": "tick",
+      "beat": 2
+    },
+    {
+      "type": "tick",
+      "beat": 3
+    },
+    {
+      "type": "hit",
+      "beat": 4,
+      "gain": -2
+    },
+    {
+      "type": "whoosh",
+      "beat": 4,
+      "offset": -0.21,
+      "length": 0.55
+    },
+    {
+      "type": "whoosh",
+      "beat": 6,
+      "offset": -0.21,
+      "length": 0.45,
+      "gain": -5,
+      "panFrom": 0.6,
+      "panTo": -0.6
+    },
+    {
+      "type": "whoosh",
+      "beat": 8,
+      "offset": -0.21,
+      "length": 0.45,
+      "gain": -5,
+      "panFrom": 0.6,
+      "panTo": -0.6
+    },
+    {
+      "type": "whoosh",
+      "beat": 10,
+      "offset": -0.21,
+      "length": 0.45,
+      "gain": -5,
+      "panFrom": 0.6,
+      "panTo": -0.6
+    },
+    {
+      "type": "hit",
+      "beat": 12
+    },
+    {
+      "type": "whoosh",
+      "beat": 14,
+      "offset": -0.21,
+      "length": 0.4,
+      "gain": -6
+    },
+    {
+      "type": "whoosh",
+      "beat": 16,
+      "offset": -0.21,
+      "length": 0.4,
+      "gain": -6
+    },
+    {
+      "type": "whoosh",
+      "beat": 18,
+      "offset": -0.21,
+      "length": 0.4,
+      "gain": -6
+    },
+    {
+      "type": "impact",
+      "beat": 20,
+      "gain": -4,
+      "length": 1.2
+    },
+    {
+      "type": "whoosh",
+      "beat": 22,
+      "offset": -0.22,
+      "length": 0.45,
+      "gain": -5,
+      "panFrom": 0.6,
+      "panTo": -0.6
+    },
+    {
+      "type": "hit",
+      "beat": 24,
+      "gain": -7
+    },
+    {
+      "type": "whoosh",
+      "beat": 24,
+      "offset": -0.06,
+      "length": 0.45,
+      "gain": -5,
+      "panFrom": 0.6,
+      "panTo": -0.6
+    },
+    {
+      "type": "hit",
+      "beat": 26,
+      "gain": -7
+    },
+    {
+      "type": "whoosh",
+      "beat": 26,
+      "offset": -0.06,
+      "length": 0.45,
+      "gain": -5,
+      "panFrom": 0.6,
+      "panTo": -0.6
+    },
+    {
+      "type": "sub",
+      "beat": 28,
+      "gain": -3
+    },
+    {
+      "type": "whoosh",
+      "beat": 28,
+      "offset": -0.21,
+      "length": 0.55,
+      "panFrom": 0,
+      "panTo": 0
+    },
+    {
+      "type": "type",
+      "beat": 28.25,
+      "count": 6,
+      "interval": 0.07
+    },
+    {
+      "type": "chime",
+      "beat": 30
+    },
+    {
+      "type": "impact",
+      "beat": 32,
+      "gain": -3
+    },
+    {
+      "type": "riser",
+      "beat": 32,
+      "length": 1.7,
+      "gain": 0
+    },
+    {
+      "type": "pop",
+      "beat": 35.5,
+      "gain": -2
+    },
+    {
+      "type": "hit",
+      "beat": 36,
+      "gain": -3
+    },
+    {
+      "type": "whoosh",
+      "beat": 36,
+      "offset": -0.21,
+      "length": 0.55
+    },
+    {
+      "type": "chime",
+      "beat": 36.5,
+      "gain": 2
+    },
+    {
+      "type": "pop",
+      "beat": 37.5,
+      "gain": -3
+    },
+    {
+      "type": "pop",
+      "beat": 38,
+      "gain": -3
+    },
+    {
+      "type": "pop",
+      "beat": 38.5,
+      "gain": -3
+    },
+    {
+      "type": "pop",
+      "beat": 39.5,
+      "gain": -3
+    },
+    {
+      "type": "pop",
+      "beat": 40,
+      "gain": -3
+    },
+    {
+      "type": "hit",
+      "beat": 42,
+      "gain": -2
+    },
+    {
+      "type": "click",
+      "beat": 43
+    },
+    {
+      "type": "impact",
+      "beat": 44,
+      "gain": -6,
+      "length": 2.0
+    }
+  ],
+  "duck": -2.5,
+  "truePeak": -1.5
+}

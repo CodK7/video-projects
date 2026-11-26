@@ -1,0 +1,144 @@
+{
+ "id": "post-Dd6wCk3iBDK-03",
+ "file": "C:/Users/Almoayad/OneDrive/Desktop/Video Projects/ratio video tast/assets/ratio/ig-posts/Dd6wCk3iBDK-03.mp4",
+ "group": "post",
+ "source": "https://www.instagram.com/p/Dd6wCk3iBDK/",
+ "meta": {
+  "width": 720,
+  "height": 900,
+  "fps": 25.0,
+  "fps_str": "25/1",
+  "duration": 6.29,
+  "codec": "h264",
+  "audio": true
+ },
+ "n_shots": 1,
+ "shot_len": {
+  "mean": 6.29,
+  "median": 6.29,
+  "min": 6.29,
+  "max": 6.29
+ },
+ "shots": [
+  {
+   "i": 0,
+   "t0": 0.0,
+   "t1": 6.29,
+   "dur": 6.29,
+   "camera": {
+    "class": "move",
+    "speed": 8.5,
+    "jitter": 0.121,
+    "zoom": -0.06,
+    "consistency": 1.0,
+    "tracked": 1.0
+   },
+   "colour": {
+    "brightness": 150.4,
+    "contrast": 58.4,
+    "saturation": 48.0,
+    "warmth": 84.7
+   },
+   "sharpness": 723.8
+  }
+ ],
+ "transitions": [],
+ "text": {
+  "overlay_s": 0.0,
+  "overlay_or_static_s": 0.0,
+  "tracks": [
+   {
+    "t0": 0.0,
+    "t1": 0.48,
+    "box": [
+     0.3177,
+     0.5312,
+     0.349,
+     0.5521
+    ],
+    "height_px1920": 40.0,
+    "kind": "noise",
+    "drift": 0.0,
+    "cam_speed": 8.57,
+    "text": "",
+    "conf": 0.0
+   },
+   {
+    "t0": 0.48,
+    "t1": 0.96,
+    "box": [
+     0.3581,
+     0.5302,
+     0.3893,
+     0.5521
+    ],
+    "height_px1920": 42.0,
+    "kind": "noise",
+    "drift": 0.0,
+    "cam_speed": 7.47,
+    "text": "",
+    "conf": 0.0
+   },
+   {
+    "t0": 0.96,
+    "t1": 1.44,
+    "box": [
+     0.3984,
+     0.5302,
+     0.4297,
+     0.5521
+    ],
+    "height_px1920": 42.0,
+    "kind": "noise",
+    "drift": 0.0,
+    "cam_speed": 9.67,
+    "text": "",
+    "conf": 0.0
+   }
+  ]
+ },
+ "palette": [
+  {
+   "hex": "#e2a670",
+   "share": 0.353
+  },
+  {
+   "hex": "#f0c395",
+   "share": 0.192
+  },
+  {
+   "hex": "#b47b56",
+   "share": 0.165
+  },
+  {
+   "hex": "#794431",
+   "share": 0.134
+  },
+  {
+   "hex": "#1b2124",
+   "share": 0.093
+  },
+  {
+   "hex": "#fdedd5",
+   "share": 0.064
+  }
+ ],
+ "colour": {
+  "brightness": 150.4,
+  "contrast": 58.4,
+  "saturation": 48.0,
+  "warmth": 84.7
+ },
+ "audio": {
+  "silent": true
+ },
+ "beat_sync": null,
+ "first2s": {
+  "cuts": 0,
+  "shots": 1,
+  "camera": [
+   "move"
+  ],
+  "overlay_text": false
+ }
+}
