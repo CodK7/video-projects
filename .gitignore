@@ -1,0 +1,18 @@
+# Dependencies and local environments (reinstall with `npm ci`)
+node_modules/
+.venv*/
+venv/
+__pycache__/
+*.pyc
+
+# Unfinished renders and OS / editor junk
+*.partial.mp4
+*.tmp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Never commit logins or keys
+.env
+.env.*
+*cookies*.txt
