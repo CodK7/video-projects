@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Template film</title>
+<style>
+  /* One display face, one UI face, one accent. Swap in the brand's real fonts:
+     @font-face { font-family: 'Brand Display'; src: url('../../assets/<name>/fonts/<file>.woff2') format('woff2'); font-display: block; }
+     and list them in createFilm({ fonts: ['700 100px "Brand Display"'] }) so they load before frame 0. */
+  :root {
+    --bg: #0d0d0b;
+    --ink: #f2efe6;
+    --dim: #8f8b80;
+    --accent: #ff5a1f;
+    --display: 'Bahnschrift', 'Arial Narrow', sans-serif;
+    --ui: 'Segoe UI', system-ui, sans-serif;
+  }
+  html, body { margin: 0; overflow: hidden; background: #000; }
+  html.preview body { background: #161616; height: 100vh; }
+
+  #stage { position: absolute; left: 0; top: 0; transform-origin: 0 0; overflow: hidden; background: var(--bg); color: var(--ink); }
+  /* Frames are painted by seek(t) only. */
+  #stage, #stage * { transition: none !important; animation: none !important; }
+  #stage > * { position: absolute; }
+
+  #grain { left: 0; top: 0; opacity: 0.07; mix-blend-mode: screen; pointer-events: none; }
+
+  .slab { left: 0; top: 0; height: 100%; background: var(--accent); transform-origin: 0 50%; }
+  .count {
+    left: 64px; bottom: 72px; margin: 0;
+    font: 700 220px/0.8 var(--display); font-stretch: 75%;
+    color: var(--bg); transform-origin: 0 100%;
+  }
+
+  .headline {
+    left: 0; top: 330px; margin: 0; white-space: nowrap; transform-origin: 0 100%;
+    font: 700 300px/0.86 var(--display); font-stretch: 75%;
+    text-transform: uppercase; letter-spacing: -0.01em;
+  }
+  .headline .m { display: inline-block; overflow: hidden; vertical-align: bottom; padding: 0 0.01em; }
+  .headline .l { display: inline-block; }
+
+  .sub { left: 0; top: 636px; margin: 0; font: 400 52px/1.2 var(--ui); color: var(--dim); letter-spacing: 0.01em; white-space: nowrap; }
+  .sub b { color: var(--ink); font-weight: 600; }
+
+  .bars { left: 1340px; top: 250px; width: 500px; height: 600px; }
+  .bars i { position: absolute; bottom: 0; width: 12px; background: var(--ink); transform-origin: 50% 100%; }
+  .bars i.on { background: var(--accent); }
+
+  #debug { left: 24px; top: 20px; font: 500 22px/1 Consolas, monospace; color: #0f0; display: none; }
+  html.debug #debug { display: block; }
+
+  #transport { position: fixed; left: 0; right: 0; bottom: 0; height: 44px; display: flex; gap: 12px; align-items: center; padding: 0 14px; background: #0a0a0a; color: #ccc; font: 13px system-ui, sans-serif; }
+  #transport input { flex: 1; }
+  #transport button { width: 64px; }
+</style>
+</head>
+<body>
+  <div id="stage">
+    <div class="slab"></div>
+    <p class="count"></p>
+    <h1 class="headline"></h1>
+    <p class="sub"><b>Seeded</b> · beat-synced</p>
+    <div class="bars"></div>
+    <canvas id="grain"></canvas>
+    <div id="debug"></div>
+  </div>
+  <script type="module" src="film.js"></script>
+</body>
+</html>

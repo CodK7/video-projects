@@ -1,0 +1,16 @@
+{
+  "duration": 3,
+  "bpm": 120,
+  "beats_per_bar": 4,
+  "style": "pulse",
+  "key": "A",
+  "scale": "minor",
+  "seed": 1,
+  "ending": "hit",
+  "lufs": -14,
+  "sfx": [
+    { "at": "beat:0", "type": "impact" },
+    { "at": "beat:2", "type": "whoosh", "gain": -2 },
+    { "at": "beat:4", "type": "click" }
+  ]
+}

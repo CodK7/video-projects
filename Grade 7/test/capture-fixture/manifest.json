@@ -1,0 +1,237 @@
+{
+  "name": "fixture",
+  "source_url": "http://127.0.0.1:8799/test/fixtures/site/",
+  "captured_at": "2026-11-05T09:11:17.743Z",
+  "tool": "tools/capture.mjs",
+  "logo": {
+    "file": "logos/logo.svg",
+    "from_asset": "logos/logo-inline-1.svg",
+    "reason": "SVG logo",
+    "width": 160,
+    "height": 40,
+    "source": "inline svg"
+  },
+  "colors": {
+    "backgrounds": [
+      {
+        "hex": "#f6f4ef",
+        "share": 0.94
+      },
+      {
+        "hex": "#ffffff",
+        "share": 0.057
+      },
+      {
+        "hex": "#2b59ff",
+        "share": 0.003
+      }
+    ],
+    "text": [
+      {
+        "hex": "#ffffff",
+        "share": 0.762
+      },
+      {
+        "hex": "#111318",
+        "share": 0.192
+      },
+      {
+        "hex": "#0000ee",
+        "share": 0.045
+      }
+    ],
+    "interactive": [
+      {
+        "hex": "#0000ee",
+        "share": 0.333
+      },
+      {
+        "hex": "#2b59ff",
+        "share": 0.333
+      },
+      {
+        "hex": "#ffffff",
+        "share": 0.333
+      }
+    ],
+    "css_variables": {
+      "--brand": "#2b59ff",
+      "--ink": "#111318"
+    }
+  },
+  "fonts": {
+    "headings": "\"Arial Black\", sans-serif",
+    "body": "Georgia, serif",
+    "ui": "Arial",
+    "loaded": []
+  },
+  "assets": [
+    {
+      "file": "images/image-001-photo.png",
+      "type": "image",
+      "from": "img",
+      "source": "http://127.0.0.1:8799/test/fixtures/site/img/photo.png",
+      "seen_as": "http://127.0.0.1:8799/test/fixtures/site/img/photo-300x200.png",
+      "alt": "photo (WordPress-style size suffix)",
+      "logo_score": 0,
+      "bytes": 7120,
+      "sha1": "fbfd53a35beb8a3c6633af6af534af4e75f7d1df",
+      "width": 1600,
+      "height": 1000
+    },
+    {
+      "file": "images/image-002-hero.png",
+      "type": "image",
+      "from": "img",
+      "source": "http://127.0.0.1:8799/test/fixtures/site/img/hero.png",
+      "seen_as": "http://127.0.0.1:8799/test/fixtures/site/img/hero_800x.png",
+      "alt": "hero (Shopify-style size suffix)",
+      "logo_score": -3,
+      "bytes": 11186,
+      "sha1": "6e213d222994cbbe2aa4788d1d01e2bffcab777a",
+      "width": 2400,
+      "height": 1200
+    },
+    {
+      "file": "images/image-003-thumb.png",
+      "type": "image",
+      "from": "img",
+      "source": "http://127.0.0.1:8799/test/fixtures/site/img/thumb.png",
+      "seen_as": "http://127.0.0.1:8799/test/fixtures/site/img/thumb.png?w=200&h=100",
+      "alt": "thumb (query resize params)",
+      "logo_score": -3,
+      "bytes": 3483,
+      "sha1": "75c53cb6bcf095de14485cb84b64b45822a7b402",
+      "width": 1200,
+      "height": 600
+    },
+    {
+      "file": "images/image-005-lazy.png",
+      "type": "image",
+      "from": "img",
+      "source": "http://127.0.0.1:8799/test/fixtures/site/img/lazy.png",
+      "alt": "lazy loaded",
+      "logo_score": -3,
+      "bytes": 3698,
+      "sha1": "3acc0b085dc415a26c9898bd6d9afecc117bfdf2",
+      "width": 1000,
+      "height": 700
+    },
+    {
+      "file": "images/image-006-poster.png",
+      "type": "image",
+      "from": "video poster",
+      "source": "http://127.0.0.1:8799/test/fixtures/site/img/poster.png",
+      "bytes": 4349,
+      "sha1": "06a8fd2944df24243246dae1a9488a4e82b48ea4",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "file": "videos/video-007-clip.webm",
+      "type": "video",
+      "from": "video",
+      "source": "http://127.0.0.1:8799/test/fixtures/site/media/clip.webm",
+      "bytes": 19730,
+      "sha1": "fd338180930b44a69e3ff43fcd692fd74ce36531",
+      "width": 640,
+      "height": 360,
+      "duration": 1
+    },
+    {
+      "file": "images/image-008-bg.png",
+      "type": "image",
+      "from": "css-background",
+      "source": "http://127.0.0.1:8799/test/fixtures/site/img/bg.png",
+      "logo_score": -2,
+      "bytes": 8654,
+      "sha1": "72504a7063f7c63b921c0a406e56e9f47f3f9e2b",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/social-share-009-share.png",
+      "type": "social-share",
+      "from": "og:image",
+      "source": "http://127.0.0.1:8799/test/fixtures/site/img/share.png",
+      "bytes": 3652,
+      "sha1": "90f7ff1d9f88f976ab5684a89aee47968501d1f4",
+      "width": 1200,
+      "height": 630
+    },
+    {
+      "file": "logos/app-icon-010-icon-180.png",
+      "type": "app-icon",
+      "from": "link rel=apple-touch-icon",
+      "source": "http://127.0.0.1:8799/test/fixtures/site/img/icon-180.png",
+      "declared_size": 180,
+      "bytes": 517,
+      "sha1": "b8580923b281d0e50540c7130b7bf8af7725d73b",
+      "width": 180,
+      "height": 180
+    },
+    {
+      "file": "logos/icon-011-favicon-32.png",
+      "type": "icon",
+      "from": "link rel=icon",
+      "source": "http://127.0.0.1:8799/test/fixtures/site/img/favicon-32.png",
+      "declared_size": null,
+      "bytes": 134,
+      "sha1": "9b5b5e661dcdb31fcbd6d66282eacfe56b5605ab",
+      "width": 32,
+      "height": 32
+    },
+    {
+      "file": "logos/logo-inline-1.svg",
+      "type": "logo",
+      "from": "inline svg",
+      "logo_score": 11,
+      "bytes": 417,
+      "width": 160,
+      "height": 40,
+      "vector": true
+    }
+  ],
+  "skipped": [
+    {
+      "url": "http://127.0.0.1:8799/test/fixtures/site/img/pixel.png",
+      "reason": "tiny 1x1"
+    }
+  ],
+  "final_url": "http://127.0.0.1:8799/test/fixtures/site/",
+  "title": "Fixture Site — capture.mjs test page",
+  "description": "Brand-free local page used to test tools/capture.mjs",
+  "theme_color": "#2b59ff",
+  "screenshots": [
+    {
+      "file": "screenshots/viewport-top.png",
+      "label": "first viewport"
+    },
+    {
+      "file": "screenshots/full-page.png",
+      "label": "full page (first 5865px)"
+    },
+    {
+      "file": "screenshots/section-01.png",
+      "label": "div — Hero headline"
+    },
+    {
+      "file": "screenshots/section-02.png",
+      "label": "section — Products"
+    },
+    {
+      "file": "screenshots/section-03.png",
+      "label": "section — Lazy section"
+    }
+  ],
+  "summary": {
+    "image": 6,
+    "video": 1,
+    "social-share": 1,
+    "app-icon": 1,
+    "icon": 1,
+    "logo": 1,
+    "screenshots": 5,
+    "skipped": 1
+  }
+}

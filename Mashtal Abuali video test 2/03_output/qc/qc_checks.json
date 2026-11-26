@@ -1,0 +1,402 @@
+{
+ "scale_max": {
+  "corn_seed": 1.296,
+  "soil_bag": 1.295,
+  "guava_fruit": 1.289,
+  "lambaj_fruit": 1.276,
+  "lemon_seedling": 1.274,
+  "moringa": 1.26,
+  "bougainvillea": 1.258,
+  "tiller_wm450": 1.242,
+  "rose": 1.239,
+  "guava_worker": 1.239,
+  "picking_pole": 1.239,
+  "zam_rows": 1.239,
+  "adenium": 1.217,
+  "tillers_shop": 1.209,
+  "storefront": 1.2,
+  "scatto": 1.175,
+  "knife_graft_tw": 1.15,
+  "timer_orange": 1.134,
+  "fruit_bags": 1.102,
+  "knife_colombia": 1.071,
+  "timer_black": 1.071,
+  "timer_mint": 1.07,
+  "knife_saqar": 0.997,
+  "balang": 0.979,
+  "watermelon_seed": 0.972,
+  "bean_seed": 0.971,
+  "strawberry_pot": 0.95,
+  "lemon_rows": 0.881,
+  "logo_mark": 0.838,
+  "knife_graft440": 0.78
+ },
+ "scale_fail": {},
+ "text_size_fail": [],
+ "text_zone_fail": [],
+ "text_zone_fail_count": 0,
+ "product_zone_fail": {},
+ "events": [
+  {
+   "k": 0,
+   "t": -0.006,
+   "frame": 0,
+   "grid_t": 0.0,
+   "off_frames": -0.19,
+   "label": "hook frame 0: بالنج seedlings + \"ازرع\""
+  },
+  {
+   "k": 1,
+   "t": 0.512,
+   "frame": 15,
+   "grid_t": 0.5,
+   "off_frames": 0.35,
+   "label": "slice 1 -> grafting knife 440A card + \"اعتنِ\""
+  },
+  {
+   "k": 2,
+   "t": 0.994,
+   "frame": 30,
+   "grid_t": 1.0,
+   "off_frames": -0.19,
+   "label": "slice 2 -> guava with fruit in the leaf + \"اقطف\" (accent)"
+  },
+  {
+   "k": 3,
+   "t": 1.494,
+   "frame": 45,
+   "grid_t": 1.5,
+   "off_frames": -0.17,
+   "label": "swash draws under \"اقطف\""
+  },
+  {
+   "k": 4,
+   "t": 1.995,
+   "frame": 60,
+   "grid_t": 2.0,
+   "off_frames": -0.15,
+   "label": "cut to cream: headline \"ازرع\" + pill; lemon seedling"
+  },
+  {
+   "k": 6,
+   "t": 2.992,
+   "frame": 90,
+   "grid_t": 3.0,
+   "off_frames": -0.24,
+   "label": "moringa slides in / pill \"شتلة المورنجا\""
+  },
+  {
+   "k": 8,
+   "t": 3.996,
+   "frame": 120,
+   "grid_t": 4.0,
+   "off_frames": -0.1,
+   "label": "push: the pot replaces the seedlings / pill \"أصص\""
+  },
+  {
+   "k": 10,
+   "t": 4.993,
+   "frame": 150,
+   "grid_t": 5.0,
+   "off_frames": -0.19,
+   "label": "burst card pops: watermelon_seed / pill \"بذور\""
+  },
+  {
+   "k": 10.5,
+   "t": 5.244,
+   "frame": 157,
+   "grid_t": 5.25,
+   "off_frames": -0.16,
+   "label": "burst card pops: bean_seed / pill \"بذور\""
+  },
+  {
+   "k": 11,
+   "t": 5.505,
+   "frame": 165,
+   "grid_t": 5.5,
+   "off_frames": 0.18,
+   "label": "burst card pops: corn_seed / pill \"بذور\""
+  },
+  {
+   "k": 11.5,
+   "t": 5.742,
+   "frame": 172,
+   "grid_t": 5.75,
+   "off_frames": -0.23,
+   "label": "burst card pops: soil_bag / pill \"تربة\""
+  },
+  {
+   "k": 12,
+   "t": 5.995,
+   "frame": 180,
+   "grid_t": 5.999,
+   "off_frames": -0.15,
+   "label": "burst card pops: tiller_wm450 / pill \"حراثات\""
+  },
+  {
+   "k": 12.5,
+   "t": 6.254,
+   "frame": 188,
+   "grid_t": 6.249,
+   "off_frames": 0.15,
+   "label": "burst card pops: tillers_shop / pill \"حراثات\""
+  },
+  {
+   "k": 13,
+   "t": 6.507,
+   "frame": 195,
+   "grid_t": 6.499,
+   "off_frames": 0.22,
+   "label": "flower card drops: bougainvillea / pill \"ورد جهنمي\" (burst cards fall away)"
+  },
+  {
+   "k": 14,
+   "t": 6.996,
+   "frame": 210,
+   "grid_t": 6.999,
+   "off_frames": -0.11,
+   "label": "flower card drops: rose / pill \"ورد كشميري\""
+  },
+  {
+   "k": 15,
+   "t": 7.508,
+   "frame": 225,
+   "grid_t": 7.499,
+   "off_frames": 0.26,
+   "label": "flower card drops: adenium / pill \"أدينيوم\""
+  },
+  {
+   "k": 16,
+   "t": 7.993,
+   "frame": 240,
+   "grid_t": 7.999,
+   "off_frames": -0.19,
+   "label": "SLICE (blade line) -> olive, headline \"اعتنِ\"; grafting knife card"
+  },
+  {
+   "k": 18,
+   "t": 8.993,
+   "frame": 270,
+   "grid_t": 8.999,
+   "off_frames": -0.19,
+   "label": "card drops: knife_saqar / pill \"سكين صقر\""
+  },
+  {
+   "k": 20,
+   "t": 9.994,
+   "frame": 300,
+   "grid_t": 9.999,
+   "off_frames": -0.15,
+   "label": "card drops: knife_colombia / pill \"سكين كولومبيا\""
+  },
+  {
+   "k": 22,
+   "t": 10.991,
+   "frame": 330,
+   "grid_t": 10.999,
+   "off_frames": -0.24,
+   "label": "card drops: timer_orange / pill \"ري\""
+  },
+  {
+   "k": 23,
+   "t": 11.506,
+   "frame": 345,
+   "grid_t": 11.499,
+   "off_frames": 0.22,
+   "label": "card drops: timer_mint / pill \"ري\""
+  },
+  {
+   "k": 24,
+   "t": 11.994,
+   "frame": 360,
+   "grid_t": 11.999,
+   "off_frames": -0.15,
+   "label": "card drops: timer_black / pill \"ري\""
+  },
+  {
+   "k": 25,
+   "t": 12.517,
+   "frame": 375,
+   "grid_t": 12.499,
+   "off_frames": 0.53,
+   "label": "card drops: scatto / pill \"مبيدات\""
+  },
+  {
+   "k": 26,
+   "t": 12.994,
+   "frame": 390,
+   "grid_t": 12.999,
+   "off_frames": -0.15,
+   "label": "card drops: fruit_bags / pill \"أكياس حماية الثمار\""
+  },
+  {
+   "k": 27,
+   "t": 13.508,
+   "frame": 405,
+   "grid_t": 13.499,
+   "off_frames": 0.26,
+   "label": "motion start (not a hit): leaf begins to grow out of the fruit-bags card; its hit is beat 28"
+  },
+  {
+   "k": 28,
+   "t": 13.995,
+   "frame": 420,
+   "grid_t": 13.999,
+   "off_frames": -0.11,
+   "label": "leaf fills the frame: لمبج عماني with fruit, headline \"اقطف\""
+  },
+  {
+   "k": 30,
+   "t": 14.994,
+   "frame": 450,
+   "grid_t": 14.999,
+   "off_frames": -0.15,
+   "label": "pop \"شتلات\""
+  },
+  {
+   "k": 31,
+   "t": 15.505,
+   "frame": 465,
+   "grid_t": 15.499,
+   "off_frames": 0.18,
+   "label": "pop \"تثمر\""
+  },
+  {
+   "k": 32,
+   "t": 15.994,
+   "frame": 480,
+   "grid_t": 15.999,
+   "off_frames": -0.15,
+   "label": "pop \"فعلاً\" (accent) + swash, on the strongest lift"
+  },
+  {
+   "k": 34,
+   "t": 16.994,
+   "frame": 510,
+   "grid_t": 16.999,
+   "off_frames": -0.15,
+   "label": "card drops: picking_pole / pill \"أداة قطف الثمار\""
+  },
+  {
+   "k": 36,
+   "t": 17.995,
+   "frame": 540,
+   "grid_t": 17.998,
+   "off_frames": -0.11,
+   "label": "card drops: guava_worker / pill \"شتلات جوافة\""
+  },
+  {
+   "k": 37,
+   "t": 18.51,
+   "frame": 555,
+   "grid_t": 18.498,
+   "off_frames": 0.35,
+   "label": "card drops: lemon_rows / pill \"ليمون عماني\""
+  },
+  {
+   "k": 38,
+   "t": 18.992,
+   "frame": 570,
+   "grid_t": 18.998,
+   "off_frames": -0.2,
+   "label": "card drops: zam_rows / pill \"زام عماني\""
+  },
+  {
+   "k": 40,
+   "t": 19.995,
+   "frame": 600,
+   "grid_t": 19.998,
+   "off_frames": -0.11,
+   "label": "cut to cream: \"فرعين\" + storefront card"
+  },
+  {
+   "k": 41,
+   "t": 20.51,
+   "frame": 615,
+   "grid_t": 20.498,
+   "off_frames": 0.35,
+   "label": "pop \"لخدمتكم\""
+  },
+  {
+   "k": 42,
+   "t": 20.993,
+   "frame": 630,
+   "grid_t": 20.998,
+   "off_frames": -0.15,
+   "label": "pin pill \"فرع إزكي\""
+  },
+  {
+   "k": 43,
+   "t": 21.507,
+   "frame": 645,
+   "grid_t": 21.498,
+   "off_frames": 0.26,
+   "label": "pin pill \"فرع زكيت\""
+  },
+  {
+   "k": 44,
+   "t": 21.995,
+   "frame": 660,
+   "grid_t": 21.998,
+   "off_frames": -0.11,
+   "label": "held breath: the leaf lifts off the storefront card"
+  },
+  {
+   "k": 46,
+   "t": 22.996,
+   "frame": 690,
+   "grid_t": 22.998,
+   "off_frames": -0.07,
+   "label": "leaf closes into the badge, logo pops"
+  },
+  {
+   "k": 47,
+   "t": 23.502,
+   "frame": 705,
+   "grid_t": 23.498,
+   "off_frames": 0.13,
+   "label": "pop \"مشتل أبو علي\""
+  },
+  {
+   "k": 48,
+   "t": 23.994,
+   "frame": 720,
+   "grid_t": 23.998,
+   "off_frames": -0.11,
+   "label": "pop \"جودة..\""
+  },
+  {
+   "k": 49,
+   "t": 24.508,
+   "frame": 735,
+   "grid_t": 24.498,
+   "off_frames": 0.3,
+   "label": "pop \"تنوع..\""
+  },
+  {
+   "k": 50,
+   "t": 24.994,
+   "frame": 750,
+   "grid_t": 24.998,
+   "off_frames": -0.11,
+   "label": "pop \"ثقة\""
+  },
+  {
+   "k": 51,
+   "t": 25.505,
+   "frame": 765,
+   "grid_t": 25.498,
+   "off_frames": 0.22,
+   "label": "phone pill"
+  },
+  {
+   "k": 52,
+   "t": 26.0,
+   "frame": 780,
+   "grid_t": 25.998,
+   "off_frames": 0.06,
+   "label": "final hit: branches line + Google Maps line"
+  }
+ ],
+ "events_off_max_frames": 0.53
+}

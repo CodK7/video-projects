@@ -1,0 +1,35 @@
+{
+ "_": "Shared event times (s) for film.js and tools/mix.py, from voice/eleven/timeline.json. A slide is the colour wipe into a section; dialogue and lesson start with a title card that fills the gap.",
+ "duration": 153.526,
+ "slides": [
+  {
+   "t": 0.0,
+   "section": "intro"
+  },
+  {
+   "t": 12.135,
+   "section": "dialogue",
+   "card": "الحِوارُ",
+   "cardEnd": 13.285
+  },
+  {
+   "t": 33.207,
+   "section": "lesson",
+   "card": "شَرْحُ الدَّرْسِ",
+   "cardEnd": 34.357
+  },
+  {
+   "t": 124.549,
+   "section": "recall"
+  },
+  {
+   "t": 142.513,
+   "section": "summary"
+  }
+ ],
+ "think": [
+  130.597,
+  133.597
+ ],
+ "chime": 141.078
+}

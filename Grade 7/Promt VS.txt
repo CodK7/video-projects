@@ -1,0 +1,75 @@
+This session is ONLY for setting up a reusable motion design studio in this folder. Do NOT make any video or pick any brand. In a later, separate chat on this same project I will give you the video brief, so everything you build here must be documented well enough for a fresh session to pick it up from CLAUDE.md alone.
+
+Work through the phases in order and confirm each step briefly when it's done.
+
+## Phase 1 — Environment
+Check what's already installed and install ONLY what's missing:
+- Node 22+
+- ffmpeg
+- Python 3 with numpy, librosa and soundfile
+- yt-dlp and gallery-dl
+Then in the project root:
+- `npm init -y`
+- `npm i -D playwright && npx playwright install chromium`
+
+## Phase 2 — Studio tooling
+Build these reusable tools:
+- `tools/capture.mjs <url> <name>` — collects brand assets from a website (rules below) into `assets/<name>/` with a `manifest.json` (source URL, type, dimensions).
+- `render.mjs <film.html> <out.mp4>` — opens the film in Playwright, calls `window.seek(t)` for every frame (default 30 fps, 1920×1080, both configurable), pipes frames to ffmpeg, muxes the audio, outputs H.264 yuv420p CRF 16.
+- `tools/contact-sheet.mjs <film.html>` — renders one frame per beat into a single grid image.
+- `tools/audio.py` — synthesizes music + SFX to WAV, normalizes to -14 LUFS, and writes `beats.json` measured with librosa.
+- `films/_template/` — a starter film (HTML + JS) that already follows the render contract: exposes `window.seek(t)`, uses mulberry32 for seeded noise, loads `beats.json`.
+
+## Phase 3 — Project rules
+Create `CLAUDE.md` in the project root with the rules below, plus a short "Studio tools" section listing every tool from Phase 2 with its exact command and purpose. Also create `AGENTS.md` with the same content (a symlink is fine).
+
+<rules>
+# Motion studio rules
+
+## Render contract
+- Every film is a pure function of time: `window.seek(t)` paints frame t.
+- No CSS transitions, no setTimeout, no requestAnimationFrame in render mode, no state carried between frames. Seeded noise only (mulberry32), never Math.random.
+- Render with `node render.mjs`, encode H.264 yuv420p, CRF 16.
+
+## Look
+- Banned defaults: centered title on gradient, everything fading in, corner labels and frame borders, glow on UI chrome, generic particle bursts.
+- One display face, one UI face. One accent color unless the brief says otherwise.
+- Every 2 to 4 seconds something new must happen on screen.
+
+## Sound
+- Score and SFX are synthesized in code unless a track is supplied.
+- Place hits on the measured beat grid (`beats.json`). Loudness -14 LUFS.
+
+## Assets
+1. Websites → Playwright
+   - Open the site in a headless browser and scroll to the bottom so lazy-loaded images appear.
+   - Collect every image, CSS background image, video and social share image (og:image, twitter:image).
+   - Strip resize parameters from image URLs (e.g. `_800x`, `-300x200`, `?w=`) to download full-size originals, not thumbnails.
+   - Logo priority: SVG first, then the app icon, then the largest PNG.
+   - Also capture real screenshots of key sections at 2x device scale.
+   - Use the brand's real logo, colors, fonts and screenshots. Never redraw the UI.
+2. Instagram, Facebook, TikTok, YouTube → command-line tools
+   - `yt-dlp` for videos and reels.
+   - `gallery-dl` for photo posts and profile pictures.
+
+## Loop before you show me anything
+1. Render one frame per beat as a contact sheet and LOOK at it.
+2. Score it 1–10 on: hook in first 2s, readability at phone size, motion quality, variety, brand accuracy, sound sync.
+3. Fix the 3 worst problems. Repeat until every score is 8+.
+4. Only then do the full render.
+</rules>
+
+## Phase 4 — Smoke test
+Prove the pipeline works end to end with a throwaway test, no brand involved:
+- Generate a 3-second test track with `tools/audio.py`.
+- Render `films/_template/` to `test/smoke.mp4` and make a contact sheet.
+- Run the render twice and confirm the frames are identical (determinism check).
+- Confirm the MP4 is H.264 yuv420p with ffprobe.
+Keep the test output in `test/` so I can check it.
+
+## Finish
+Stop after the smoke test. Report:
+- What was installed vs. already present
+- The final folder structure
+- Smoke test results
+Then wait. The video brief comes in a new chat.

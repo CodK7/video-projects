@@ -1,0 +1,25 @@
+:root {
+  --brand-accent: #e4572e;
+  --brand-ink: #1b1b1b;
+  --brand-paper: #f6f1e7;
+  --font-display: Georgia, serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--brand-paper); color: var(--brand-ink); font: 18px/1.5 'Segoe UI', Arial, sans-serif; }
+h1, h2 { font-family: var(--font-display); font-weight: 700; }
+.site-header { display: flex; justify-content: space-between; align-items: center; padding: 20px 48px; }
+.brand { display: flex; gap: 12px; align-items: center; color: var(--brand-ink); text-decoration: none; font-weight: 700; }
+.brand-mark { fill: var(--brand-accent); }
+nav a { margin-left: 24px; color: var(--brand-ink); }
+.btn { background: var(--brand-accent); color: #fff; padding: 10px 18px; border-radius: 4px; text-decoration: none; }
+.hero { min-height: 560px; padding: 120px 48px; background: #222 url(media/hero-bg.jpg) center / cover; color: #fff; }
+.hero h1 { font-size: 96px; margin: 0; }
+.badge { position: relative; padding-left: 40px; }
+.badge::before { content: ''; position: absolute; left: 0; top: -4px; width: 32px; height: 32px; background: url(media/badge.png) center / contain no-repeat; }
+.work, .lazy-zone, .reel { padding: 48px; }
+.work img { max-width: 420px; height: auto; margin: 8px; vertical-align: top; }
+.spacer { height: 2600px; background: linear-gradient(var(--brand-paper), #ebe3d3); }
+.lazy-bg { width: 600px; height: 300px; background-size: cover; margin-top: 16px; }
+footer { padding: 48px; background: var(--brand-ink); color: #fff; }
+footer a { color: #fff; margin-right: 16px; }
+#onetrust-banner-sdk { position: fixed; left: 0; right: 0; bottom: 0; padding: 32px; background: #000; color: #fff; z-index: 99; font-size: 24px; }

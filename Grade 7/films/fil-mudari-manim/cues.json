@@ -1,0 +1,33 @@
+{
+ "_": "Shared event times (s) for film.js and tools/mix.py, from voice/eleven/timeline.json. A slide is the colour wipe into a section; the lesson starts with a title card that fills the gap; the dialogue (one line) starts straight after its wipe. The recall wipe waits 1 s after the last jazm line so its drawing settles first.",
+ "duration": 134.275,
+ "slides": [
+  {
+   "t": 0.0,
+   "section": "intro"
+  },
+  {
+   "t": 2.623,
+   "section": "dialogue"
+  },
+  {
+   "t": 10.735,
+   "section": "lesson",
+   "card": "شَرْحُ الدَّرْسِ",
+   "cardEnd": 11.985
+  },
+  {
+   "t": 108.477,
+   "section": "recall"
+  },
+  {
+   "t": 129.141,
+   "section": "end"
+  }
+ ],
+ "think": [
+  114.675,
+  119.675
+ ],
+ "chime": 127.706
+}

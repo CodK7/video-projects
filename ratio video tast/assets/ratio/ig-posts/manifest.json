@@ -1,0 +1,795 @@
+{
+ "name": "ratio",
+ "source": "https://www.instagram.com/ratio_om/",
+ "platform": "instagram",
+ "method": "playwright public pages, logged out (scratch script)",
+ "capturedAt": "2026-10-28T15:07:08.503Z",
+ "posts": [
+  {
+   "code": "DfB2Lb9iFWY",
+   "takenAt": 1793170802,
+   "caption": "تجربة متنوعة لسندويشات الساوردو صارت متوفرة في جميع فروعنا 😍"
+  },
+  {
+   "code": "DeOb5jgIHYm",
+   "takenAt": 1791445799,
+   "caption": "طازجة يوميـا .."
+  },
+  {
+   "code": "DeGlBZgoPzY",
+   "takenAt": 1791183614,
+   "caption": "Not just food , not just a place , it’s whole mood !"
+  },
+  {
+   "code": "DeBcW3woZn4",
+   "takenAt": 1791009822,
+   "caption": "قهـوة مزاجـك جاهـزة"
+  },
+  {
+   "code": "Dd6wCk3iBDK",
+   "takenAt": 1790785251,
+   "caption": "⁨\tاستمتعوا بتجربة حصرية لمحاصيل ratio في #يوم_القهوة_العالمي \nالتجربة متوفرة غداً في جميع فروعنا⁩"
+  },
+  {
+   "code": "Dd4lcFWIPQg",
+   "takenAt": 1790749807,
+   "caption": "صباحـات تأتي على مهــل"
+  },
+  {
+   "code": "Ddw1zF2oupa",
+   "takenAt": 1790492407,
+   "caption": "هـو بيتـك و مكانــك"
+  },
+  {
+   "code": "Ddmp7dboTGj",
+   "takenAt": 1790146804,
+   "caption": "ايش هي نكهتك المفضلة من الماتشا ؟"
+  },
+  {
+   "code": "DdfMixXorFD",
+   "takenAt": 1789887605,
+   "caption": "⁨\tبداية منعشة ليومك 👌⁩"
+  },
+  {
+   "code": "DdYaLsbokJw",
+   "takenAt": 1789632946,
+   "caption": "منعشة في تفاصيلها"
+  },
+  {
+   "code": "DdD3Q8aiFOc",
+   "takenAt": 1788943545,
+   "caption": "قائمة متنوعة من المخبوزات نصنعها طازجة كل يوم"
+  },
+  {
+   "code": "Da0d8EXDLnE",
+   "takenAt": 1784131983,
+   "caption": "أجواء الافتتاح كما كانت 📸"
+  },
+  {
+   "code": "DaieRQcCLhL",
+   "takenAt": 1783528177,
+   "caption": "ريشيـــو PDO\nنفتح أبواب فرعنا السادس في شركة تنمية نفط عمان \nحكاية جديدة نكتبها معكم في حب القهوة ،،، شكرا لكم عائلة ريشيـو ❤️"
+  },
+  {
+   "code": "DZWyodIiK5b",
+   "takenAt": 1780988702,
+   "caption": "صباح يبدا بكوب قهوة وافطار يكمل مزاج اليوم"
+  },
+  {
+   "code": "DZRog27iKIC",
+   "takenAt": 1780815601,
+   "caption": "صباحات ريشيو 🍃\nافطار يناسب بداية يومك"
+  },
+  {
+   "code": "DZJ6I4ciDo1",
+   "takenAt": 1780556407,
+   "caption": "صباحات ريشيو .. تبدا بمشروبك المفضل و تنتهي بافطار مُختلف"
+  },
+  {
+   "code": "DY2O9OmCEJ_",
+   "takenAt": 1779896270,
+   "caption": "بكم يكتمـل العـيد ❤️"
+  },
+  {
+   "code": "DYl2-R7CDVW",
+   "takenAt": 1779346800,
+   "caption": "نيترو مود On 🔥\n\n‎متوفر الآن في فرع #القرم فقط"
+  },
+  {
+   "code": "DYguxPoCMwq",
+   "takenAt": 1779174752,
+   "caption": "‎للفخامة طعم لذيذ\nNitro Orange Cream 🔥\n\nمتوفر الآن في فرع #القرم فقط"
+  },
+  {
+   "code": "DYbl9qMowyn",
+   "takenAt": 1779002375,
+   "caption": "رشفة مخملية بنكهة جريئة 👌\n\nمتوفر الآن في فرع #القرم فقط"
+  },
+  {
+   "code": "DYT1ZcAiBtI",
+   "takenAt": 1778742000,
+   "caption": "تفاصيل صغيرة تصنع الفارق"
+  },
+  {
+   "code": "DYCtF_6CBro",
+   "takenAt": 1778167240,
+   "caption": "مكانك لقضاء أجمل الأوقات ✨"
+  },
+  {
+   "code": "DX9oERjiGsf",
+   "takenAt": 1777996800,
+   "caption": "نصيبك من الانتعاش لهذا اليوم 👌\n\nمتوفر الآن في فرع #القرم فقط"
+  },
+  {
+   "code": "DXzQztuCB97",
+   "takenAt": 1777649129,
+   "caption": "تفاصيـل تُصنع بعناية \nخليكم جاهزين 🔥"
+  },
+  {
+   "code": "DXCAZy1iIJF",
+   "takenAt": 1775996326,
+   "caption": "انعكاسٌ لمزاجك 🎶"
+  },
+  {
+   "code": "DW0hOdOiIvE",
+   "takenAt": 1775543772,
+   "caption": "ماتشـا ريشـيو \nجربه مع نكهتك المفضلة واستمتع :\n\n• الفراولة \n• ⁠الورد \n• ⁠كلاودي \n• ⁠سويتي \n• ⁠فانيلا \n• ⁠كراميل"
+  }
+ ],
+ "assets": [
+  {
+   "file": "DfB2Lb9iFWY-01.jpg",
+   "type": "image",
+   "sourceUrl": "https://www.instagram.com/p/DfB2Lb9iFWY/",
+   "slide": 1,
+   "takenAt": "2026-10-28T07:00:02.000Z",
+   "alt": "Photo by Ratio cafe on October 28, 2026. May be an image of couscous, salmon, plate and text.",
+   "bytes": 3873297,
+   "width": 3097,
+   "height": 4095,
+   "codec": "mjpeg"
+  },
+  {
+   "file": "DfB2Lb9iFWY-02.jpg",
+   "type": "image",
+   "sourceUrl": "https://www.instagram.com/p/DfB2Lb9iFWY/",
+   "slide": 2,
+   "takenAt": "2026-10-28T07:00:02.000Z",
+   "alt": "Photo by Ratio cafe on October 28, 2026. May be an image of club sandwich and text.",
+   "bytes": 3477996,
+   "width": 3097,
+   "height": 4095,
+   "codec": "mjpeg"
+  },
+  {
+   "file": "DfB2Lb9iFWY-03.jpg",
+   "type": "image",
+   "sourceUrl": "https://www.instagram.com/p/DfB2Lb9iFWY/",
+   "slide": 3,
+   "takenAt": "2026-10-28T07:00:02.000Z",
+   "alt": "Photo by Ratio cafe on October 28, 2026. May be an image of text.",
+   "bytes": 4464503,
+   "width": 3097,
+   "height": 4095,
+   "codec": "mjpeg"
+  },
+  {
+   "file": "DeOb5jgIHYm-01.jpg",
+   "type": "image",
+   "sourceUrl": "https://www.instagram.com/p/DeOb5jgIHYm/",
+   "slide": 1,
+   "takenAt": "2026-10-08T07:49:59.000Z",
+   "alt": "Photo by Ratio cafe on October 08, 2026. May be an image of cinnamon roll, babka, sweet roll, buns, caramel and text.",
+   "bytes": 1184935,
+   "width": 1881,
+   "height": 2352,
+   "codec": "mjpeg"
+  },
+  {
+   "file": "DeGlBZgoPzY-01.jpg",
+   "type": "image",
+   "sourceUrl": "https://www.instagram.com/p/DeGlBZgoPzY/",
+   "slide": 1,
+   "takenAt": "2026-10-05T07:00:14.000Z",
+   "alt": "Photo by Ratio cafe on October 05, 2026. May be an image of text.",
+   "bytes": 3997813,
+   "width": 3277,
+   "height": 4096,
+   "codec": "mjpeg"
+  },
+  {
+   "file": "DeBcW3woZn4-01.jpg",
+   "type": "image",
+   "sourceUrl": "https://www.instagram.com/p/DeBcW3woZn4/",
+   "slide": 1,
+   "takenAt": "2026-10-03T06:43:42.000Z",
+   "alt": "Photo by Ratio cafe on October 02, 2026. May be an image of coffee cup, granola, juice, tea and text.",
+   "bytes": 4220695,
+   "width": 3274,
+   "height": 4096,
+   "codec": "mjpeg"
+  },
+  {
+   "file": "Dd6wCk3iBDK-01.mp4",
+   "type": "video",
+   "sourceUrl": "https://www.instagram.com/p/Dd6wCk3iBDK/",
+   "slide": 1,
+   "takenAt": "2026-09-30T16:20:51.000Z",
+   "alt": "Video by Ratio cafe on September 30, 2026. May be an image of cablecar, train and text.",
+   "bytes": 183316,
+   "width": 720,
+   "height": 900,
+   "codec": "h264",
+   "duration": 2.528,
+   "fps": "25/1",
+   "audio": true
+  },
+  {
+   "file": "Dd6wCk3iBDK-02.jpg",
+   "type": "image",
+   "sourceUrl": "https://www.instagram.com/p/Dd6wCk3iBDK/",
+   "slide": 2,
+   "takenAt": "2026-09-30T16:20:51.000Z",
+   "alt": "Photo by Ratio cafe on September 30, 2026. May be an image of coffee cup, cup, tea, teacup, saucer and text.",
+   "bytes": 2329879,
+   "width": 3277,
+   "height": 4096,
+   "codec": "mjpeg"
+  },
+  {
+   "file": "Dd6wCk3iBDK-03.mp4",
+   "type": "video",
+   "sourceUrl": "https://www.instagram.com/p/Dd6wCk3iBDK/",
+   "slide": 3,
+   "takenAt": "2026-09-30T16:20:51.000Z",
+   "alt": "Video by Ratio cafe on September 30, 2026. May be an image of cup, cornflower and text.",
+   "bytes": 700969,
+   "width": 720,
+   "height": 900,
+   "codec": "h264",
+   "duration": 6.29,
+   "fps": "25/1",
+   "audio": true
+  },
+  {
+   "file": "Dd6wCk3iBDK-04.jpg",
+   "type": "image",
+   "sourceUrl": "https://www.instagram.com/p/Dd6wCk3iBDK/",
+   "slide": 4,
+   "takenAt": "2026-09-30T16:20:51.000Z",
+   "alt": "Photo by Ratio cafe on September 30, 2026. May be an image of one or more people, people standing and text.",
+   "bytes": 2368360,
+   "width": 3277,
+   "height": 4096,
+   "codec": "mjpeg"
+  },
+  {
+   "file": "Dd4lcFWIPQg-01.jpg",
+   "type": "image",
+   "sourceUrl": "https://www.instagram.com/p/Dd4lcFWIPQg/",
+   "slide": 1,
+   "takenAt": "2026-09-30T06:30:07.000Z",
+   "alt": "Photo by Ratio cafe on September 29, 2026. May be an image of poached egg, egg yolk, scotch egg, hollandaise and text.",
+   "bytes": 4275592,
+   "width": 3274,
+   "height": 4096,
+   "codec": "mjpeg"
+  },
+  {
+   "file": "Ddw1zF2oupa-01.jpg",
+   "type": "image",
+   "sourceUrl": "https://www.instagram.com/p/Ddw1zF2oupa/",
+   "slide": 1,
+   "takenAt": "2026-09-27T07:00:07.000Z",
+   "alt": "Photo by Ratio cafe on September 27, 2026. May be an image of wind chime, grocery bag, clothes hanger, rack, poster and text.",
+   "bytes": 4492618,
+   "width": 3277,
+   "height": 4096,
+   "codec": "mjpeg"
+  },
+  {
+   "file": "Ddmp7dboTGj-01.jpg",
+   "type": "image",
+   "sourceUrl": "https://www.instagram.com/p/Ddmp7dboTGj/",
+   "slide": 1,
+   "takenAt": "2026-09-23T07:00:04.000Z",
+   "alt": "Photo by Ratio cafe on September 23, 2026. May be an image of dessert, smoothie, tea, juice and text.",
+   "bytes": 3873392,
+   "width": 3274,
+   "height": 4096,
+   "codec": "mjpeg"
+  },
+  {
+   "file": "DdfMixXorFD-01.jpg",
+   "type": "image",
+   "sourceUrl": "https://www.instagram.com/p/DdfMixXorFD/",
+   "slide": 1,
+   "takenAt": "2026-09-20T07:00:05.000Z",
+   "alt": "Photo by Ratio cafe on September 20, 2026. May be an image of banana, granola, juice, yogurt, bowl, strawberry, smoothie and text.",
+   "bytes": 4276399,
+   "width": 3274,
+   "height": 4096,
+   "codec": "mjpeg"
+  },
+  {
+   "file": "DdYaLsbokJw-01.jpg",
+   "type": "image",
+   "sourceUrl": "https://www.instagram.com/p/DdYaLsbokJw/",
+   "slide": 1,
+   "takenAt": "2026-09-17T08:15:46.000Z",
+   "alt": "Photo by Ratio cafe on September 17, 2026. May be an image of text.",
+   "bytes": 2194907,
+   "width": 3274,
+   "height": 4096,
+   "codec": "mjpeg"
+  },
+  {
+   "file": "DdD3Q8aiFOc-01.jpg",
+   "type": "image",
+   "sourceUrl": "https://www.instagram.com/p/DdD3Q8aiFOc/",
+   "slide": 1,
+   "takenAt": "2026-09-09T08:45:45.000Z",
+   "alt": "Photo by Ratio cafe on September 09, 2026. May be an image of tart, babka, potpie, baguette, croissant, pie and text.",
+   "bytes": 2578022,
+   "width": 3277,
+   "height": 4096,
+   "codec": "mjpeg"
+  },
+  {
+   "file": "DdD3Q8aiFOc-02.jpg",
+   "type": "image",
+   "sourceUrl": "https://www.instagram.com/p/DdD3Q8aiFOc/",
+   "slide": 2,
+   "takenAt": "2026-09-09T08:45:45.000Z",
+   "alt": "Photo by Ratio cafe on September 09, 2026. May be an image of ‎babka, turnover, croissant and ‎text that says '‎Pizza Danish البيتزا دانش K ባ+ Cheese Croissant الجبن کرواسون‎'‎‎.",
+   "bytes": 3047766,
+   "width": 3277,
+   "height": 4096,
+   "codec": "mjpeg"
+  },
+  {
+   "file": "DdD3Q8aiFOc-03.jpg",
+   "type": "image",
+   "sourceUrl": "https://www.instagram.com/p/DdD3Q8aiFOc/",
+   "slide": 3,
+   "takenAt": "2026-09-09T08:45:45.000Z",
+   "alt": "Photo by Ratio cafe on September 09, 2026. May be an image of ‎babka, turnover, pie, croissant and ‎text that says '‎MILA mIT تحلسسه ቀሰሰ Plain Croissant سادة کرواسون Almond Croissant اللوز كرواسون‎'‎‎.",
+   "bytes": 2462425,
+   "width": 3277,
+   "height": 4096,
+   "codec": "mjpeg"
+  },
+  {
+   "file": "DdD3Q8aiFOc-04.jpg",
+   "type": "image",
+   "sourceUrl": "https://www.instagram.com/p/DdD3Q8aiFOc/",
+   "slide": 4,
+   "takenAt": "2026-09-09T08:45:45.000Z",
+   "alt": "Photo by Ratio cafe on September 09, 2026. May be an image of baguette, babka, strawberry, turnover, pie, croissant and text.",
+   "bytes": 2730999,
+   "width": 3277,
+   "height": 4096,
+   "codec": "mjpeg"
+  },
+  {
+   "file": "DdD3Q8aiFOc-05.jpg",
+   "type": "image",
+   "sourceUrl": "https://www.instagram.com/p/DdD3Q8aiFOc/",
+   "slide": 5,
+   "takenAt": "2026-09-09T08:45:45.000Z",
+   "alt": "Photo by Ratio cafe on September 09, 2026. May be an image of ‎pie, bread, pastry, fudge and ‎text that says '‎Pain Au Chocolat الشوكولاتة کرواسون‎'‎‎.",
+   "bytes": 3134417,
+   "width": 3277,
+   "height": 4096,
+   "codec": "mjpeg"
+  },
+  {
+   "file": "Da0d8EXDLnE-01.jpg",
+   "type": "image",
+   "sourceUrl": "https://www.instagram.com/p/Da0d8EXDLnE/",
+   "slide": 1,
+   "takenAt": "2026-07-15T16:13:03.000Z",
+   "alt": "Photo by Ratio cafe on July 15, 2026.",
+   "bytes": 594573,
+   "width": 1440,
+   "height": 1920,
+   "codec": "mjpeg"
+  },
+  {
+   "file": "Da0d8EXDLnE-02.jpg",
+   "type": "image",
+   "sourceUrl": "https://www.instagram.com/p/Da0d8EXDLnE/",
+   "slide": 2,
+   "takenAt": "2026-07-15T16:13:03.000Z",
+   "alt": "Photo by Ratio cafe on July 15, 2026.",
+   "bytes": 578342,
+   "width": 1440,
+   "height": 1919,
+   "codec": "mjpeg"
+  },
+  {
+   "file": "Da0d8EXDLnE-03.jpg",
+   "type": "image",
+   "sourceUrl": "https://www.instagram.com/p/Da0d8EXDLnE/",
+   "slide": 3,
+   "takenAt": "2026-07-15T16:13:03.000Z",
+   "alt": "Photo by Ratio cafe on July 15, 2026.",
+   "bytes": 470057,
+   "width": 1440,
+   "height": 1920,
+   "codec": "mjpeg"
+  },
+  {
+   "file": "Da0d8EXDLnE-04.jpg",
+   "type": "image",
+   "sourceUrl": "https://www.instagram.com/p/Da0d8EXDLnE/",
+   "slide": 4,
+   "takenAt": "2026-07-15T16:13:03.000Z",
+   "alt": "Photo by Ratio cafe on July 15, 2026.",
+   "bytes": 393846,
+   "width": 1440,
+   "height": 1919,
+   "codec": "mjpeg"
+  },
+  {
+   "file": "Da0d8EXDLnE-05.jpg",
+   "type": "image",
+   "sourceUrl": "https://www.instagram.com/p/Da0d8EXDLnE/",
+   "slide": 5,
+   "takenAt": "2026-07-15T16:13:03.000Z",
+   "alt": "Photo by Ratio cafe on July 15, 2026.",
+   "bytes": 528997,
+   "width": 1440,
+   "height": 1919,
+   "codec": "mjpeg"
+  },
+  {
+   "file": "Da0d8EXDLnE-06.jpg",
+   "type": "image",
+   "sourceUrl": "https://www.instagram.com/p/Da0d8EXDLnE/",
+   "slide": 6,
+   "takenAt": "2026-07-15T16:13:03.000Z",
+   "alt": "Photo by Ratio cafe on July 15, 2026.",
+   "bytes": 768310,
+   "width": 1440,
+   "height": 1919,
+   "codec": "mjpeg"
+  },
+  {
+   "file": "Da0d8EXDLnE-07.jpg",
+   "type": "image",
+   "sourceUrl": "https://www.instagram.com/p/Da0d8EXDLnE/",
+   "slide": 7,
+   "takenAt": "2026-07-15T16:13:03.000Z",
+   "alt": "Photo by Ratio cafe on July 15, 2026.",
+   "bytes": 479687,
+   "width": 1440,
+   "height": 1919,
+   "codec": "mjpeg"
+  },
+  {
+   "file": "Da0d8EXDLnE-08.jpg",
+   "type": "image",
+   "sourceUrl": "https://www.instagram.com/p/Da0d8EXDLnE/",
+   "slide": 8,
+   "takenAt": "2026-07-15T16:13:03.000Z",
+   "alt": "Photo by Ratio cafe on July 15, 2026.",
+   "bytes": 486252,
+   "width": 1440,
+   "height": 1920,
+   "codec": "mjpeg"
+  },
+  {
+   "file": "DaieRQcCLhL-01.jpg",
+   "type": "image",
+   "sourceUrl": "https://www.instagram.com/p/DaieRQcCLhL/",
+   "slide": 1,
+   "takenAt": "2026-07-08T16:29:37.000Z",
+   "alt": "Photo by Ratio cafe on July 08, 2026.",
+   "bytes": 402707,
+   "width": 1440,
+   "height": 1800,
+   "codec": "mjpeg"
+  },
+  {
+   "file": "DaieRQcCLhL-02.jpg",
+   "type": "image",
+   "sourceUrl": "https://www.instagram.com/p/DaieRQcCLhL/",
+   "slide": 2,
+   "takenAt": "2026-07-08T16:29:37.000Z",
+   "alt": "Photo by Ratio cafe on July 08, 2026.",
+   "bytes": 185683,
+   "width": 1440,
+   "height": 1800,
+   "codec": "mjpeg"
+  },
+  {
+   "file": "DaieRQcCLhL-03.jpg",
+   "type": "image",
+   "sourceUrl": "https://www.instagram.com/p/DaieRQcCLhL/",
+   "slide": 3,
+   "takenAt": "2026-07-08T16:29:37.000Z",
+   "alt": "Photo by Ratio cafe on July 08, 2026.",
+   "bytes": 290196,
+   "width": 1440,
+   "height": 1800,
+   "codec": "mjpeg"
+  },
+  {
+   "file": "DaieRQcCLhL-04.jpg",
+   "type": "image",
+   "sourceUrl": "https://www.instagram.com/p/DaieRQcCLhL/",
+   "slide": 4,
+   "takenAt": "2026-07-08T16:29:37.000Z",
+   "alt": "Photo by Ratio cafe on July 08, 2026.",
+   "bytes": 270384,
+   "width": 1440,
+   "height": 1800,
+   "codec": "mjpeg"
+  },
+  {
+   "file": "DaieRQcCLhL-05.jpg",
+   "type": "image",
+   "sourceUrl": "https://www.instagram.com/p/DaieRQcCLhL/",
+   "slide": 5,
+   "takenAt": "2026-07-08T16:29:37.000Z",
+   "alt": "Photo by Ratio cafe on July 08, 2026.",
+   "bytes": 469141,
+   "width": 1440,
+   "height": 1800,
+   "codec": "mjpeg"
+  },
+  {
+   "file": "DaieRQcCLhL-06.jpg",
+   "type": "image",
+   "sourceUrl": "https://www.instagram.com/p/DaieRQcCLhL/",
+   "slide": 6,
+   "takenAt": "2026-07-08T16:29:37.000Z",
+   "alt": "Photo by Ratio cafe on July 08, 2026.",
+   "bytes": 191666,
+   "width": 1440,
+   "height": 1800,
+   "codec": "mjpeg"
+  },
+  {
+   "file": "DaieRQcCLhL-07.jpg",
+   "type": "image",
+   "sourceUrl": "https://www.instagram.com/p/DaieRQcCLhL/",
+   "slide": 7,
+   "takenAt": "2026-07-08T16:29:37.000Z",
+   "alt": "Photo by Ratio cafe on July 08, 2026.",
+   "bytes": 337845,
+   "width": 1440,
+   "height": 1800,
+   "codec": "mjpeg"
+  },
+  {
+   "file": "DaieRQcCLhL-08.jpg",
+   "type": "image",
+   "sourceUrl": "https://www.instagram.com/p/DaieRQcCLhL/",
+   "slide": 8,
+   "takenAt": "2026-07-08T16:29:37.000Z",
+   "alt": "Photo by Ratio cafe on July 08, 2026.",
+   "bytes": 226891,
+   "width": 1440,
+   "height": 1800,
+   "codec": "mjpeg"
+  },
+  {
+   "file": "DaieRQcCLhL-09.jpg",
+   "type": "image",
+   "sourceUrl": "https://www.instagram.com/p/DaieRQcCLhL/",
+   "slide": 9,
+   "takenAt": "2026-07-08T16:29:37.000Z",
+   "alt": "Photo by Ratio cafe on July 08, 2026.",
+   "bytes": 216895,
+   "width": 1440,
+   "height": 1800,
+   "codec": "mjpeg"
+  },
+  {
+   "file": "DaieRQcCLhL-10.jpg",
+   "type": "image",
+   "sourceUrl": "https://www.instagram.com/p/DaieRQcCLhL/",
+   "slide": 10,
+   "takenAt": "2026-07-08T16:29:37.000Z",
+   "alt": "Photo by Ratio cafe on July 08, 2026.",
+   "bytes": 306378,
+   "width": 1440,
+   "height": 1800,
+   "codec": "mjpeg"
+  },
+  {
+   "file": "DZWyodIiK5b-01.jpg",
+   "type": "image",
+   "sourceUrl": "https://www.instagram.com/p/DZWyodIiK5b/",
+   "slide": 1,
+   "takenAt": "2026-06-09T07:05:02.000Z",
+   "alt": "Photo by Ratio cafe on June 09, 2026.",
+   "bytes": 265084,
+   "width": 1424,
+   "height": 1899,
+   "codec": "mjpeg"
+  },
+  {
+   "file": "DZRog27iKIC-01.jpg",
+   "type": "image",
+   "sourceUrl": "https://www.instagram.com/p/DZRog27iKIC/",
+   "slide": 1,
+   "takenAt": "2026-06-07T07:00:01.000Z",
+   "alt": "Photo by Ratio cafe on June 07, 2026.",
+   "bytes": 272474,
+   "width": 1440,
+   "height": 1800,
+   "codec": "mjpeg"
+  },
+  {
+   "file": "DZJ6I4ciDo1-01.jpg",
+   "type": "image",
+   "sourceUrl": "https://www.instagram.com/p/DZJ6I4ciDo1/",
+   "slide": 1,
+   "takenAt": "2026-06-04T07:00:07.000Z",
+   "alt": "Photo by Ratio cafe on June 04, 2026.",
+   "bytes": 157202,
+   "width": 1424,
+   "height": 1899,
+   "codec": "mjpeg"
+  },
+  {
+   "file": "DY2O9OmCEJ_-01.jpg",
+   "type": "image",
+   "sourceUrl": "https://www.instagram.com/p/DY2O9OmCEJ_/",
+   "slide": 1,
+   "takenAt": "2026-05-27T15:37:50.000Z",
+   "alt": "Photo by Ratio cafe on May 27, 2026.",
+   "bytes": 352033,
+   "width": 1440,
+   "height": 1914,
+   "codec": "mjpeg"
+  },
+  {
+   "file": "DY2O9OmCEJ_-02.jpg",
+   "type": "image",
+   "sourceUrl": "https://www.instagram.com/p/DY2O9OmCEJ_/",
+   "slide": 2,
+   "takenAt": "2026-05-27T15:37:50.000Z",
+   "alt": "Photo by Ratio cafe on May 27, 2026.",
+   "bytes": 244274,
+   "width": 1440,
+   "height": 1914,
+   "codec": "mjpeg"
+  },
+  {
+   "file": "DYl2-R7CDVW-01.jpg",
+   "type": "image",
+   "sourceUrl": "https://www.instagram.com/p/DYl2-R7CDVW/",
+   "slide": 1,
+   "takenAt": "2026-05-21T07:00:00.000Z",
+   "alt": "Photo by Ratio cafe on May 21, 2026.",
+   "bytes": 213889,
+   "width": 1440,
+   "height": 1802,
+   "codec": "mjpeg"
+  },
+  {
+   "file": "DYguxPoCMwq-01.jpg",
+   "type": "image",
+   "sourceUrl": "https://www.instagram.com/p/DYguxPoCMwq/",
+   "slide": 1,
+   "takenAt": "2026-05-19T07:12:32.000Z",
+   "alt": "Photo by Ratio cafe on May 19, 2026.",
+   "bytes": 276880,
+   "width": 1440,
+   "height": 1798,
+   "codec": "mjpeg"
+  },
+  {
+   "file": "DYguxPoCMwq-02.jpg",
+   "type": "image",
+   "sourceUrl": "https://www.instagram.com/p/DYguxPoCMwq/",
+   "slide": 2,
+   "takenAt": "2026-05-19T07:12:32.000Z",
+   "alt": "Photo by Ratio cafe on May 19, 2026.",
+   "bytes": 244069,
+   "width": 1440,
+   "height": 1798,
+   "codec": "mjpeg"
+  },
+  {
+   "file": "DYbl9qMowyn-01.jpg",
+   "type": "image",
+   "sourceUrl": "https://www.instagram.com/p/DYbl9qMowyn/",
+   "slide": 1,
+   "takenAt": "2026-05-17T07:19:35.000Z",
+   "alt": "Photo by Ratio cafe on May 17, 2026.",
+   "bytes": 232129,
+   "width": 1440,
+   "height": 1800,
+   "codec": "mjpeg"
+  },
+  {
+   "file": "DYT1ZcAiBtI-01.jpg",
+   "type": "image",
+   "sourceUrl": "https://www.instagram.com/p/DYT1ZcAiBtI/",
+   "slide": 1,
+   "takenAt": "2026-05-14T07:00:00.000Z",
+   "alt": "Photo by Ratio cafe on May 14, 2026.",
+   "bytes": 267663,
+   "width": 1440,
+   "height": 1798,
+   "codec": "mjpeg"
+  },
+  {
+   "file": "DYCtF_6CBro-01.jpg",
+   "type": "image",
+   "sourceUrl": "https://www.instagram.com/p/DYCtF_6CBro/",
+   "slide": 1,
+   "takenAt": "2026-05-07T15:20:40.000Z",
+   "alt": "Photo by Ratio cafe on May 07, 2026.",
+   "bytes": 309614,
+   "width": 1440,
+   "height": 1919,
+   "codec": "mjpeg"
+  },
+  {
+   "file": "DYCtF_6CBro-02.jpg",
+   "type": "image",
+   "sourceUrl": "https://www.instagram.com/p/DYCtF_6CBro/",
+   "slide": 2,
+   "takenAt": "2026-05-07T15:20:40.000Z",
+   "alt": "Photo by Ratio cafe on May 07, 2026.",
+   "bytes": 153709,
+   "width": 1440,
+   "height": 1914,
+   "codec": "mjpeg"
+  },
+  {
+   "file": "DX9oERjiGsf-01.jpg",
+   "type": "image",
+   "sourceUrl": "https://www.instagram.com/p/DX9oERjiGsf/",
+   "slide": 1,
+   "takenAt": "2026-05-05T16:00:00.000Z",
+   "alt": "Photo by Ratio cafe on May 05, 2026.",
+   "bytes": 184270,
+   "width": 1440,
+   "height": 1802,
+   "codec": "mjpeg"
+  },
+  {
+   "file": "DXzQztuCB97-01.jpg",
+   "type": "image",
+   "sourceUrl": "https://www.instagram.com/p/DXzQztuCB97/",
+   "slide": 1,
+   "takenAt": "2026-05-01T15:25:29.000Z",
+   "alt": "Photo by Ratio cafe on May 01, 2026.",
+   "bytes": 163230,
+   "width": 1440,
+   "height": 1800,
+   "codec": "mjpeg"
+  },
+  {
+   "file": "DXCAZy1iIJF-01.jpg",
+   "type": "image",
+   "sourceUrl": "https://www.instagram.com/p/DXCAZy1iIJF/",
+   "slide": 1,
+   "takenAt": "2026-04-12T12:18:46.000Z",
+   "alt": "Photo by Ratio cafe on April 12, 2026.",
+   "bytes": 153126,
+   "width": 1440,
+   "height": 1920,
+   "codec": "mjpeg"
+  },
+  {
+   "file": "DW0hOdOiIvE-01.jpg",
+   "type": "image",
+   "sourceUrl": "https://www.instagram.com/p/DW0hOdOiIvE/",
+   "slide": 1,
+   "takenAt": "2026-04-07T06:36:12.000Z",
+   "alt": "Photo by Ratio cafe on April 06, 2026.",
+   "bytes": 148936,
+   "width": 1440,
+   "height": 1920,
+   "codec": "mjpeg"
+  }
+ ]
+}

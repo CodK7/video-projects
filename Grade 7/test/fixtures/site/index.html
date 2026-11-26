@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fixture Site — capture.mjs test page</title>
+<meta name="description" content="Brand-free local page used to test tools/capture.mjs">
+<meta name="theme-color" content="#2b59ff">
+<meta property="og:image" content="img/share.png">
+<meta name="twitter:image" content="img/share.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/icon-180.png">
+<link rel="icon" href="img/favicon-32.png">
+<style>
+  :root { --brand: #2b59ff; --ink: #111318; }
+  body { margin: 0; font-family: Georgia, serif; color: var(--ink); background: #f6f4ef; }
+  header { display: flex; align-items: center; padding: 20px 40px; background: #fff; }
+  .logo svg .mark { fill: var(--brand); }
+  h1 { font: 700 64px/1 "Arial Black", sans-serif; }
+  .hero { min-height: 520px; padding: 40px; background: url("img/bg.png") center/cover; color: #fff; }
+  section { padding: 40px; min-height: 400px; }
+  button { background: var(--brand); color: #fff; border: 0; padding: 14px 24px; font: 600 16px Arial; }
+  .spacer { height: 2400px; }
+</style>
+</head>
+<body>
+<header>
+  <a class="logo" href="/" aria-label="Fixture home">
+    <svg width="160" height="40" viewBox="0 0 160 40"><rect class="mark" width="40" height="40" rx="8"/><text x="52" y="28" font-size="22" font-family="Arial">Fixture</text></svg>
+  </a>
+</header>
+<div class="hero"><h1>Hero headline</h1><button>Primary action</button></div>
+<section>
+  <h2>Products</h2>
+  <img src="img/photo-300x200.png" alt="photo (WordPress-style size suffix)">
+  <img src="img/hero_800x.png" alt="hero (Shopify-style size suffix)">
+  <img src="img/thumb.png?w=200&h=100" alt="thumb (query resize params)">
+  <img src="img/pixel.png" width="1" height="1" alt="">
+</section>
+<div class="spacer"></div>
+<section>
+  <h2>Lazy section</h2>
+  <img loading="lazy" src="img/lazy.png" alt="lazy loaded">
+  <video src="media/clip.webm" muted playsinline poster="img/poster.png"></video>
+</section>
+<footer><p>Footer text</p></footer>
+</body>
+</html>

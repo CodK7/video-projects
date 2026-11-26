@@ -1,0 +1,8 @@
+[
+  { "type": "hit", "beat": 0 },
+  { "type": "tick", "beat": 1, "gain": -6 },
+  { "type": "tick", "beat": 2, "gain": -6 },
+  { "type": "whoosh", "beat": 3, "dur": 0.6, "gain": -2 },
+  { "type": "pop", "beat": 4, "gain": -4 },
+  { "type": "pop", "beat": 5, "gain": -4 }
+]

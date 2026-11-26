@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>label metrics</title>
+<link rel="stylesheet" href="../drawings.css">
+<style>
+  body { margin: 0; background: #fff; }
+  .draw { --sq: 1600px; position: relative; width: auto; height: auto; }  /* --s 1 → 200px font */
+  .lab { position: relative; display: inline-block; }
+</style>
+</head>
+<body>
+<div class="draw" id="d"></div>
+<script>
+// measure(items) → { key: { w, h, base, ink: [x0, y0, x1, y1], words: [[x0, x1], ...] } }, all in em,
+// relative to the label box's top-left. The ink box comes from canvas pixels (same shaper as the DOM).
+// A label is built exactly as film.js builds it: one masked .w/.wi per word, words joined by spaces.
+window.measure = async (items) => {
+  await document.fonts.load('700 200px Naskh');
+  await document.fonts.load('400 200px Naskh');
+  const PX = 200, d = document.getElementById('d'), out = {};
+  const cv = document.createElement('canvas'), W = 2800, H = 900, BY = 560, X0 = 2600;
+  cv.width = W; cv.height = H;
+  const cx = cv.getContext('2d', { willReadFrequently: true });
+  for (const it of items) {
+    d.innerHTML = '';
+    const lab = document.createElement('div');
+    lab.className = 'lab' + (it.weight === 400 ? ' n400' : '');
+    lab.style.setProperty('--s', '1');
+    lab.innerHTML = it.words.map(w => `<span class="w"><span class="wi">${w}</span></span>`).join(' ');
+    const bl = document.createElement('span');
+    bl.style.cssText = 'display:inline-block;width:0;height:0';
+    [...lab.querySelectorAll('.wi')].at(-1).append(bl);
+    d.append(lab);
+    const r = lab.getBoundingClientRect();
+    const base = bl.getBoundingClientRect().top - r.top;
+    const words = [...lab.querySelectorAll('.wi')].map(e => { const q = e.getBoundingClientRect(); return [(q.left - r.left) / PX, (q.right - r.left) / PX]; });
+    const draw = (s, wt) => {
+      cx.clearRect(0, 0, W, H);
+      cx.font = `${wt === 400 ? 400 : 700} ${PX}px Naskh`;
+      cx.direction = 'rtl'; cx.textAlign = 'right'; cx.textBaseline = 'alphabetic'; cx.fillStyle = '#000';
+      cx.fillText(s, X0, BY);
+      return cx.getImageData(0, 0, W, H).data;
+    };
+    // bbox of pixels that are inked in a and (when given) not in b
+    const bbox = (a, b) => {
+      let x0 = W, y0 = H, x1 = -1, y1 = -1;
+      for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
+        const k = (y * W + x) * 4 + 3;
+        if (a[k] > 40 && (!b || b[k] < 20)) { if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }
+      }
+      // canvas: text starts (right edge) at X0, baseline at BY. DOM: text starts at the box's right edge, baseline at `base`.
+      return [(r.width + x0 - X0) / PX, (base + y0 - BY) / PX, (r.width + x1 + 1 - X0) / PX, (base + y1 + 1 - BY) / PX];
+    };
+    const px = draw(lab.textContent, it.weight);
+    out[it.key] = { w: r.width / PX, h: r.height / PX, base: base / PX, ink: bbox(px), words };
+    if (it.diff) {
+      const plain = items.find(o => o.key === it.diff);
+      const tmp = document.createElement('div');
+      tmp.innerHTML = plain.words.join(' ');
+      // the haraka alone: inked here, blank in the bare letter (same advance, so the letters coincide)
+      out[it.key].mark = bbox(px, draw(tmp.textContent, plain.weight));
+    }
+  }
+  return out;
+};
+window.ready = true;
+</script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+[
+ {
+  "beat": 1,
+  "t": 0.5118,
+  "sfx": "blade",
+  "file": "sfx/blade-steel-slice-2-floraphonic-188214.mp3",
+  "align": "attack",
+  "anchor_in_file_s": 0.052,
+  "gain_db": -9,
+  "action": "slice 1: ازرع -> اعتنِ (grafting knife)"
+ },
+ {
+  "beat": 2,
+  "t": 0.9936,
+  "sfx": "blade",
+  "file": "sfx/blade-steel-slice-2-floraphonic-188214.mp3",
+  "align": "attack",
+  "anchor_in_file_s": 0.052,
+  "gain_db": -12,
+  "action": "slice 2: اعتنِ -> اقطف (guava fruit)"
+ },
+ {
+  "beat": 4,
+  "t": 1.9949,
+  "sfx": "thump",
+  "file": "sfx/thump-low-kick-reverb-black-kumizhi-494833.mp3",
+  "align": "attack",
+  "anchor_in_file_s": 0.026,
+  "gain_db": -11,
+  "action": "section downbeat: ازرع"
+ },
+ {
+  "beat": 16,
+  "t": 7.9929,
+  "sfx": "sword",
+  "file": "sfx/blade-sword-slice-2-dragon-studio-393845.mp3",
+  "align": "attack",
+  "anchor_in_file_s": 0.246,
+  "gain_db": -8,
+  "action": "slice wipe: ازرع -> اعتنِ"
+ },
+ {
+  "beat": 16,
+  "t": 7.9929,
+  "sfx": "thump",
+  "file": "sfx/thump-low-kick-reverb-black-kumizhi-494833.mp3",
+  "align": "attack",
+  "anchor_in_file_s": 0.026,
+  "gain_db": -11,
+  "action": "section downbeat: اعتنِ"
+ },
+ {
+  "beat": 28,
+  "t": 13.9953,
+  "sfx": "air",
+  "file": "sfx/whoosh-air-swoosh-universfield-352049.mp3",
+  "align": "peak",
+  "anchor_in_file_s": 0.9032,
+  "gain_db": -10,
+  "action": "leaf grows to fill the frame"
+ },
+ {
+  "beat": 28,
+  "t": 13.9953,
+  "sfx": "thump",
+  "file": "sfx/thump-low-kick-reverb-black-kumizhi-494833.mp3",
+  "align": "attack",
+  "anchor_in_file_s": 0.026,
+  "gain_db": -13,
+  "action": "section downbeat: اقطف"
+ },
+ {
+  "beat": 40,
+  "t": 19.9948,
+  "sfx": "thump",
+  "file": "sfx/thump-low-kick-reverb-black-kumizhi-494833.mp3",
+  "align": "attack",
+  "anchor_in_file_s": 0.026,
+  "gain_db": -11,
+  "action": "section downbeat: branches"
+ },
+ {
+  "beat": 42,
+  "t": 20.9932,
+  "sfx": "pop",
+  "file": "sfx/pop-bubble-06-universfield-351337.mp3",
+  "align": "attack",
+  "anchor_in_file_s": 0.118,
+  "gain_db": -12,
+  "action": "pin pill فرع إزكي"
+ },
+ {
+  "beat": 46,
+  "t": 22.9959,
+  "sfx": "thin",
+  "file": "sfx/whoosh-thin-swoosh-universfield-352756.mp3",
+  "align": "peak",
+  "anchor_in_file_s": 0.6066,
+  "gain_db": -11,
+  "action": "leaf closes into the badge"
+ },
+ {
+  "beat": 46,
+  "t": 22.9959,
+  "sfx": "sparkle",
+  "file": "sfx/reaction-twinkle-sparkle-shidenbeatsmusic-115095.mp3",
+  "align": "attack",
+  "anchor_in_file_s": 0.212,
+  "gain_db": -14,
+  "action": "reaction: badge + logo"
+ },
+ {
+  "beat": 51,
+  "t": 25.5051,
+  "sfx": "pop",
+  "file": "sfx/pop-bubble-06-universfield-351337.mp3",
+  "align": "attack",
+  "anchor_in_file_s": 0.118,
+  "gain_db": -12,
+  "action": "phone pill"
+ }
+]

@@ -1,0 +1,12 @@
+/* Shared by index.html and manim/measure.html, so the label sizes Manim plans with are the sizes the film shows. */
+@font-face { font-family: "Naskh"; src: url("../../assets/fonts/noto-naskh-arabic/NotoNaskhArabic-Regular.ttf") format("truetype"); font-weight: 400; }
+@font-face { font-family: "Naskh"; src: url("../../assets/fonts/noto-naskh-arabic/NotoNaskhArabic-Bold.ttf") format("truetype"); font-weight: 700; }
+
+/* A Manim drawing: a square image sequence, with its Arabic labels as HTML on top.
+   Label size --s is in Manim units (the square is 8 units wide). */
+.draw { position: absolute; width: var(--sq); height: var(--sq); direction: rtl; }
+.draw > img { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.lab { position: absolute; left: 0; top: 0; white-space: nowrap; font: 700 calc(var(--sq) * var(--s) / 8)/1.6 "Naskh", serif; color: #1E293B; }
+.lab.n400 { font-weight: 400; }
+.lab .w { display: inline-block; overflow: hidden; padding: .45em .08em .55em; margin: -.45em -.08em -.55em; vertical-align: top; }
+.lab .wi { display: inline-block; position: relative; white-space: nowrap; }

@@ -1,0 +1,641 @@
+[
+ {
+  "key": "i_title",
+  "words": [
+   "الفِعْلُ",
+   "المُضارِعُ"
+  ],
+  "cls": "a",
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "i_n1",
+  "words": [
+   "١"
+  ],
+  "cls": "a",
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "i_n2",
+  "words": [
+   "٢"
+  ],
+  "cls": "a",
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "i_n3",
+  "words": [
+   "٣"
+  ],
+  "cls": "a",
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "d_salem",
+  "words": [
+   "سالم"
+  ],
+  "cls": "g",
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "d_khalid",
+  "words": [
+   "خالد"
+  ],
+  "cls": "g",
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "d_sent",
+  "words": [
+   "لَمْ",
+   "أَنْسى",
+   "الدَّرْسَ"
+  ],
+  "cls": null,
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "d_q",
+  "words": [
+   "؟"
+  ],
+  "cls": "a",
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "f_now",
+  "words": [
+   "الآنَ"
+  ],
+  "cls": null,
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "f_later",
+  "words": [
+   "فيما",
+   "بَعْدُ"
+  ],
+  "cls": null,
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "l_n",
+  "words": [
+   "نَ"
+  ],
+  "cls": "a",
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "l_wn",
+  "words": [
+   "<span class=\"a\">نَ</span>كْتُبُ"
+  ],
+  "cls": null,
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "l_a",
+  "words": [
+   "أَ"
+  ],
+  "cls": "a",
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "l_wa",
+  "words": [
+   "<span class=\"a\">أَ</span>كْتُبُ"
+  ],
+  "cls": null,
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "l_y",
+  "words": [
+   "يَ"
+  ],
+  "cls": "a",
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "l_wy",
+  "words": [
+   "<span class=\"a\">يَ</span>كْتُبُ"
+  ],
+  "cls": null,
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "l_t",
+  "words": [
+   "تَ"
+  ],
+  "cls": "a",
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "l_wt",
+  "words": [
+   "<span class=\"a\">تَ</span>كْتُبُ"
+  ],
+  "cls": null,
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "l_join",
+  "words": [
+   "نَأَيْتُ"
+  ],
+  "cls": "a",
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "b_ktb",
+  "words": [
+   "يَكْتُ‍"
+  ],
+  "cls": null,
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "b_rd",
+  "words": [
+   "يَرْضَ‍"
+  ],
+  "cls": null,
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "b_dc",
+  "words": [
+   "يَدْعُ‍"
+  ],
+  "cls": null,
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "b_qd",
+  "words": [
+   "يَقْضِ‍"
+  ],
+  "cls": null,
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "b_rd_cut",
+  "words": [
+   "يَرْ<span class=\"jazm\">ضَ</span>"
+  ],
+  "cls": null,
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "b_dc_cut",
+  "words": [
+   "يَدْ<span class=\"jazm\">عُ</span>"
+  ],
+  "cls": null,
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "b_qd_cut",
+  "words": [
+   "يَقْ<span class=\"jazm\">ضِ</span>"
+  ],
+  "cls": null,
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "p_b",
+  "words": [
+   "‍ب"
+  ],
+  "cls": null,
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "p_alif",
+  "words": [
+   "‍ى"
+  ],
+  "cls": null,
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "p_w",
+  "words": [
+   "‍و"
+  ],
+  "cls": null,
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "p_y",
+  "words": [
+   "‍ي"
+  ],
+  "cls": null,
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "p_bu_a",
+  "words": [
+   "‍بُ"
+  ],
+  "cls": "a",
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "p_alif_a",
+  "words": [
+   "‍ى"
+  ],
+  "cls": "a",
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "p_alif_raf",
+  "words": [
+   "‍ى"
+  ],
+  "cls": "raf",
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "p_alif_nasb",
+  "words": [
+   "‍ى"
+  ],
+  "cls": "nasb",
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "p_w_a",
+  "words": [
+   "‍و"
+  ],
+  "cls": "a",
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "p_w_raf",
+  "words": [
+   "‍و"
+  ],
+  "cls": "raf",
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "p_w_nasb",
+  "words": [
+   "‍و"
+  ],
+  "cls": "nasb",
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "p_y_a",
+  "words": [
+   "‍ي"
+  ],
+  "cls": "a",
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "p_y_raf",
+  "words": [
+   "‍ي"
+  ],
+  "cls": "raf",
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "p_y_nasb",
+  "words": [
+   "‍ي"
+  ],
+  "cls": "nasb",
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "p_bu_raf",
+  "words": [
+   "‍بُ"
+  ],
+  "cls": "raf",
+  "weight": 700,
+  "diff": "p_b"
+ },
+ {
+  "key": "p_ba_nasb",
+  "words": [
+   "‍بَ"
+  ],
+  "cls": "nasb",
+  "weight": 700,
+  "diff": "p_b"
+ },
+ {
+  "key": "p_wa_nasb",
+  "words": [
+   "‍وَ"
+  ],
+  "cls": "nasb",
+  "weight": 700,
+  "diff": "p_w"
+ },
+ {
+  "key": "p_ya_nasb",
+  "words": [
+   "‍يَ"
+  ],
+  "cls": "nasb",
+  "weight": 700,
+  "diff": "p_y"
+ },
+ {
+  "key": "p_bs_jazm",
+  "words": [
+   "‍بْ"
+  ],
+  "cls": "jazm",
+  "weight": 700,
+  "diff": "p_b"
+ },
+ {
+  "key": "tl_lan",
+  "words": [
+   "لَنْ"
+  ],
+  "cls": "nasb",
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "tl_lam",
+  "words": [
+   "لَمْ"
+  ],
+  "cls": "jazm",
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "n_zahira",
+  "words": [
+   "ظاهِرَةٌ"
+  ],
+  "cls": "g",
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "n_muqaddara",
+  "words": [
+   "مُقَدَّرَةٌ"
+  ],
+  "cls": "g",
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "n_sukun",
+  "words": [
+   "السُّكونُ"
+  ],
+  "cls": "g",
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "n_alif",
+  "words": [
+   "حُذِفَتِ",
+   "الأَلِفُ"
+  ],
+  "cls": "g",
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "n_waw",
+  "words": [
+   "حُذِفَتِ",
+   "الواوُ"
+  ],
+  "cls": "g",
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "n_ya",
+  "words": [
+   "حُذِفَتِ",
+   "الياءُ"
+  ],
+  "cls": "g",
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "t_alif",
+  "words": [
+   "الأَلِفُ"
+  ],
+  "cls": "g",
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "t_waw",
+  "words": [
+   "الواوُ"
+  ],
+  "cls": "g",
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "t_ya",
+  "words": [
+   "الياءُ"
+  ],
+  "cls": "g",
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "t_sahih",
+  "words": [
+   "صَحيحُ",
+   "الآخِرِ"
+  ],
+  "cls": null,
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "t_mutall",
+  "words": [
+   "مُعْتَلُّ",
+   "الآخِرِ"
+  ],
+  "cls": null,
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "r_lam",
+  "words": [
+   "لَمْ"
+  ],
+  "cls": null,
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "r_lam_j",
+  "words": [
+   "لَمْ"
+  ],
+  "cls": "jazm",
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "r_ans",
+  "words": [
+   "أَنْس‍"
+  ],
+  "cls": null,
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "r_alif",
+  "words": [
+   "‍ى"
+  ],
+  "cls": null,
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "r_alif_a",
+  "words": [
+   "‍ى"
+  ],
+  "cls": "a",
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "r_ans_cut",
+  "words": [
+   "أَنْ<span class=\"jazm\">سَ</span>"
+  ],
+  "cls": null,
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "r_dars",
+  "words": [
+   "الدَّرْسَ"
+  ],
+  "cls": null,
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "r_5",
+  "words": [
+   "٥"
+  ],
+  "cls": "a",
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "r_4",
+  "words": [
+   "٤"
+  ],
+  "cls": "a",
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "r_3",
+  "words": [
+   "٣"
+  ],
+  "cls": "a",
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "r_2",
+  "words": [
+   "٢"
+  ],
+  "cls": "a",
+  "weight": 700,
+  "diff": null
+ },
+ {
+  "key": "r_1",
+  "words": [
+   "١"
+  ],
+  "cls": "a",
+  "weight": 700,
+  "diff": null
+ }
+]

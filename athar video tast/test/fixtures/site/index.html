@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Capture-test fixture: no real brand. Every asset case capture.mjs must handle
+     is here; test/capture-test.mjs generates the media and checks the manifest. -->
+<title>Fixture Studio</title>
+<meta name="description" content="Local test page for tools/capture.mjs">
+<meta property="og:site_name" content="Fixture Studio">
+<meta property="og:image" content="media/og.png">
+<meta name="twitter:image" content="media/tw.jpg">
+<meta name="theme-color" content="#e4572e">
+<link rel="icon" href="media/favicon.png" sizes="32x32">
+<link rel="apple-touch-icon" href="media/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute">
+    <symbol id="mark" viewBox="0 0 64 64"><path d="M8 56 32 8l24 48H44L32 30 20 56Z"/></symbol>
+  </svg>
+
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="Fixture Studio home">
+      <svg class="brand-mark" viewBox="0 0 64 64" width="48" height="48"><use href="#mark"/></svg>
+      <span>Fixture Studio</span>
+    </a>
+    <nav><a href="#work">Work</a><a href="#shop">Shop</a><a class="btn" href="#contact">Book a call</a></nav>
+  </header>
+
+  <section class="hero">
+    <h1>Make it move</h1>
+    <p>Test copy for the capture tool. <span class="badge">New</span></p>
+  </section>
+
+  <section id="work" class="work">
+    <h2>Selected work</h2>
+    <!-- WordPress thumbnail: original is media/photo.jpg -->
+    <img src="media/photo-300x200.jpg" alt="Wide photo" width="300" height="200">
+    <!-- Shopify thumbnail: original is media/product.jpg -->
+    <img src="media/product_400x.jpg" alt="Product shot" width="400" height="400">
+    <!-- resize query params -->
+    <img src="media/wide.jpg?w=400&q=60" alt="Panorama" width="400" height="160">
+    <!-- srcset: largest candidate wins -->
+    <img src="media/s-400.jpg" srcset="media/s-400.jpg 400w, media/s-1600.jpg 1600w" sizes="400px" alt="Responsive">
+    <!-- looks like a thumbnail but no original exists: falls back to the URL as found -->
+    <img src="media/missing-300x200.png" alt="No original" width="300" height="200">
+    <!-- tracking pixel: skipped -->
+    <img src="media/pixel.gif" width="1" height="1" alt="">
+  </section>
+
+  <div class="spacer"></div>
+
+  <section id="shop" class="lazy-zone">
+    <h2>Loaded on scroll</h2>
+    <!-- URL only exists in JS until the element scrolls into view -->
+    <img class="lazy" data-key="lazy" alt="Lazy image" width="600" height="400">
+    <div class="lazy-bg" data-key="lazy-bg"></div>
+  </section>
+
+  <section class="reel">
+    <h2>Reel</h2>
+    <video src="media/clip.mp4" poster="media/poster.jpg" muted playsinline width="640" height="360"></video>
+    <iframe data-src="https://www.youtube.com/embed/xxxxxxxxxxx" title="embed placeholder" width="320" height="180"></iframe>
+  </section>
+
+  <footer id="contact">
+    <img src="media/logo.png" alt="Fixture Studio logo" width="300" height="100">
+    <a href="https://www.instagram.com/fixture.example/">Instagram</a>
+    <a href="https://www.tiktok.com/@fixture.example">TikTok</a>
+  </footer>
+
+  <!-- fake consent banner: capture must hide it, never click it -->
+  <div id="onetrust-banner-sdk">We use cookies. <button>Accept all</button></div>
+
+  <script>
+    const SRC = { lazy: 'media/lazy.jpg', 'lazy-bg': 'media/lazy-bg.jpg' };
+    const io = new IntersectionObserver((entries) => {
+      for (const e of entries) {
+        if (!e.isIntersecting) continue;
+        const el = e.target, src = SRC[el.dataset.key];
+        if (el.tagName === 'IMG') el.src = src; else el.style.backgroundImage = `url(${src})`;
+        io.unobserve(el);
+      }
+    });
+    document.querySelectorAll('[data-key]').forEach((el) => io.observe(el));
+  </script>
+</body>
+</html>

@@ -1,0 +1,2893 @@
+{
+ "name": "ratio",
+ "capturedAt": "2026-10-27T15:03:07.469Z",
+ "tool": "tools/capture.mjs",
+ "source": "https://maps.google.com/?cid=17933610915923159320",
+ "finalUrl": "https://www.google.com/maps/place/Ratio+SQU/@23.5900997,58.1705744,14z/data=!4m6!3m5!1s0x3e8de320243614f1:0xf8e0fc1c97aae918!8m2!3d23.5900997!4d58.1705744!16s%2Fg%2F11w44vw0f8?entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D",
+ "page": {
+  "title": "Ratio SQU‏ -‏ خرائط ‪Google‬‏‏",
+  "description": "Find local businesses, view maps and get driving directions in Google Maps.",
+  "siteName": "Google Maps",
+  "themeColor": null
+ },
+ "logo": {
+  "file": "logo.png",
+  "from": "icons/logo_maps_2025_round_color_1x_web_512dp-a056108c.png",
+  "method": "app icon (largest)",
+  "candidates": [
+   {
+    "file": "icons/logo_maps_2025_round_color_1x_web_512dp-a056108c.png",
+    "kind": "app-icon",
+    "size": "512x512"
+   },
+   {
+    "file": "icons/logo_maps_2025_color_2x_web_96dp-607092b8.png",
+    "kind": "app-icon",
+    "size": "192x192"
+   },
+   {
+    "file": "images/googlemaps_logo_withdarkoutline-e97daa8a.png",
+    "score": 4,
+    "kind": "png"
+   }
+  ]
+ },
+ "colors": [
+  {
+   "hex": "#ffffff",
+   "share": 0.2899,
+   "roles": [
+    "background",
+    "text",
+    "border"
+   ]
+  },
+  {
+   "hex": "#000000",
+   "share": 0.1429,
+   "roles": [
+    "background"
+   ]
+  },
+  {
+   "hex": "#f2f2f2",
+   "share": 0.139,
+   "roles": [
+    "background",
+    "border"
+   ]
+  },
+  {
+   "hex": "#007b8b",
+   "share": 0.1379,
+   "roles": [
+    "background",
+    "text",
+    "border"
+   ]
+  },
+  {
+   "hex": "#f2efe9",
+   "share": 0.1355,
+   "roles": [
+    "background"
+   ]
+  },
+  {
+   "hex": "#f4fbfc",
+   "share": 0.0919,
+   "roles": [
+    "background"
+   ]
+  },
+  {
+   "hex": "#5e5e5e",
+   "share": 0.0307,
+   "roles": [
+    "background",
+    "text"
+   ]
+  },
+  {
+   "hex": "#1f1f1f",
+   "share": 0.0231,
+   "roles": [
+    "text"
+   ]
+  },
+  {
+   "hex": "#eff5f6",
+   "share": 0.0027,
+   "roles": [
+    "background"
+   ]
+  },
+  {
+   "hex": "#d3f7ff",
+   "share": 0.0027,
+   "roles": [
+    "background",
+    "border"
+   ]
+  },
+  {
+   "hex": "#014f5a",
+   "share": 0.0018,
+   "roles": [
+    "text"
+   ]
+  },
+  {
+   "hex": "#fbbc04",
+   "share": 0.0007,
+   "roles": [
+    "border",
+    "background"
+   ]
+  },
+  {
+   "hex": "#ffbb29",
+   "share": 0.0004,
+   "roles": [
+    "text"
+   ]
+  },
+  {
+   "hex": "#0b57d0",
+   "share": 0.0004,
+   "roles": [
+    "background"
+   ]
+  },
+  {
+   "hex": "#dee3e4",
+   "share": 0.0002,
+   "roles": [
+    "background"
+   ]
+  },
+  {
+   "hex": "#2b7f3f",
+   "share": 0.0001,
+   "roles": [
+    "text"
+   ]
+  }
+ ],
+ "cssColorVars": {
+  "--t74616a278b5afe91": "#161d1e",
+  "--t8583f71512bf0910": "#1a2122",
+  "--tadac3bcc408f4c35": "#202a2c",
+  "--t60c6ecba48313128": "#252b2c",
+  "--t8dca291271aac8f7": "#303637",
+  "--ted93aa1a9bd66491": "#343a3b",
+  "--t6def6ae5608c97fc": "#424849",
+  "--t39bd715aad1b7b31": "#d5dbdc",
+  "--t8e80fd2021b6ae59": "#dee3e4",
+  "--tf3d4da13ad0ad197": "#e3e9ea",
+  "--t78a3a8759959b01e": "#e9eff0",
+  "--t454e395cbd7ea4f5": "#eff5f6",
+  "--t82076a04482f6e88": "#f4fbfc",
+  "--t705040f1a4491b34": "#002025",
+  "--t3b1a8edba0a7fa29": "#00363e",
+  "--tb9bf71293c713114": "#004e59",
+  "--t09dc9f6d9d326b58": "#006876",
+  "--t6aee1f0766d1fd0d": "#007b8b",
+  "--tefa903b07f53b504": "#028394",
+  "--t31c4f1e53de20e9a": "#389eaf",
+  "--tcdb3959e5fadcdd2": "#58b9ca",
+  "--tb664e82212c3bccc": "#75d4e6",
+  "--t9a31f328106ed9e5": "#9fefff",
+  "--tc9e7b6773556299a": "#d2f7ff",
+  "--te96a9b9871ecb3b2": "#f7fdff",
+  "--tf2b1f40e119f987f": "#002025",
+  "--tb02d87dcc67c305b": "#00363e",
+  "--t545ccfe829576a10": "#00424b",
+  "--tea2ea0b0208857b3": "#014f5a",
+  "--t8591073155165637": "#266772",
+  "--t37377c547bc57f75": "#42808b",
+  "--t49ea1ae10ca23d7c": "#5e9aa6",
+  "--tfd02fa298ac3c2e9": "#7fb3be",
+  "--t2bb4bb353ccdc9bc": "#9bd0db",
+  "--tbc04aae6b019e2c4": "#b5e5ef",
+  "--t4cd7f3fb0edb1a5c": "#c0eaf4",
+  "--tfaf017024cef75b5": "#d3f7ff",
+  "--taa4eeb8bd16fab9f": "#f7fdff",
+  "--t87d5217b9e23b994": "#a9dde9",
+  "--t99854c0b295cdcd0": "#fef2e2",
+  "--t2d4c1c7181ada0c2": "#d3e3fd",
+  "--t2c153771025592fb": "#c54105",
+  "--t150db0579d037d35": "#fff0ef",
+  "--t7374348028e7db7c": "#d01884",
+  "--tf16adc1c0e3ee1ab": "#d5e6ea",
+  "--t14f872f9e689f321": "#9f6108",
+  "--tb4c61d8aedd58ae9": "#ffdf99",
+  "--t57e0d1eb4d891ada": "#ffbb29",
+  "--t48fce8ea4c21ee44": "#5e5e5e",
+  "--t5b340f0a892d598a": "#292a2d",
+  "--t60175fe010ccaf60": "#e3e3e3",
+  "--ta64e77119895d0a5": "#303030",
+  "--tf68e49e68b7efcd1": "#d32f28",
+  "--t8afadb93a7160c91": "#ffdad8",
+  "--t4836223a77e12d09": "#f2f2f2",
+  "--tdc392c0f954451bb": "#421f00",
+  "--te298918552000ed2": "#1f1f1f",
+  "--tba95d9ffeddf4d24": "#ababab",
+  "--td59483778c9968d8": "#8f8f8f",
+  "--t514a109504e0a58d": "#fff",
+  "--t607887aab828b431": "#1f1f1f",
+  "--t772840d9a3e31c3a": "#fff",
+  "--t990ddb3866890a79": "#fff",
+  "--tfb2050fb48dff7d9": "#1f1f1f",
+  "--t41b995405d7a6a52": "#1f1f1f",
+  "--t439f0062d041481a": "#5e5e5e",
+  "--tc5b04342ebbc8313": "#fff",
+  "--t191274c1fdbddaa9": "#1f1f1f",
+  "--t695bf178369c1b34": "#fff",
+  "--te7e2290a567b22c3": "#1f1f1f",
+  "--t34f0dce4bcac971e": "#1f1f1f",
+  "--t6124fe694ff1be5a": "#5e5e5e",
+  "--t8e3f1cbcd575ae29": "#e3e3e3",
+  "--t02320a9adba8a46d": "#e3e3e3",
+  "--taa8fd9ca5a0e5aff": "#c7c7c7",
+  "--t15119ab90dead445": "#2b7f3f",
+  "--td2e68be7dec6d104": "#c4eed0",
+  "--t7c9ca432ec95f45c": "#b3261e",
+  "--t398507fba7e3389a": "#945700",
+  "--tde9101ce16335768": "#146c2e",
+  "--t00acce3e8155018e": "#ffbb29",
+  "--t5e3e1a7b68d9f779": "#fff",
+  "--t16358e7e6477feee": "#fff",
+  "--t16f7c3ea11c4fb3b": "#fff",
+  "--tf0e598d38f73e0b3": "#fff",
+  "--ta03cbc43ae93f982": "#fff",
+  "--ta8ffba4c3264473e": "#fff",
+  "--ta3a92d9912918d75": "#fff",
+  "--tb62c50d6d8f610fb": "#fff",
+  "--t2110097e9f647d54": "#0b57d0",
+  "--tf60993bb7acf358f": "#f0f4f9"
+ },
+ "fonts": [
+  {
+   "family": "Google Sans",
+   "usedBy": [
+    "h1 (400 22px)"
+   ],
+   "weights": [
+    "400"
+   ],
+   "files": [
+    {
+     "file": "fonts/4uagrenhsxjlgdugo1oill3owp4-7bfda74b.woff2",
+     "weight": "400",
+     "style": "normal"
+    },
+    {
+     "file": "fonts/4uagrenhsxjlgdugo1oill3nwp5mkg-d535cf8b.woff2",
+     "weight": "400",
+     "style": "normal"
+    },
+    {
+     "file": "fonts/4uagrenhsxjlgdugo1oill3kwp5mkg-9a052154.woff2",
+     "weight": "400",
+     "style": "normal"
+    },
+    {
+     "file": "fonts/4uagrenhsxjlgdugo1oill3mwp5mkg-dfdc42ac.woff2",
+     "weight": "400",
+     "style": "normal"
+    },
+    {
+     "file": "fonts/4uagrenhsxjlgdugo1oill3bwp5mkg-7d1d2fe7.woff2",
+     "weight": "400",
+     "style": "normal"
+    },
+    {
+     "file": "fonts/4uagrenhsxjlgdugo1oill3awp5mkg-cebba979.woff2",
+     "weight": "400",
+     "style": "normal"
+    }
+   ]
+  },
+  {
+   "family": "Google Sans Text",
+   "usedBy": [
+    "h2 (500 16px)"
+   ],
+   "weights": [
+    "500"
+   ],
+   "files": []
+  },
+  {
+   "family": "Roboto",
+   "usedBy": [
+    "a (400 16px)",
+    "button (400 16px)",
+    "li (400 16px)",
+    "body (400 16px)"
+   ],
+   "weights": [
+    "400"
+   ],
+   "files": [
+    {
+     "file": "fonts/kfomcnqeu92fr1mu4mxk-06db651c.woff2",
+     "weight": "400",
+     "style": "normal"
+    },
+    {
+     "file": "fonts/kfolcnqeu92fr1mmwulfbbc4-61938919.woff2",
+     "weight": "700",
+     "style": "normal"
+    },
+    {
+     "file": "fonts/kfolcnqeu92fr1mmeu9fbbc4-ea04e4ff.woff2",
+     "weight": "500",
+     "style": "normal"
+    },
+    {
+     "file": "fonts/kfolcnqeu92fr1mmsu5fcrc4esa-ed97080a.woff2",
+     "weight": "300",
+     "style": "normal"
+    },
+    {
+     "file": "fonts/kfolcnqeu92fr1mmsu5fabc4esa-793e884e.woff2",
+     "weight": "300",
+     "style": "normal"
+    },
+    {
+     "file": "fonts/kfolcnqeu92fr1mmsu5fcbc4esa-ae51dcc3.woff2",
+     "weight": "300",
+     "style": "normal"
+    },
+    {
+     "file": "fonts/kfolcnqeu92fr1mmsu5fbxc4esa-c3dfa695.woff2",
+     "weight": "300",
+     "style": "normal"
+    },
+    {
+     "file": "fonts/kfolcnqeu92fr1mmsu5fcxc4esa-cd288d8b.woff2",
+     "weight": "300",
+     "style": "normal"
+    },
+    {
+     "file": "fonts/kfolcnqeu92fr1mmsu5fchc4esa-bc3cf339.woff2",
+     "weight": "300",
+     "style": "normal"
+    },
+    {
+     "file": "fonts/kfomcnqeu92fr1mu72xkozy-4dc8845d.woff2",
+     "weight": "400",
+     "style": "normal"
+    },
+    {
+     "file": "fonts/kfomcnqeu92fr1mu5mxkozy-d02decbf.woff2",
+     "weight": "400",
+     "style": "normal"
+    },
+    {
+     "file": "fonts/kfolcnqeu92fr1mmsu5fbbc4-ff3a9b8a.woff2",
+     "weight": "300",
+     "style": "normal"
+    },
+    {
+     "file": "fonts/kfomcnqeu92fr1mu7wxkozy-1bef1969.woff2",
+     "weight": "400",
+     "style": "normal"
+    },
+    {
+     "file": "fonts/kfomcnqeu92fr1mu4wxkozy-ac56d5de.woff2",
+     "weight": "400",
+     "style": "normal"
+    },
+    {
+     "file": "fonts/kfomcnqeu92fr1mu7gxkozy-f6e2e75f.woff2",
+     "weight": "400",
+     "style": "normal"
+    },
+    {
+     "file": "fonts/kfolcnqeu92fr1mmeu9fabc4esa-770cae7a.woff2",
+     "weight": "500",
+     "style": "normal"
+    },
+    {
+     "file": "fonts/kfolcnqeu92fr1mmeu9fcrc4esa-44aae0f5.woff2",
+     "weight": "500",
+     "style": "normal"
+    },
+    {
+     "file": "fonts/kfolcnqeu92fr1mmeu9fcbc4esa-9c9c4bc1.woff2",
+     "weight": "500",
+     "style": "normal"
+    },
+    {
+     "file": "fonts/kfolcnqeu92fr1mmeu9fcxc4esa-318cb182.woff2",
+     "weight": "500",
+     "style": "normal"
+    },
+    {
+     "file": "fonts/kfolcnqeu92fr1mmeu9fchc4esa-fdee0763.woff2",
+     "weight": "500",
+     "style": "normal"
+    },
+    {
+     "file": "fonts/kfolcnqeu92fr1mmwulfcrc4esa-1f51dd04.woff2",
+     "weight": "700",
+     "style": "normal"
+    },
+    {
+     "file": "fonts/kfomcnqeu92fr1mu7mxkozy-3fecc33b.woff2",
+     "weight": "400",
+     "style": "normal"
+    },
+    {
+     "file": "fonts/kfolcnqeu92fr1mmwulfbxc4esa-41b70c61.woff2",
+     "weight": "700",
+     "style": "normal"
+    },
+    {
+     "file": "fonts/kfolcnqeu92fr1mmwulfabc4esa-6ff8bfab.woff2",
+     "weight": "700",
+     "style": "normal"
+    },
+    {
+     "file": "fonts/kfolcnqeu92fr1mmwulfcbc4esa-2e4fa1a1.woff2",
+     "weight": "700",
+     "style": "normal"
+    },
+    {
+     "file": "fonts/kfolcnqeu92fr1mmwulfcxc4esa-ff3be361.woff2",
+     "weight": "700",
+     "style": "normal"
+    },
+    {
+     "file": "fonts/kfolcnqeu92fr1mmwulfchc4esa-44f0f6b7.woff2",
+     "weight": "700",
+     "style": "normal"
+    },
+    {
+     "file": "fonts/kfolcnqeu92fr1mmeu9fbxc4esa-0f64b5a6.woff2",
+     "weight": "500",
+     "style": "normal"
+    }
+   ]
+  },
+  {
+   "family": "Noto Naskh Arabic UI",
+   "usedBy": [],
+   "weights": [],
+   "files": [
+    {
+     "file": "fonts/9xu6lijqku_pwdhiy3lkvjo6pdphbqythjcnxya-10169c3e.woff2",
+     "weight": "400",
+     "style": "normal"
+    }
+   ]
+  },
+  {
+   "family": "Google Symbols",
+   "usedBy": [],
+   "weights": [],
+   "files": [
+    {
+     "file": "fonts/font-58dbbef3.woff2",
+     "weight": "100 700",
+     "style": "normal"
+    }
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "file": "icons/logo_maps_2025_round_color_1x_web_512dp-a056108c.png",
+   "type": "app-icon",
+   "roles": [
+    "app-icon"
+   ],
+   "url": "https://www.gstatic.com/images/branding/productlogos/maps_2025_round/v1/web-512dp/logo_maps_2025_round_color_1x_web_512dp.png",
+   "width": 512,
+   "height": 512,
+   "bytes": 53846,
+   "format": "png",
+   "hints": {
+    "sizes": "512x512",
+    "rel": "manifest"
+   }
+  },
+  {
+   "file": "icons/logo_maps_2025_color_2x_web_96dp-607092b8.png",
+   "type": "app-icon",
+   "roles": [
+    "app-icon"
+   ],
+   "url": "https://www.gstatic.com/images/branding/productlogos/maps_2025/v1/web-96dp/logo_maps_2025_color_2x_web_96dp.png",
+   "width": 192,
+   "height": 192,
+   "bytes": 18305,
+   "format": "png",
+   "hints": {
+    "sizes": "192x192",
+    "rel": "manifest"
+   }
+  },
+  {
+   "file": "images/aabkmlc2_pl8tg3nxq0gdqew_ntjbudbhhwl66qsz0auoh8q-95efa171.jpg",
+   "type": "background",
+   "roles": [
+    "background",
+    "network"
+   ],
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc2_PL8Tg3nXQ0gDqeW_ntJbuDbHHwL66qsZ0AUoH8QPq0gPisG35NkL9hp8SXK4ohGxm01NOLWIoAIFjcYXPn_DFIVKyOE47memh_KDZd_XaExMsQlRlz1eKFjBfLHIN3HRiGWSbpde7B5=s0",
+   "seenAs": "https://lh3.googleusercontent.com/grass-cs/AABkmLc2_PL8Tg3nXQ0gDqeW_ntJbuDbHHwL66qsZ0AUoH8QPq0gPisG35NkL9hp8SXK4ohGxm01NOLWIoAIFjcYXPn_DFIVKyOE47memh_KDZd_XaExMsQlRlz1eKFjBfLHIN3HRiGWSbpde7B5=w600-h450-p-k-no",
+   "height": 4000,
+   "width": 2252,
+   "bytes": 1932683,
+   "format": "jpg",
+   "hints": {
+    "hint": "tya61d الصورة 3 في مراجعة \"family trips\" ktcyie ght2ce",
+    "rect": {
+     "x": 1165,
+     "y": 1806,
+     "w": 203,
+     "h": 152
+    }
+   }
+  },
+  {
+   "file": "images/aabkmldiagalgntx72jgejn0nic81ag0uumfzbs7ju6woare-01b1c47e.jpg",
+   "type": "background",
+   "roles": [
+    "background",
+    "network"
+   ],
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdIAgALGnTX72JgeJN0NIc81ag0uUMFzBS7Ju6woAreh_OAk_udM_cajvnjNTJ3N5dmTEqpsFyTwBTElA65rKEsYNGjmfQerzB4wATcFB1oc6Wh1Q7tuO2pm4mWEASbhgcr0GKshAg2BJk=s0",
+   "seenAs": "https://lh3.googleusercontent.com/grass-cs/AABkmLdIAgALGnTX72JgeJN0NIc81ag0uUMFzBS7Ju6woAreh_OAk_udM_cajvnjNTJ3N5dmTEqpsFyTwBTElA65rKEsYNGjmfQerzB4wATcFB1oc6Wh1Q7tuO2pm4mWEASbhgcr0GKshAg2BJk=w600-h450-p-k-no",
+   "height": 4000,
+   "width": 2252,
+   "bytes": 1512897,
+   "format": "jpg",
+   "hints": {
+    "hint": "tya61d الصورة 2 في مراجعة \"family trips\" ktcyie ght2ce",
+    "rect": {
+     "x": 960,
+     "y": 1652,
+     "w": 203,
+     "h": 152
+    }
+   }
+  },
+  {
+   "file": "images/aabkmldxauqymsvfbqxnlggysrmzcqkfgzvu47c5tk2izsgr-e5cf8b91.jpg",
+   "type": "background",
+   "roles": [
+    "background",
+    "network"
+   ],
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdxAuQymSVFbQxNLGgySrmZcQKFGzVu47c5Tk2iZsgRA9WUJMSzTvmbFsNLpky04yu-f1IrlB-1e4mNtS8Cgpht4MAVd_1e9SHks_RARqnKy86cSKNoh-UO5F374JgGPg1mNqVqbLfNddQ=s0",
+   "seenAs": "https://lh3.googleusercontent.com/grass-cs/AABkmLdxAuQymSVFbQxNLGgySrmZcQKFGzVu47c5Tk2iZsgRA9WUJMSzTvmbFsNLpky04yu-f1IrlB-1e4mNtS8Cgpht4MAVd_1e9SHks_RARqnKy86cSKNoh-UO5F374JgGPg1mNqVqbLfNddQ=w600-h450-p-k-no",
+   "height": 4000,
+   "width": 2252,
+   "bytes": 1750202,
+   "format": "jpg",
+   "hints": {
+    "hint": "tya61d و3 صور أخرى في مراجعة family trips ktcyie ght2ce",
+    "rect": {
+     "x": 960,
+     "y": 1806,
+     "w": 203,
+     "h": 152
+    }
+   }
+  },
+  {
+   "file": "images/aabkmlf_fyvqnqyvuhxafygbo5ahspyzpru9kd9ybxml1zon-e26f46c6.jpg",
+   "type": "background",
+   "roles": [
+    "background",
+    "network"
+   ],
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf_fyvQNqYvUHXaFygbo5AHSpyZPrU9Kd9ybXMl1zOnb-unDFgBk3jEVa0ckzVZVdfiLYURaY4W7eQHD00yYxTi00PlSkOPmnU441zgV8C2e9Xra6VvhvXSUvnIBYQhWyLBs5AW3Am-5UL8=s0",
+   "seenAs": "https://lh3.googleusercontent.com/grass-cs/AABkmLf_fyvQNqYvUHXaFygbo5AHSpyZPrU9Kd9ybXMl1zOnb-unDFgBk3jEVa0ckzVZVdfiLYURaY4W7eQHD00yYxTi00PlSkOPmnU441zgV8C2e9Xra6VvhvXSUvnIBYQhWyLBs5AW3Am-5UL8=w600-h450-p-k-no",
+   "height": 4000,
+   "width": 2252,
+   "bytes": 1933645,
+   "format": "jpg",
+   "hints": {
+    "hint": "tya61d الصورة 1 في مراجعة \"family trips\" ktcyie ght2ce",
+    "rect": {
+     "x": 1165,
+     "y": 1652,
+     "w": 203,
+     "h": 152
+    }
+   }
+  },
+  {
+   "file": "images/aabkmlfimrzdgrhas08io4argondeenady6ejnjpnjces9zm-d5c94eba.jpg",
+   "type": "background",
+   "roles": [
+    "background",
+    "network"
+   ],
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfImRZdgrHAs08Io4arGondEEnady6ejNjpNjCEs9ZmNNMKEakXu31rDFtea8bwsHvR6MwSSSwVrXjjdvaXIpgGKEn1PqPT6KsQGjy2iYzwvZZSYR79bd9zItOXxKcWJ-y1_BjL=s0",
+   "seenAs": "https://lh3.googleusercontent.com/grass-cs/AABkmLfImRZdgrHAs08Io4arGondEEnady6ejNjpNjCEs9ZmNNMKEakXu31rDFtea8bwsHvR6MwSSSwVrXjjdvaXIpgGKEn1PqPT6KsQGjy2iYzwvZZSYR79bd9zItOXxKcWJ-y1_BjL=w600-h450-p-k-no",
+   "height": 2088,
+   "width": 1179,
+   "bytes": 434657,
+   "format": "jpg",
+   "hints": {
+    "hint": "tya61d الصورة 3 في مراجعة \"humaid al rashdi\" ktcyie ght2ce",
+    "rect": {
+     "x": 1165,
+     "y": 2435,
+     "w": 203,
+     "h": 152
+    }
+   }
+  },
+  {
+   "file": "images/aabkmldhpp_-n62iyq-0llbl2rxtpyrjytihgl_kwvrh6sqf-6bebd35e.jpg",
+   "type": "background",
+   "roles": [
+    "background",
+    "network"
+   ],
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdHpp_-n62IYq-0llBl2RxTpyrjYTIHgL_kwvRH6SqfYJSI9zhil8ID6AHD0Da_eq-CeCm_N7xTMyvXh6KN70dknThPzxP6TdPqnagjtq4liswxRlDuT4RkoWnv_xB8TFTFGQkivQ=s0",
+   "seenAs": "https://lh3.googleusercontent.com/grass-cs/AABkmLdHpp_-n62IYq-0llBl2RxTpyrjYTIHgL_kwvRH6SqfYJSI9zhil8ID6AHD0Da_eq-CeCm_N7xTMyvXh6KN70dknThPzxP6TdPqnagjtq4liswxRlDuT4RkoWnv_xB8TFTFGQkivQ=w600-h450-p-k-no",
+   "height": 1828,
+   "width": 1179,
+   "bytes": 646349,
+   "format": "jpg",
+   "hints": {
+    "hint": "tya61d وصورتان (2) أخريان في مراجعة humaid al rashdi ktcyie ght2ce",
+    "rect": {
+     "x": 960,
+     "y": 2435,
+     "w": 203,
+     "h": 152
+    }
+   }
+  },
+  {
+   "file": "images/aabkmlcanknxxb1jvkjtmfakvkfqr-_dptbs7nljusvqbt_m-239eec92.jpg",
+   "type": "background",
+   "roles": [
+    "background",
+    "network"
+   ],
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcanKnxXB1jVKJTmFakvkfqr-_DPtBS7NLJuSvQbt_mnnX6Wuiv2LAQedDrGUb6qqY36fc7APIsNP_GX97EPThsMJvBLZFv_zO6NMjpuGx0H7rkwSk1lxqHSzjokL-G8BIr5tBI=s0",
+   "seenAs": "https://lh3.googleusercontent.com/grass-cs/AABkmLcanKnxXB1jVKJTmFakvkfqr-_DPtBS7NLJuSvQbt_mnnX6Wuiv2LAQedDrGUb6qqY36fc7APIsNP_GX97EPThsMJvBLZFv_zO6NMjpuGx0H7rkwSk1lxqHSzjokL-G8BIr5tBI=w600-h450-p-k-no",
+   "height": 1600,
+   "width": 1200,
+   "bytes": 392097,
+   "format": "jpg",
+   "hints": {
+    "hint": "tya61d الصورة 2 في مراجعة \"humaid al rashdi\" ktcyie ght2ce",
+    "rect": {
+     "x": 960,
+     "y": 2281,
+     "w": 203,
+     "h": 152
+    }
+   }
+  },
+  {
+   "file": "images/aabkmlcd_iplujcxbvu63ubapbdxtknes9i5q7i8vczor31i-75d3eae3.jpg",
+   "type": "background",
+   "roles": [
+    "background",
+    "network"
+   ],
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcd_IpluJCxbVU63UbaPbdxTkNEs9i5q7I8VCZoR31IMVmDAjl7iL5_PXh0LrrZrCJnZUYEzp7lli6yOLdwsibdukiX6vmQsha0RQqr2Ukx5bWR-23tAw5qnk3IepQMqpskFEAh=s0",
+   "seenAs": "https://lh3.googleusercontent.com/grass-cs/AABkmLcd_IpluJCxbVU63UbaPbdxTkNEs9i5q7I8VCZoR31IMVmDAjl7iL5_PXh0LrrZrCJnZUYEzp7lli6yOLdwsibdukiX6vmQsha0RQqr2Ukx5bWR-23tAw5qnk3IepQMqpskFEAh=w600-h450-p-k-no",
+   "height": 1280,
+   "width": 720,
+   "bytes": 222394,
+   "format": "jpg",
+   "hints": {
+    "hint": "tya61d الصورة 1 في مراجعة \"humaid al rashdi\" ktcyie ght2ce",
+    "rect": {
+     "x": 1165,
+     "y": 2281,
+     "w": 203,
+     "h": 152
+    }
+   }
+  },
+  {
+   "file": "images/ita_sprite8-de8c3362.png",
+   "type": "background",
+   "roles": [
+    "background",
+    "network"
+   ],
+   "url": "https://www.gstatic.com/inputtools/images/ita_sprite8.png",
+   "seenAs": "https://www.gstatic.com/inputtools/images/ita_sprite8_2x.png",
+   "width": 850,
+   "height": 250,
+   "bytes": 14589,
+   "format": "png",
+   "hints": {
+    "hint": "ita-kd-img ita-icon-2 ita-kd-icon ita-kd-icon-span ita-kd-icon-button ita-kd-inputtool-icon ita-kd-small ita-kd-left goog-container goog-con",
+    "rect": {
+     "x": 897,
+     "y": 28,
+     "w": 23,
+     "h": 16
+    }
+   }
+  },
+  {
+   "file": "images/no_street_view_2x_030525-a61072f3.png",
+   "type": "background",
+   "roles": [
+    "background",
+    "network"
+   ],
+   "url": "https://maps.gstatic.com/tactile/reveal/no_street_view_2x_030525.png",
+   "width": 196,
+   "height": 144,
+   "bytes": 18338,
+   "format": "png",
+   "hints": {
+    "hint": "et197e u5xfxc  lnqyyd hk4xgb",
+    "rect": {
+     "x": 466,
+     "y": 1085,
+     "w": 0,
+     "h": 72
+    }
+   }
+  },
+  {
+   "file": "images/pegman-offscreen-base-2x-5ad71d27.png",
+   "type": "background",
+   "roles": [
+    "background",
+    "network"
+   ],
+   "url": "https://maps.gstatic.com/tactile/minimap/pegman-offscreen-base-2x.png",
+   "width": 192,
+   "height": 96,
+   "bytes": 3362,
+   "format": "png",
+   "hints": {
+    "hint": "jiscbb cosejb",
+    "rect": {
+     "x": 827,
+     "y": 778,
+     "w": 48,
+     "h": 48
+    }
+   }
+  },
+  {
+   "file": "images/runway-2x-53ad8cd2.png",
+   "type": "background",
+   "roles": [
+    "background",
+    "network"
+   ],
+   "url": "https://maps.gstatic.com/tactile/pegman_v3/default/runway-2x.png",
+   "width": 56,
+   "height": 240,
+   "bytes": 4708,
+   "format": "png",
+   "hints": {
+    "hint": "q2siq shj5c a8qcmb تصفُّح صور \"التجوّل الافتراضي\" wzvkie",
+    "rect": {
+     "x": 20,
+     "y": 849,
+     "w": 29,
+     "h": 30
+    }
+   }
+  },
+  {
+   "file": "images/ic_wildfires_colors2-2x-7601940f.png",
+   "type": "background",
+   "roles": [
+    "background"
+   ],
+   "url": "https://maps.gstatic.com/tactile/layerswitcher/ic_wildfires_colors2-2x.png",
+   "width": 112,
+   "height": 112,
+   "bytes": 5897,
+   "format": "png",
+   "hints": {
+    "hint": "gr3rxe p1atld jduuc",
+    "header": false,
+    "home": false,
+    "logo": false,
+    "rect": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0
+    }
+   }
+  },
+  {
+   "file": "images/ic_air_quality3_colors2-2x-fb3ae490.png",
+   "type": "background",
+   "roles": [
+    "background"
+   ],
+   "url": "https://maps.gstatic.com/tactile/layerswitcher/ic_air_quality3_colors2-2x.png",
+   "width": 112,
+   "height": 112,
+   "bytes": 5891,
+   "format": "png",
+   "hints": {
+    "hint": "gr3rxe kcdebe jduuc",
+    "header": false,
+    "home": false,
+    "logo": false,
+    "rect": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0
+    }
+   }
+  },
+  {
+   "file": "images/ic_terrain-2x-da6afa0a.png",
+   "type": "background",
+   "roles": [
+    "background",
+    "network"
+   ],
+   "url": "https://maps.gstatic.com/tactile/layerswitcher/ic_terrain-2x.png",
+   "width": 96,
+   "height": 96,
+   "bytes": 3873,
+   "format": "png",
+   "hints": {
+    "hint": "jm4q5b hk4xgb ds12zd jsxhhe i2s2oe ul7qtf",
+    "rect": {
+     "x": 848,
+     "y": 821,
+     "w": 0,
+     "h": 79
+    }
+   }
+  },
+  {
+   "file": "images/ic_transit_colors2-2x-506ac5df.png",
+   "type": "background",
+   "roles": [
+    "background",
+    "network"
+   ],
+   "url": "https://maps.gstatic.com/tactile/layerswitcher/ic_transit_colors2-2x.png",
+   "width": 96,
+   "height": 96,
+   "bytes": 6042,
+   "format": "png",
+   "hints": {
+    "hint": "jm4q5b hk4xgb ds12zd jsxhhe i2s2oe ul7qtf",
+    "rect": {
+     "x": 848,
+     "y": 821,
+     "w": 0,
+     "h": 79
+    }
+   }
+  },
+  {
+   "file": "images/ic_traffic_colors2-2x-1e5dbb3d.png",
+   "type": "background",
+   "roles": [
+    "background",
+    "network"
+   ],
+   "url": "https://maps.gstatic.com/tactile/layerswitcher/ic_traffic_colors2-2x.png",
+   "width": 96,
+   "height": 96,
+   "bytes": 4266,
+   "format": "png",
+   "hints": {
+    "hint": "jm4q5b hk4xgb ds12zd jsxhhe i2s2oe ul7qtf",
+    "rect": {
+     "x": 848,
+     "y": 821,
+     "w": 0,
+     "h": 79
+    }
+   }
+  },
+  {
+   "file": "images/ic_bicycling_colors2-2x-861654ee.png",
+   "type": "background",
+   "roles": [
+    "background",
+    "network"
+   ],
+   "url": "https://maps.gstatic.com/tactile/layerswitcher/ic_bicycling_colors2-2x.png",
+   "width": 96,
+   "height": 96,
+   "bytes": 9637,
+   "format": "png",
+   "hints": {
+    "hint": "jm4q5b hk4xgb ds12zd jsxhhe i2s2oe ul7qtf",
+    "rect": {
+     "x": 848,
+     "y": 821,
+     "w": 0,
+     "h": 79
+    }
+   }
+  },
+  {
+   "file": "images/ic_streetview_colors2-2x-627fec21.png",
+   "type": "background",
+   "roles": [
+    "background"
+   ],
+   "url": "https://maps.gstatic.com/tactile/layerswitcher/ic_streetview_colors2-2x.png",
+   "width": 96,
+   "height": 96,
+   "bytes": 7950,
+   "format": "png",
+   "hints": {
+    "hint": "gr3rxe qlx0pf jduuc",
+    "header": false,
+    "home": false,
+    "logo": false,
+    "rect": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0
+    }
+   }
+  },
+  {
+   "file": "images/ic_reachability_colors2-2x-7f118d88.png",
+   "type": "background",
+   "roles": [
+    "background"
+   ],
+   "url": "https://maps.gstatic.com/tactile/layerswitcher/ic_reachability_colors2-2x.png",
+   "width": 96,
+   "height": 96,
+   "bytes": 6314,
+   "format": "png",
+   "hints": {
+    "hint": "gr3rxe fkpczd jduuc",
+    "header": false,
+    "home": false,
+    "logo": false,
+    "rect": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0
+    }
+   }
+  },
+  {
+   "file": "images/ic_measure_colors2-2x-ace85751.png",
+   "type": "background",
+   "roles": [
+    "background"
+   ],
+   "url": "https://maps.gstatic.com/tactile/layerswitcher/ic_measure_colors2-2x.png",
+   "width": 96,
+   "height": 96,
+   "bytes": 4825,
+   "format": "png",
+   "hints": {
+    "hint": "gr3rxe uw7rjf jduuc",
+    "header": false,
+    "home": false,
+    "logo": false,
+    "rect": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0
+    }
+   }
+  },
+  {
+   "file": "images/ic_satellite-2x-695a77cb.png",
+   "type": "background",
+   "roles": [
+    "background"
+   ],
+   "url": "https://maps.gstatic.com/tactile/layerswitcher/ic_satellite-2x.png",
+   "width": 96,
+   "height": 96,
+   "bytes": 4938,
+   "format": "png",
+   "hints": {
+    "hint": "gr3rxe hrthxb jduuc",
+    "header": false,
+    "home": false,
+    "logo": false,
+    "rect": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0
+    }
+   }
+  },
+  {
+   "file": "images/ic_default_colors2-2x-0b79c21a.png",
+   "type": "background",
+   "roles": [
+    "background"
+   ],
+   "url": "https://maps.gstatic.com/tactile/layerswitcher/ic_default_colors2-2x.png",
+   "width": 96,
+   "height": 96,
+   "bytes": 5624,
+   "format": "png",
+   "hints": {
+    "hint": "gr3rxe mffof jduuc tnsaj opfidd",
+    "header": false,
+    "home": false,
+    "logo": false,
+    "rect": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0
+    }
+   }
+  },
+  {
+   "file": "images/imagery-show-2x-1e2482d1.png",
+   "type": "background",
+   "roles": [
+    "background"
+   ],
+   "url": "https://maps.gstatic.com/tactile/runway/imagery-show-2x.png",
+   "width": 120,
+   "height": 32,
+   "bytes": 6513,
+   "format": "png",
+   "hints": {
+    "hint": "bm7zid fontlabelmedium gfgdcf waisr عرض الصور wzvkie",
+    "header": false,
+    "home": false,
+    "logo": false,
+    "rect": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0
+    }
+   }
+  },
+  {
+   "file": "images/star-20130618-2x-b14e921d.png",
+   "type": "background",
+   "roles": [
+    "background"
+   ],
+   "url": "https://maps.gstatic.com/tactile/omnibox/star-20130618-2x.png",
+   "width": 74,
+   "height": 26,
+   "bytes": 929,
+   "format": "png",
+   "hints": {
+    "hint": "hfpzdd gmwvp u6stec  نجمة",
+    "header": false,
+    "home": false,
+    "logo": false,
+    "rect": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0
+    }
+   }
+  },
+  {
+   "file": "images/pegman-offscreen-2x-82ad9914.png",
+   "type": "background",
+   "roles": [
+    "background",
+    "network"
+   ],
+   "url": "https://maps.gstatic.com/tactile/minimap/pegman-offscreen-2x.png",
+   "width": 24,
+   "height": 40,
+   "bytes": 974,
+   "format": "png",
+   "hints": {
+    "hint": "ckrqk cosejb",
+    "rect": {
+     "x": 845,
+     "y": 791,
+     "w": 12,
+     "h": 20
+    }
+   }
+  },
+  {
+   "file": "images/ic_star_rate_14-908c1f48.png",
+   "type": "background",
+   "roles": [
+    "background",
+    "network"
+   ],
+   "url": "https://maps.gstatic.com/consumer/images/icons/2x/ic_star_rate_14.png",
+   "width": 28,
+   "height": 28,
+   "bytes": 449,
+   "format": "png",
+   "hints": {
+    "hint": "rfrjzc cenzkf 4.4 نجمة",
+    "rect": {
+     "x": 1304,
+     "y": 302,
+     "w": 14,
+     "h": 13
+    }
+   }
+  },
+  {
+   "file": "images/ic_star_rate_half_14-97106a5f.png",
+   "type": "background",
+   "roles": [
+    "background",
+    "network"
+   ],
+   "url": "https://maps.gstatic.com/consumer/images/icons/2x/ic_star_rate_half_14.png",
+   "width": 28,
+   "height": 28,
+   "bytes": 496,
+   "format": "png",
+   "hints": {
+    "hint": "rfrjzc updoyb cenzkf 4.4 نجمة",
+    "rect": {
+     "x": 1248,
+     "y": 302,
+     "w": 14,
+     "h": 13
+    }
+   }
+  },
+  {
+   "file": "fonts/kfomcnqeu92fr1mu4mxk-06db651c.woff2",
+   "type": "font",
+   "roles": [
+    "font"
+   ],
+   "url": "https://fonts.gstatic.com/s/roboto/v18/KFOmCnqEu92Fr1Mu4mxK.woff2",
+   "bytes": 15344,
+   "format": "woff2",
+   "hints": {
+    "family": "Roboto",
+    "weight": "400",
+    "style": "normal"
+   }
+  },
+  {
+   "file": "fonts/4uagrenhsxjlgdugo1oill3owp4-7bfda74b.woff2",
+   "type": "font",
+   "roles": [
+    "font"
+   ],
+   "url": "https://fonts.gstatic.com/s/googlesans/v29/4UaGrENHsxJlGDuGo1OIlL3Owp4.woff2",
+   "bytes": 39516,
+   "format": "woff2",
+   "hints": {
+    "family": "Google Sans",
+    "weight": "400",
+    "style": "normal"
+   }
+  },
+  {
+   "file": "fonts/9xu6lijqku_pwdhiy3lkvjo6pdphbqythjcnxya-10169c3e.woff2",
+   "type": "font",
+   "roles": [
+    "font"
+   ],
+   "url": "https://fonts.gstatic.com/s/notonaskharabicui/v42/9XU6lIJqkU_PWDHIY3lkVjo6pdPHBQyThjcnXyA.woff2",
+   "bytes": 80040,
+   "format": "woff2"
+  },
+  {
+   "file": "fonts/font-58dbbef3.woff2",
+   "type": "font",
+   "roles": [
+    "font"
+   ],
+   "url": "https://fonts.gstatic.com/l/font?kit=HhyNU5Ak9u-oMExPeInvcuEmPpEMzdMF7QEycpoqBoG4Qqfwylgt9xTaGFYNDpUNwijnCnv-cQNGMKZG3Up4MIZJuAwoI25MYsuaEuM8arBPTXDoWfev3sV-Si3A4frpzzh5Ni2UY2N5cRGjTz8TI75vrORnoQ-0wKEbKQ-CX1in-vzrAtz12yRph4Cv-_QylRIv-oQeKdHzMSY64xeVgJV89o7dQqt1BA5dLKrYHcb0_7y7X7cNrw6jjJOJpD3imtFXEibFUOOad2LZ6VqppV6_RcXjJ9fpjSloAeIWeky9BLTfmb5Q7-fUtEZ-CX8GTkJXE3FvHBDydFQVsHoLJJkQIkQuacT5Gu_WUjvbicjf4ZDh9KGxM2Tm8ypxZTPfb6rK&skey=f8ec4d50247dc1c1&v=v464",
+   "bytes": 734452,
+   "format": "woff2"
+  },
+  {
+   "file": "fonts/kfolcnqeu92fr1mmwulfbbc4-61938919.woff2",
+   "type": "font",
+   "roles": [
+    "font"
+   ],
+   "url": "https://fonts.gstatic.com/s/roboto/v18/KFOlCnqEu92Fr1MmWUlfBBc4.woff2",
+   "bytes": 15436,
+   "format": "woff2",
+   "hints": {
+    "family": "Roboto",
+    "weight": "700",
+    "style": "normal"
+   }
+  },
+  {
+   "file": "fonts/kfolcnqeu92fr1mmeu9fbbc4-ea04e4ff.woff2",
+   "type": "font",
+   "roles": [
+    "font"
+   ],
+   "url": "https://fonts.gstatic.com/s/roboto/v18/KFOlCnqEu92Fr1MmEU9fBBc4.woff2",
+   "bytes": 15552,
+   "format": "woff2",
+   "hints": {
+    "family": "Roboto",
+    "weight": "500",
+    "style": "normal"
+   }
+  },
+  {
+   "file": "fonts/kfolcnqeu92fr1mmsu5fcrc4esa-ed97080a.woff2",
+   "type": "font",
+   "roles": [
+    "font"
+   ],
+   "url": "https://fonts.gstatic.com/s/roboto/v18/KFOlCnqEu92Fr1MmSU5fCRc4EsA.woff2",
+   "bytes": 15168,
+   "format": "woff2",
+   "hints": {
+    "family": "Roboto",
+    "weight": "300",
+    "style": "normal"
+   }
+  },
+  {
+   "file": "fonts/kfolcnqeu92fr1mmsu5fabc4esa-793e884e.woff2",
+   "type": "font",
+   "roles": [
+    "font"
+   ],
+   "url": "https://fonts.gstatic.com/s/roboto/v18/KFOlCnqEu92Fr1MmSU5fABc4EsA.woff2",
+   "bytes": 9748,
+   "format": "woff2",
+   "hints": {
+    "family": "Roboto",
+    "weight": "300",
+    "style": "normal"
+   }
+  },
+  {
+   "file": "fonts/kfolcnqeu92fr1mmsu5fcbc4esa-ae51dcc3.woff2",
+   "type": "font",
+   "roles": [
+    "font"
+   ],
+   "url": "https://fonts.gstatic.com/s/roboto/v18/KFOlCnqEu92Fr1MmSU5fCBc4EsA.woff2",
+   "bytes": 1512,
+   "format": "woff2",
+   "hints": {
+    "family": "Roboto",
+    "weight": "300",
+    "style": "normal"
+   }
+  },
+  {
+   "file": "fonts/kfolcnqeu92fr1mmsu5fbxc4esa-c3dfa695.woff2",
+   "type": "font",
+   "roles": [
+    "font"
+   ],
+   "url": "https://fonts.gstatic.com/s/roboto/v18/KFOlCnqEu92Fr1MmSU5fBxc4EsA.woff2",
+   "bytes": 7304,
+   "format": "woff2",
+   "hints": {
+    "family": "Roboto",
+    "weight": "300",
+    "style": "normal"
+   }
+  },
+  {
+   "file": "fonts/kfolcnqeu92fr1mmsu5fcxc4esa-cd288d8b.woff2",
+   "type": "font",
+   "roles": [
+    "font"
+   ],
+   "url": "https://fonts.gstatic.com/s/roboto/v18/KFOlCnqEu92Fr1MmSU5fCxc4EsA.woff2",
+   "bytes": 5192,
+   "format": "woff2",
+   "hints": {
+    "family": "Roboto",
+    "weight": "300",
+    "style": "normal"
+   }
+  },
+  {
+   "file": "fonts/kfolcnqeu92fr1mmsu5fchc4esa-bc3cf339.woff2",
+   "type": "font",
+   "roles": [
+    "font"
+   ],
+   "url": "https://fonts.gstatic.com/s/roboto/v18/KFOlCnqEu92Fr1MmSU5fChc4EsA.woff2",
+   "bytes": 11800,
+   "format": "woff2",
+   "hints": {
+    "family": "Roboto",
+    "weight": "300",
+    "style": "normal"
+   }
+  },
+  {
+   "file": "fonts/kfomcnqeu92fr1mu72xkozy-4dc8845d.woff2",
+   "type": "font",
+   "roles": [
+    "font"
+   ],
+   "url": "https://fonts.gstatic.com/s/roboto/v18/KFOmCnqEu92Fr1Mu72xKOzY.woff2",
+   "bytes": 15500,
+   "format": "woff2",
+   "hints": {
+    "family": "Roboto",
+    "weight": "400",
+    "style": "normal"
+   }
+  },
+  {
+   "file": "fonts/kfomcnqeu92fr1mu5mxkozy-d02decbf.woff2",
+   "type": "font",
+   "roles": [
+    "font"
+   ],
+   "url": "https://fonts.gstatic.com/s/roboto/v18/KFOmCnqEu92Fr1Mu5mxKOzY.woff2",
+   "bytes": 9832,
+   "format": "woff2",
+   "hints": {
+    "family": "Roboto",
+    "weight": "400",
+    "style": "normal"
+   }
+  },
+  {
+   "file": "fonts/kfolcnqeu92fr1mmsu5fbbc4-ff3a9b8a.woff2",
+   "type": "font",
+   "roles": [
+    "font"
+   ],
+   "url": "https://fonts.gstatic.com/s/roboto/v18/KFOlCnqEu92Fr1MmSU5fBBc4.woff2",
+   "bytes": 15440,
+   "format": "woff2",
+   "hints": {
+    "family": "Roboto",
+    "weight": "300",
+    "style": "normal"
+   }
+  },
+  {
+   "file": "fonts/kfomcnqeu92fr1mu7wxkozy-1bef1969.woff2",
+   "type": "font",
+   "roles": [
+    "font"
+   ],
+   "url": "https://fonts.gstatic.com/s/roboto/v18/KFOmCnqEu92Fr1Mu7WxKOzY.woff2",
+   "bytes": 5224,
+   "format": "woff2",
+   "hints": {
+    "family": "Roboto",
+    "weight": "400",
+    "style": "normal"
+   }
+  },
+  {
+   "file": "fonts/kfomcnqeu92fr1mu4wxkozy-ac56d5de.woff2",
+   "type": "font",
+   "roles": [
+    "font"
+   ],
+   "url": "https://fonts.gstatic.com/s/roboto/v18/KFOmCnqEu92Fr1Mu4WxKOzY.woff2",
+   "bytes": 7276,
+   "format": "woff2",
+   "hints": {
+    "family": "Roboto",
+    "weight": "400",
+    "style": "normal"
+   }
+  },
+  {
+   "file": "fonts/kfomcnqeu92fr1mu7gxkozy-f6e2e75f.woff2",
+   "type": "font",
+   "roles": [
+    "font"
+   ],
+   "url": "https://fonts.gstatic.com/s/roboto/v18/KFOmCnqEu92Fr1Mu7GxKOzY.woff2",
+   "bytes": 11936,
+   "format": "woff2",
+   "hints": {
+    "family": "Roboto",
+    "weight": "400",
+    "style": "normal"
+   }
+  },
+  {
+   "file": "fonts/kfolcnqeu92fr1mmeu9fabc4esa-770cae7a.woff2",
+   "type": "font",
+   "roles": [
+    "font"
+   ],
+   "url": "https://fonts.gstatic.com/s/roboto/v18/KFOlCnqEu92Fr1MmEU9fABc4EsA.woff2",
+   "bytes": 10120,
+   "format": "woff2",
+   "hints": {
+    "family": "Roboto",
+    "weight": "500",
+    "style": "normal"
+   }
+  },
+  {
+   "file": "fonts/kfolcnqeu92fr1mmeu9fcrc4esa-44aae0f5.woff2",
+   "type": "font",
+   "roles": [
+    "font"
+   ],
+   "url": "https://fonts.gstatic.com/s/roboto/v18/KFOlCnqEu92Fr1MmEU9fCRc4EsA.woff2",
+   "bytes": 15284,
+   "format": "woff2",
+   "hints": {
+    "family": "Roboto",
+    "weight": "500",
+    "style": "normal"
+   }
+  },
+  {
+   "file": "fonts/kfolcnqeu92fr1mmeu9fcbc4esa-9c9c4bc1.woff2",
+   "type": "font",
+   "roles": [
+    "font"
+   ],
+   "url": "https://fonts.gstatic.com/s/roboto/v18/KFOlCnqEu92Fr1MmEU9fCBc4EsA.woff2",
+   "bytes": 1536,
+   "format": "woff2",
+   "hints": {
+    "family": "Roboto",
+    "weight": "500",
+    "style": "normal"
+   }
+  },
+  {
+   "file": "fonts/kfolcnqeu92fr1mmeu9fcxc4esa-318cb182.woff2",
+   "type": "font",
+   "roles": [
+    "font"
+   ],
+   "url": "https://fonts.gstatic.com/s/roboto/v18/KFOlCnqEu92Fr1MmEU9fCxc4EsA.woff2",
+   "bytes": 5284,
+   "format": "woff2",
+   "hints": {
+    "family": "Roboto",
+    "weight": "500",
+    "style": "normal"
+   }
+  },
+  {
+   "file": "fonts/kfolcnqeu92fr1mmeu9fchc4esa-fdee0763.woff2",
+   "type": "font",
+   "roles": [
+    "font"
+   ],
+   "url": "https://fonts.gstatic.com/s/roboto/v18/KFOlCnqEu92Fr1MmEU9fChc4EsA.woff2",
+   "bytes": 11804,
+   "format": "woff2",
+   "hints": {
+    "family": "Roboto",
+    "weight": "500",
+    "style": "normal"
+   }
+  },
+  {
+   "file": "fonts/kfolcnqeu92fr1mmwulfcrc4esa-1f51dd04.woff2",
+   "type": "font",
+   "roles": [
+    "font"
+   ],
+   "url": "https://fonts.gstatic.com/s/roboto/v18/KFOlCnqEu92Fr1MmWUlfCRc4EsA.woff2",
+   "bytes": 14928,
+   "format": "woff2",
+   "hints": {
+    "family": "Roboto",
+    "weight": "700",
+    "style": "normal"
+   }
+  },
+  {
+   "file": "fonts/kfomcnqeu92fr1mu7mxkozy-3fecc33b.woff2",
+   "type": "font",
+   "roles": [
+    "font"
+   ],
+   "url": "https://fonts.gstatic.com/s/roboto/v18/KFOmCnqEu92Fr1Mu7mxKOzY.woff2",
+   "bytes": 1544,
+   "format": "woff2",
+   "hints": {
+    "family": "Roboto",
+    "weight": "400",
+    "style": "normal"
+   }
+  },
+  {
+   "file": "fonts/kfolcnqeu92fr1mmwulfbxc4esa-41b70c61.woff2",
+   "type": "font",
+   "roles": [
+    "font"
+   ],
+   "url": "https://fonts.gstatic.com/s/roboto/v18/KFOlCnqEu92Fr1MmWUlfBxc4EsA.woff2",
+   "bytes": 7060,
+   "format": "woff2",
+   "hints": {
+    "family": "Roboto",
+    "weight": "700",
+    "style": "normal"
+   }
+  },
+  {
+   "file": "fonts/kfolcnqeu92fr1mmwulfabc4esa-6ff8bfab.woff2",
+   "type": "font",
+   "roles": [
+    "font"
+   ],
+   "url": "https://fonts.gstatic.com/s/roboto/v18/KFOlCnqEu92Fr1MmWUlfABc4EsA.woff2",
+   "bytes": 9832,
+   "format": "woff2",
+   "hints": {
+    "family": "Roboto",
+    "weight": "700",
+    "style": "normal"
+   }
+  },
+  {
+   "file": "fonts/kfolcnqeu92fr1mmwulfcbc4esa-2e4fa1a1.woff2",
+   "type": "font",
+   "roles": [
+    "font"
+   ],
+   "url": "https://fonts.gstatic.com/s/roboto/v18/KFOlCnqEu92Fr1MmWUlfCBc4EsA.woff2",
+   "bytes": 1456,
+   "format": "woff2",
+   "hints": {
+    "family": "Roboto",
+    "weight": "700",
+    "style": "normal"
+   }
+  },
+  {
+   "file": "fonts/kfolcnqeu92fr1mmwulfcxc4esa-ff3be361.woff2",
+   "type": "font",
+   "roles": [
+    "font"
+   ],
+   "url": "https://fonts.gstatic.com/s/roboto/v18/KFOlCnqEu92Fr1MmWUlfCxc4EsA.woff2",
+   "bytes": 5164,
+   "format": "woff2",
+   "hints": {
+    "family": "Roboto",
+    "weight": "700",
+    "style": "normal"
+   }
+  },
+  {
+   "file": "fonts/4uagrenhsxjlgdugo1oill3nwp5mkg-d535cf8b.woff2",
+   "type": "font",
+   "roles": [
+    "font"
+   ],
+   "url": "https://fonts.gstatic.com/s/googlesans/v29/4UaGrENHsxJlGDuGo1OIlL3Nwp5MKg.woff2",
+   "bytes": 12572,
+   "format": "woff2",
+   "hints": {
+    "family": "Google Sans",
+    "weight": "400",
+    "style": "normal"
+   }
+  },
+  {
+   "file": "fonts/kfolcnqeu92fr1mmwulfchc4esa-44f0f6b7.woff2",
+   "type": "font",
+   "roles": [
+    "font"
+   ],
+   "url": "https://fonts.gstatic.com/s/roboto/v18/KFOlCnqEu92Fr1MmWUlfChc4EsA.woff2",
+   "bytes": 11772,
+   "format": "woff2",
+   "hints": {
+    "family": "Roboto",
+    "weight": "700",
+    "style": "normal"
+   }
+  },
+  {
+   "file": "fonts/4uagrenhsxjlgdugo1oill3kwp5mkg-9a052154.woff2",
+   "type": "font",
+   "roles": [
+    "font"
+   ],
+   "url": "https://fonts.gstatic.com/s/googlesans/v29/4UaGrENHsxJlGDuGo1OIlL3Kwp5MKg.woff2",
+   "bytes": 22032,
+   "format": "woff2",
+   "hints": {
+    "family": "Google Sans",
+    "weight": "400",
+    "style": "normal"
+   }
+  },
+  {
+   "file": "fonts/4uagrenhsxjlgdugo1oill3mwp5mkg-dfdc42ac.woff2",
+   "type": "font",
+   "roles": [
+    "font"
+   ],
+   "url": "https://fonts.gstatic.com/s/googlesans/v29/4UaGrENHsxJlGDuGo1OIlL3Mwp5MKg.woff2",
+   "bytes": 10876,
+   "format": "woff2",
+   "hints": {
+    "family": "Google Sans",
+    "weight": "400",
+    "style": "normal"
+   }
+  },
+  {
+   "file": "fonts/4uagrenhsxjlgdugo1oill3bwp5mkg-7d1d2fe7.woff2",
+   "type": "font",
+   "roles": [
+    "font"
+   ],
+   "url": "https://fonts.gstatic.com/s/googlesans/v29/4UaGrENHsxJlGDuGo1OIlL3Bwp5MKg.woff2",
+   "bytes": 9592,
+   "format": "woff2",
+   "hints": {
+    "family": "Google Sans",
+    "weight": "400",
+    "style": "normal"
+   }
+  },
+  {
+   "file": "fonts/4uagrenhsxjlgdugo1oill3awp5mkg-cebba979.woff2",
+   "type": "font",
+   "roles": [
+    "font"
+   ],
+   "url": "https://fonts.gstatic.com/s/googlesans/v29/4UaGrENHsxJlGDuGo1OIlL3Awp5MKg.woff2",
+   "bytes": 22932,
+   "format": "woff2",
+   "hints": {
+    "family": "Google Sans",
+    "weight": "400",
+    "style": "normal"
+   }
+  },
+  {
+   "file": "fonts/kfolcnqeu92fr1mmeu9fbxc4esa-0f64b5a6.woff2",
+   "type": "font",
+   "roles": [
+    "font"
+   ],
+   "url": "https://fonts.gstatic.com/s/roboto/v18/KFOlCnqEu92Fr1MmEU9fBxc4EsA.woff2",
+   "bytes": 7192,
+   "format": "woff2",
+   "hints": {
+    "family": "Roboto",
+    "weight": "500",
+    "style": "normal"
+   }
+  },
+  {
+   "file": "icons/web_maps_icon_32dp-ca07136e.png",
+   "type": "icon",
+   "roles": [
+    "icon"
+   ],
+   "url": "https://www.google.com/images/branding/product/ico/web_maps_icon_32dp.ico",
+   "width": 32,
+   "height": 32,
+   "bytes": 1469,
+   "format": "png",
+   "hints": {
+    "sizes": null,
+    "rel": "icon"
+   }
+  },
+  {
+   "file": "images/aabkmleffqlvurvukgtwkzqhwqkx1_xh6cqioojg3ahq1ho_-62cf9747.jpg",
+   "type": "image",
+   "roles": [
+    "image",
+    "network"
+   ],
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLefFqlvUrvUKGtWKzqhWQkX1_Xh6cqIOoJG3AHq1ho_TrzMlAJ_eyp207dPlP-k_bv0OkIfs0gUJU0K8Qhb66pTznRFnxjNgM4s5F6LNH1d3Lq8Ud9aJnwHwcPw4PiMfwIv5Jo=s0",
+   "seenAs": "https://lh3.googleusercontent.com/grass-cs/AABkmLefFqlvUrvUKGtWKzqhWQkX1_Xh6cqIOoJG3AHq1ho_TrzMlAJ_eyp207dPlP-k_bv0OkIfs0gUJU0K8Qhb66pTznRFnxjNgM4s5F6LNH1d3Lq8Ud9aJnwHwcPw4PiMfwIv5Jo=w64-h64-p-k-no",
+   "height": 3981,
+   "width": 2239,
+   "bytes": 3289596,
+   "format": "jpg",
+   "hints": {
+    "hint": "ksodnb lyrzac xsvtvc np7r5c",
+    "rect": {
+     "x": 1388,
+     "y": 261,
+     "w": 32,
+     "h": 32
+    }
+   }
+  },
+  {
+   "file": "images/aabkmlexvixej6arkfbmomwwtvvgkq784p_l5md1oyor0--s-89cc251a.png",
+   "type": "image",
+   "roles": [
+    "image",
+    "network"
+   ],
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeXVIxeJ6ArKFbmoMwWTVVGkQ784p_L5MD1OyOR0--Sh9AAQ-bxWe6Jc8FoClkEXYUWmELpFf0DC26Np72jrXeYd6FmgLbWvizJ_bDmejIGtMu6YfP85K0ckz75XWR7M1cGSVHG=s0",
+   "seenAs": "https://lh3.googleusercontent.com/grass-cs/AABkmLeXVIxeJ6ArKFbmoMwWTVVGkQ784p_L5MD1OyOR0--Sh9AAQ-bxWe6Jc8FoClkEXYUWmELpFf0DC26Np72jrXeYd6FmgLbWvizJ_bDmejIGtMu6YfP85K0ckz75XWR7M1cGSVHG=w360-h505-k-no",
+   "width": 2450,
+   "height": 3437,
+   "bytes": 16468182,
+   "format": "png",
+   "hints": {
+    "hint": "achqgc jtjmuf",
+    "rect": {
+     "x": 984,
+     "y": 740,
+     "w": 360,
+     "h": 505
+    }
+   }
+  },
+  {
+   "file": "images/acg8oclqqu4cpwx2ybaqi0bexaqed2ogpinyco0ot6e2hcve-d6eac404.png",
+   "type": "image",
+   "roles": [
+    "image",
+    "network"
+   ],
+   "url": "https://lh3.googleusercontent.com/a/ACg8ocLQQU4cPWX2ybAQI0BeXAqeD2OgPinYCO0OT6E2HCvEprlzEA=s0",
+   "seenAs": "https://lh3.googleusercontent.com/a/ACg8ocLQQU4cPWX2ybAQI0BeXAqeD2OgPinYCO0OT6E2HCvEprlzEA=w72-h72-p-rp-mo-ba12-br100",
+   "width": 2560,
+   "height": 2560,
+   "bytes": 25418,
+   "format": "png",
+   "hints": {
+    "hint": "nba7we webjve صورة \"humaid al rashdi\"",
+    "rect": {
+     "x": 1312,
+     "y": 2151,
+     "w": 32,
+     "h": 32
+    }
+   }
+  },
+  {
+   "file": "images/acg8ock3-coevw38uoblbsr6hewluq9etcgp5z6jvapzswzo-09ae4c35.png",
+   "type": "image",
+   "roles": [
+    "image",
+    "network"
+   ],
+   "url": "https://lh3.googleusercontent.com/a/ACg8ocK3-CoEVw38UoBLBsR6hewlUq9eTCGp5z6JvApZSWzo5x5G=s0",
+   "seenAs": "https://lh3.googleusercontent.com/a/ACg8ocK3-CoEVw38UoBLBsR6hewlUq9eTCGp5z6JvApZSWzo5x5G=w72-h72-p-rp-mo-br100",
+   "width": 2560,
+   "height": 2560,
+   "bytes": 55749,
+   "format": "png",
+   "hints": {
+    "hint": "nba7we webjve صورة \"mohammed ali thani bait naseeb\"",
+    "rect": {
+     "x": 1312,
+     "y": 2690,
+     "w": 32,
+     "h": 32
+    }
+   }
+  },
+  {
+   "file": "images/alv-ujuonsrvhgsy_budtl98o8psywsetcynnkbgsze65aem-10ed1958.jpg",
+   "type": "image",
+   "roles": [
+    "image",
+    "network"
+   ],
+   "url": "https://lh3.googleusercontent.com/a-/ALV-UjUoNsrVhGsY_BuDtL98o8PsyWsETcynNKBgSZE65AEM3Fc3LbuLGg=s0",
+   "seenAs": "https://lh3.googleusercontent.com/a-/ALV-UjUoNsrVhGsY_BuDtL98o8PsyWsETcynNKBgSZE65AEM3Fc3LbuLGg=w72-h72-p-rp-mo-ba12-br100",
+   "height": 2242,
+   "width": 2242,
+   "bytes": 1798518,
+   "format": "jpg",
+   "hints": {
+    "hint": "nba7we webjve صورة \"family trips\"",
+    "rect": {
+     "x": 1312,
+     "y": 1480,
+     "w": 32,
+     "h": 32
+    }
+   }
+  },
+  {
+   "file": "images/pb-1m5-1m4-1i11-2i2709-3i1771-4i128-2m2-1e1-3i10-d830c566.jpg",
+   "type": "image",
+   "roles": [
+    "image",
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/pb=!1m5!1m4!1i11!2i2709!3i1771!4i128!2m2!1e1!3i1016!3m9!2sar!3som!5e1105!12m1!1e4!12m1!1e47!12m1!1e3!4e0!5m2!1e0!5f2!23i1368782!23i1368785!23i4861626!23i10211310!23i1381938!23i47054629!23i47029525!23i72272233!23i72272234!23i72272236!23i94255677!23i72860224!23i100760045!23i100799651!23i72549439",
+   "height": 256,
+   "width": 256,
+   "bytes": 19910,
+   "format": "jpg",
+   "hints": {
+    "hint": "z0pmqc sbv6td bqcx3e",
+    "rect": {
+     "x": 777,
+     "y": 753,
+     "w": 128,
+     "h": 128
+    }
+   }
+  },
+  {
+   "file": "images/pb-1m5-1m4-1i11-2i2709-3i1772-4i128-2m2-1e1-3i10-21247f66.jpg",
+   "type": "image",
+   "roles": [
+    "image",
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/pb=!1m5!1m4!1i11!2i2709!3i1772!4i128!2m2!1e1!3i1016!3m9!2sar!3som!5e1105!12m1!1e4!12m1!1e47!12m1!1e3!4e0!5m2!1e0!5f2!23i1368782!23i1368785!23i4861626!23i10211310!23i1381938!23i47054629!23i47029525!23i72272233!23i72272234!23i72272236!23i94255677!23i72860224!23i100760045!23i100799651!23i72549439",
+   "height": 256,
+   "width": 256,
+   "bytes": 17431,
+   "format": "jpg",
+   "hints": {
+    "hint": "z0pmqc sbv6td bqcx3e",
+    "rect": {
+     "x": 777,
+     "y": 881,
+     "w": 128,
+     "h": 128
+    }
+   }
+  },
+  {
+   "file": "images/pb-1m5-1m4-1i11-2i2710-3i1772-4i128-2m2-1e1-3i10-dbd9bf82.jpg",
+   "type": "image",
+   "roles": [
+    "image",
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/pb=!1m5!1m4!1i11!2i2710!3i1772!4i128!2m2!1e1!3i1016!3m9!2sar!3som!5e1105!12m1!1e4!12m1!1e47!12m1!1e3!4e0!5m2!1e0!5f2!23i1368782!23i1368785!23i4861626!23i10211310!23i1381938!23i47054629!23i47029525!23i72272233!23i72272234!23i72272236!23i94255677!23i72860224!23i100760045!23i100799651!23i72549439",
+   "height": 256,
+   "width": 256,
+   "bytes": 17482,
+   "format": "jpg",
+   "hints": {
+    "hint": "z0pmqc sbv6td bqcx3e",
+    "rect": {
+     "x": 905,
+     "y": 881,
+     "w": 128,
+     "h": 128
+    }
+   }
+  },
+  {
+   "file": "images/pb-1m5-1m4-1i11-2i2710-3i1771-4i128-2m2-1e1-3i10-f7035811.jpg",
+   "type": "image",
+   "roles": [
+    "image",
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/pb=!1m5!1m4!1i11!2i2710!3i1771!4i128!2m2!1e1!3i1016!3m9!2sar!3som!5e1105!12m1!1e4!12m1!1e47!12m1!1e3!4e0!5m2!1e0!5f2!23i1368782!23i1368785!23i4861626!23i10211310!23i1381938!23i47054629!23i47029525!23i72272233!23i72272234!23i72272236!23i94255677!23i72860224!23i100760045!23i100799651!23i72549439",
+   "height": 256,
+   "width": 256,
+   "bytes": 20587,
+   "format": "jpg",
+   "hints": {
+    "hint": "z0pmqc sbv6td bqcx3e",
+    "rect": {
+     "x": 905,
+     "y": 753,
+     "w": 128,
+     "h": 128
+    }
+   }
+  },
+  {
+   "file": "images/pb-1m4-1m3-1i17-2i86715-3i56694-2m3-1e0-2sm-3i80-33c6bfa5.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/pb=!1m4!1m3!1i17!2i86715!3i56694!2m3!1e0!2sm!3i801567056!2m2!1e2!2sspotlit!3m8!2sar!3som!5e1105!12m4!1e68!2m2!1sset!2sRoadmap!4e0!5m1!1e0!23i1368782!23i1368785!23i4861626!23i10211310!23i1381938!23i47054629!23i47029525!23i72272233!23i72272234!23i72272236!23i94255677!23i72860224!23i100760045!23i100799651!23i72549439!27m16!299174093m15!14m14!1m8!1m2!1y4507508529253717233!2y17933610915923159320!2s%2Fg%2F11w44vw0f8!4m2!1x235900997!2x581705744!15sgcid%3Acoffee_shop!2b0!3b0!6b0!8b0!9b0",
+   "width": 256,
+   "height": 256,
+   "bytes": 9649,
+   "format": "png"
+  },
+  {
+   "file": "images/pb-1m4-1m3-1i17-2i86718-3i56695-2m3-1e0-2sm-3i80-1793a7b3.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/pb=!1m4!1m3!1i17!2i86718!3i56695!2m3!1e0!2sm!3i801567056!2m2!1e2!2sspotlit!3m8!2sar!3som!5e1105!12m4!1e68!2m2!1sset!2sRoadmap!4e0!5m1!1e0!23i1368782!23i1368785!23i4861626!23i10211310!23i1381938!23i47054629!23i47029525!23i72272233!23i72272234!23i72272236!23i94255677!23i72860224!23i100760045!23i100799651!23i72549439!27m16!299174093m15!14m14!1m8!1m2!1y4507508529253717233!2y17933610915923159320!2s%2Fg%2F11w44vw0f8!4m2!1x235900997!2x581705744!15sgcid%3Acoffee_shop!2b0!3b0!6b0!8b0!9b0",
+   "width": 256,
+   "height": 256,
+   "bytes": 230,
+   "format": "png"
+  },
+  {
+   "file": "images/pb-1m4-1m3-1i17-2i86718-3i56694-2m3-1e0-2sm-3i80-f42ad7b5.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/pb=!1m4!1m3!1i17!2i86718!3i56694!2m3!1e0!2sm!3i801567056!2m2!1e2!2sspotlit!3m8!2sar!3som!5e1105!12m4!1e68!2m2!1sset!2sRoadmap!4e0!5m1!1e0!23i1368782!23i1368785!23i4861626!23i10211310!23i1381938!23i47054629!23i47029525!23i72272233!23i72272234!23i72272236!23i94255677!23i72860224!23i100760045!23i100799651!23i72549439!27m16!299174093m15!14m14!1m8!1m2!1y4507508529253717233!2y17933610915923159320!2s%2Fg%2F11w44vw0f8!4m2!1x235900997!2x581705744!15sgcid%3Acoffee_shop!2b0!3b0!6b0!8b0!9b0",
+   "width": 256,
+   "height": 256,
+   "bytes": 456,
+   "format": "png"
+  },
+  {
+   "file": "images/pb-1m4-1m3-1i17-2i86718-3i56692-2m3-1e0-2sm-3i80-6d40d6ab.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/pb=!1m4!1m3!1i17!2i86718!3i56692!2m3!1e0!2sm!3i801567056!2m2!1e2!2sspotlit!3m8!2sar!3som!5e1105!12m4!1e68!2m2!1sset!2sRoadmap!4e0!5m1!1e0!23i1368782!23i1368785!23i4861626!23i10211310!23i1381938!23i47054629!23i47029525!23i72272233!23i72272234!23i72272236!23i94255677!23i72860224!23i100760045!23i100799651!23i72549439!27m16!299174093m15!14m14!1m8!1m2!1y4507508529253717233!2y17933610915923159320!2s%2Fg%2F11w44vw0f8!4m2!1x235900997!2x581705744!15sgcid%3Acoffee_shop!2b0!3b0!6b0!8b0!9b0",
+   "width": 256,
+   "height": 256,
+   "bytes": 5092,
+   "format": "png"
+  },
+  {
+   "file": "images/pb-1m4-1m3-1i17-2i86717-3i56691-2m3-1e0-2sm-3i80-04cc2f4d.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/pb=!1m4!1m3!1i17!2i86717!3i56691!2m3!1e0!2sm!3i801567056!2m2!1e2!2sspotlit!3m8!2sar!3som!5e1105!12m4!1e68!2m2!1sset!2sRoadmap!4e0!5m1!1e0!23i1368782!23i1368785!23i4861626!23i10211310!23i1381938!23i47054629!23i47029525!23i72272233!23i72272234!23i72272236!23i94255677!23i72860224!23i100760045!23i100799651!23i72549439!27m16!299174093m15!14m14!1m8!1m2!1y4507508529253717233!2y17933610915923159320!2s%2Fg%2F11w44vw0f8!4m2!1x235900997!2x581705744!15sgcid%3Acoffee_shop!2b0!3b0!6b0!8b0!9b0",
+   "width": 256,
+   "height": 256,
+   "bytes": 1687,
+   "format": "png"
+  },
+  {
+   "file": "images/pb-1m4-1m3-1i17-2i86715-3i56692-2m3-1e0-2sm-3i80-3cc006c0.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/pb=!1m4!1m3!1i17!2i86715!3i56692!2m3!1e0!2sm!3i801567056!2m2!1e2!2sspotlit!3m8!2sar!3som!5e1105!12m4!1e68!2m2!1sset!2sRoadmap!4e0!5m1!1e0!23i1368782!23i1368785!23i4861626!23i10211310!23i1381938!23i47054629!23i47029525!23i72272233!23i72272234!23i72272236!23i94255677!23i72860224!23i100760045!23i100799651!23i72549439!27m16!299174093m15!14m14!1m8!1m2!1y4507508529253717233!2y17933610915923159320!2s%2Fg%2F11w44vw0f8!4m2!1x235900997!2x581705744!15sgcid%3Acoffee_shop!2b0!3b0!6b0!8b0!9b0",
+   "width": 256,
+   "height": 256,
+   "bytes": 8756,
+   "format": "png"
+  },
+  {
+   "file": "images/pb-1m4-1m3-1i17-2i86714-3i56693-2m3-1e0-2sm-3i80-1065ae16.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/pb=!1m4!1m3!1i17!2i86714!3i56693!2m3!1e0!2sm!3i801567056!2m2!1e2!2sspotlit!3m8!2sar!3som!5e1105!12m4!1e68!2m2!1sset!2sRoadmap!4e0!5m1!1e0!23i1368782!23i1368785!23i4861626!23i10211310!23i1381938!23i47054629!23i47029525!23i72272233!23i72272234!23i72272236!23i94255677!23i72860224!23i100760045!23i100799651!23i72549439!27m16!299174093m15!14m14!1m8!1m2!1y4507508529253717233!2y17933610915923159320!2s%2Fg%2F11w44vw0f8!4m2!1x235900997!2x581705744!15sgcid%3Acoffee_shop!2b0!3b0!6b0!8b0!9b0",
+   "width": 256,
+   "height": 256,
+   "bytes": 7677,
+   "format": "png"
+  },
+  {
+   "file": "images/pb-1m4-1m3-1i17-2i86715-3i56693-2m3-1e0-2sm-3i80-6af9e210.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/pb=!1m4!1m3!1i17!2i86715!3i56693!2m3!1e0!2sm!3i801567056!2m2!1e2!2sspotlit!3m8!2sar!3som!5e1105!12m4!1e68!2m2!1sset!2sRoadmap!4e0!5m1!1e0!23i1368782!23i1368785!23i4861626!23i10211310!23i1381938!23i47054629!23i47029525!23i72272233!23i72272234!23i72272236!23i94255677!23i72860224!23i100760045!23i100799651!23i72549439!27m16!299174093m15!14m14!1m8!1m2!1y4507508529253717233!2y17933610915923159320!2s%2Fg%2F11w44vw0f8!4m2!1x235900997!2x581705744!15sgcid%3Acoffee_shop!2b0!3b0!6b0!8b0!9b0",
+   "width": 256,
+   "height": 256,
+   "bytes": 11062,
+   "format": "png"
+  },
+  {
+   "file": "images/pb-1m4-1m3-1i17-2i86716-3i56691-2m3-1e0-2sm-3i80-ddad2c62.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/pb=!1m4!1m3!1i17!2i86716!3i56691!2m3!1e0!2sm!3i801567056!2m2!1e2!2sspotlit!3m8!2sar!3som!5e1105!12m4!1e68!2m2!1sset!2sRoadmap!4e0!5m1!1e0!23i1368782!23i1368785!23i4861626!23i10211310!23i1381938!23i47054629!23i47029525!23i72272233!23i72272234!23i72272236!23i94255677!23i72860224!23i100760045!23i100799651!23i72549439!27m16!299174093m15!14m14!1m8!1m2!1y4507508529253717233!2y17933610915923159320!2s%2Fg%2F11w44vw0f8!4m2!1x235900997!2x581705744!15sgcid%3Acoffee_shop!2b0!3b0!6b0!8b0!9b0",
+   "width": 256,
+   "height": 256,
+   "bytes": 2023,
+   "format": "png"
+  },
+  {
+   "file": "images/pb-1m4-1m3-1i17-2i86717-3i56695-2m3-1e0-2sm-3i80-a41e8e18.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/pb=!1m4!1m3!1i17!2i86717!3i56695!2m3!1e0!2sm!3i801567056!2m2!1e2!2sspotlit!3m8!2sar!3som!5e1105!12m4!1e68!2m2!1sset!2sRoadmap!4e0!5m1!1e0!23i1368782!23i1368785!23i4861626!23i10211310!23i1381938!23i47054629!23i47029525!23i72272233!23i72272234!23i72272236!23i94255677!23i72860224!23i100760045!23i100799651!23i72549439!27m16!299174093m15!14m14!1m8!1m2!1y4507508529253717233!2y17933610915923159320!2s%2Fg%2F11w44vw0f8!4m2!1x235900997!2x581705744!15sgcid%3Acoffee_shop!2b0!3b0!6b0!8b0!9b0",
+   "width": 256,
+   "height": 256,
+   "bytes": 4585,
+   "format": "png"
+  },
+  {
+   "file": "images/pb-1m4-1m3-1i17-2i86718-3i56691-2m3-1e0-2sm-3i80-2b30b1af.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/pb=!1m4!1m3!1i17!2i86718!3i56691!2m3!1e0!2sm!3i801567056!2m2!1e2!2sspotlit!3m8!2sar!3som!5e1105!12m4!1e68!2m2!1sset!2sRoadmap!4e0!5m1!1e0!23i1368782!23i1368785!23i4861626!23i10211310!23i1381938!23i47054629!23i47029525!23i72272233!23i72272234!23i72272236!23i94255677!23i72860224!23i100760045!23i100799651!23i72549439!27m16!299174093m15!14m14!1m8!1m2!1y4507508529253717233!2y17933610915923159320!2s%2Fg%2F11w44vw0f8!4m2!1x235900997!2x581705744!15sgcid%3Acoffee_shop!2b0!3b0!6b0!8b0!9b0",
+   "width": 256,
+   "height": 256,
+   "bytes": 5833,
+   "format": "png"
+  },
+  {
+   "file": "images/pb-1m4-1m3-1i17-2i86717-3i56692-2m3-1e0-2sm-3i80-9c05a651.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/pb=!1m4!1m3!1i17!2i86717!3i56692!2m3!1e0!2sm!3i801567056!2m2!1e2!2sspotlit!3m8!2sar!3som!5e1105!12m4!1e68!2m2!1sset!2sRoadmap!4e0!5m1!1e0!23i1368782!23i1368785!23i4861626!23i10211310!23i1381938!23i47054629!23i47029525!23i72272233!23i72272234!23i72272236!23i94255677!23i72860224!23i100760045!23i100799651!23i72549439!27m16!299174093m15!14m14!1m8!1m2!1y4507508529253717233!2y17933610915923159320!2s%2Fg%2F11w44vw0f8!4m2!1x235900997!2x581705744!15sgcid%3Acoffee_shop!2b0!3b0!6b0!8b0!9b0",
+   "width": 256,
+   "height": 256,
+   "bytes": 3427,
+   "format": "png"
+  },
+  {
+   "file": "images/pb-1m4-1m3-1i17-2i86712-3i56692-2m3-1e0-2sm-3i80-cd7ded1e.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/pb=!1m4!1m3!1i17!2i86712!3i56692!2m3!1e0!2sm!3i801567056!2m2!1e2!2sspotlit!3m8!2sar!3som!5e1105!12m4!1e68!2m2!1sset!2sRoadmap!4e0!5m1!1e0!23i1368782!23i1368785!23i4861626!23i10211310!23i1381938!23i47054629!23i47029525!23i72272233!23i72272234!23i72272236!23i94255677!23i72860224!23i100760045!23i100799651!23i72549439!27m16!299174093m15!14m14!1m8!1m2!1y4507508529253717233!2y17933610915923159320!2s%2Fg%2F11w44vw0f8!4m2!1x235900997!2x581705744!15sgcid%3Acoffee_shop!2b0!3b0!6b0!8b0!9b0",
+   "width": 256,
+   "height": 256,
+   "bytes": 6817,
+   "format": "png"
+  },
+  {
+   "file": "images/pb-1m4-1m3-1i17-2i86712-3i56691-2m3-1e0-2sm-3i80-979309b0.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/pb=!1m4!1m3!1i17!2i86712!3i56691!2m3!1e0!2sm!3i801567056!2m2!1e2!2sspotlit!3m8!2sar!3som!5e1105!12m4!1e68!2m2!1sset!2sRoadmap!4e0!5m1!1e0!23i1368782!23i1368785!23i4861626!23i10211310!23i1381938!23i47054629!23i47029525!23i72272233!23i72272234!23i72272236!23i94255677!23i72860224!23i100760045!23i100799651!23i72549439!27m16!299174093m15!14m14!1m8!1m2!1y4507508529253717233!2y17933610915923159320!2s%2Fg%2F11w44vw0f8!4m2!1x235900997!2x581705744!15sgcid%3Acoffee_shop!2b0!3b0!6b0!8b0!9b0",
+   "width": 256,
+   "height": 256,
+   "bytes": 1330,
+   "format": "png"
+  },
+  {
+   "file": "images/pb-1m4-1m3-1i17-2i86718-3i56693-2m3-1e0-2sm-3i80-6943b0ee.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/pb=!1m4!1m3!1i17!2i86718!3i56693!2m3!1e0!2sm!3i801567056!2m2!1e2!2sspotlit!3m8!2sar!3som!5e1105!12m4!1e68!2m2!1sset!2sRoadmap!4e0!5m1!1e0!23i1368782!23i1368785!23i4861626!23i10211310!23i1381938!23i47054629!23i47029525!23i72272233!23i72272234!23i72272236!23i94255677!23i72860224!23i100760045!23i100799651!23i72549439!27m16!299174093m15!14m14!1m8!1m2!1y4507508529253717233!2y17933610915923159320!2s%2Fg%2F11w44vw0f8!4m2!1x235900997!2x581705744!15sgcid%3Acoffee_shop!2b0!3b0!6b0!8b0!9b0",
+   "width": 256,
+   "height": 256,
+   "bytes": 5288,
+   "format": "png"
+  },
+  {
+   "file": "images/pb-1m4-1m3-1i17-2i86717-3i56693-2m3-1e0-2sm-3i80-e5dbaf1e.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/pb=!1m4!1m3!1i17!2i86717!3i56693!2m3!1e0!2sm!3i801567056!2m2!1e2!2sspotlit!3m8!2sar!3som!5e1105!12m4!1e68!2m2!1sset!2sRoadmap!4e0!5m1!1e0!23i1368782!23i1368785!23i4861626!23i10211310!23i1381938!23i47054629!23i47029525!23i72272233!23i72272234!23i72272236!23i94255677!23i72860224!23i100760045!23i100799651!23i72549439!27m16!299174093m15!14m14!1m8!1m2!1y4507508529253717233!2y17933610915923159320!2s%2Fg%2F11w44vw0f8!4m2!1x235900997!2x581705744!15sgcid%3Acoffee_shop!2b0!3b0!6b0!8b0!9b0",
+   "width": 256,
+   "height": 256,
+   "bytes": 5117,
+   "format": "png"
+  },
+  {
+   "file": "images/pb-1m4-1m3-1i17-2i86713-3i56693-2m3-1e0-2sm-3i80-76f999a0.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/pb=!1m4!1m3!1i17!2i86713!3i56693!2m3!1e0!2sm!3i801567056!2m2!1e2!2sspotlit!3m8!2sar!3som!5e1105!12m4!1e68!2m2!1sset!2sRoadmap!4e0!5m1!1e0!23i1368782!23i1368785!23i4861626!23i10211310!23i1381938!23i47054629!23i47029525!23i72272233!23i72272234!23i72272236!23i94255677!23i72860224!23i100760045!23i100799651!23i72549439!27m16!299174093m15!14m14!1m8!1m2!1y4507508529253717233!2y17933610915923159320!2s%2Fg%2F11w44vw0f8!4m2!1x235900997!2x581705744!15sgcid%3Acoffee_shop!2b0!3b0!6b0!8b0!9b0",
+   "width": 256,
+   "height": 256,
+   "bytes": 6636,
+   "format": "png"
+  },
+  {
+   "file": "images/pb-1m4-1m3-1i17-2i86712-3i56693-2m3-1e0-2sm-3i80-9dcc9109.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/pb=!1m4!1m3!1i17!2i86712!3i56693!2m3!1e0!2sm!3i801567056!2m2!1e2!2sspotlit!3m8!2sar!3som!5e1105!12m4!1e68!2m2!1sset!2sRoadmap!4e0!5m1!1e0!23i1368782!23i1368785!23i4861626!23i10211310!23i1381938!23i47054629!23i47029525!23i72272233!23i72272234!23i72272236!23i94255677!23i72860224!23i100760045!23i100799651!23i72549439!27m16!299174093m15!14m14!1m8!1m2!1y4507508529253717233!2y17933610915923159320!2s%2Fg%2F11w44vw0f8!4m2!1x235900997!2x581705744!15sgcid%3Acoffee_shop!2b0!3b0!6b0!8b0!9b0",
+   "width": 256,
+   "height": 256,
+   "bytes": 7793,
+   "format": "png"
+  },
+  {
+   "file": "images/pb-1m4-1m3-1i17-2i86712-3i56695-2m3-1e0-2sm-3i80-c8949f58.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/pb=!1m4!1m3!1i17!2i86712!3i56695!2m3!1e0!2sm!3i801567056!2m2!1e2!2sspotlit!3m8!2sar!3som!5e1105!12m4!1e68!2m2!1sset!2sRoadmap!4e0!5m1!1e0!23i1368782!23i1368785!23i4861626!23i10211310!23i1381938!23i47054629!23i47029525!23i72272233!23i72272234!23i72272236!23i94255677!23i72860224!23i100760045!23i100799651!23i72549439!27m16!299174093m15!14m14!1m8!1m2!1y4507508529253717233!2y17933610915923159320!2s%2Fg%2F11w44vw0f8!4m2!1x235900997!2x581705744!15sgcid%3Acoffee_shop!2b0!3b0!6b0!8b0!9b0",
+   "width": 256,
+   "height": 256,
+   "bytes": 11519,
+   "format": "png"
+  },
+  {
+   "file": "images/pb-1m4-1m3-1i17-2i86715-3i56691-2m3-1e0-2sm-3i80-dc0c0b4f.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/pb=!1m4!1m3!1i17!2i86715!3i56691!2m3!1e0!2sm!3i801567056!2m2!1e2!2sspotlit!3m8!2sar!3som!5e1105!12m4!1e68!2m2!1sset!2sRoadmap!4e0!5m1!1e0!23i1368782!23i1368785!23i4861626!23i10211310!23i1381938!23i47054629!23i47029525!23i72272233!23i72272234!23i72272236!23i94255677!23i72860224!23i100760045!23i100799651!23i72549439!27m16!299174093m15!14m14!1m8!1m2!1y4507508529253717233!2y17933610915923159320!2s%2Fg%2F11w44vw0f8!4m2!1x235900997!2x581705744!15sgcid%3Acoffee_shop!2b0!3b0!6b0!8b0!9b0",
+   "width": 256,
+   "height": 256,
+   "bytes": 5741,
+   "format": "png"
+  },
+  {
+   "file": "images/pb-1m4-1m3-1i17-2i86716-3i56694-2m3-1e0-2sm-3i80-628ecc9d.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/pb=!1m4!1m3!1i17!2i86716!3i56694!2m3!1e0!2sm!3i801567056!2m2!1e2!2sspotlit!3m8!2sar!3som!5e1105!12m4!1e68!2m2!1sset!2sRoadmap!4e0!5m1!1e0!23i1368782!23i1368785!23i4861626!23i10211310!23i1381938!23i47054629!23i47029525!23i72272233!23i72272234!23i72272236!23i94255677!23i72860224!23i100760045!23i100799651!23i72549439!27m16!299174093m15!14m14!1m8!1m2!1y4507508529253717233!2y17933610915923159320!2s%2Fg%2F11w44vw0f8!4m2!1x235900997!2x581705744!15sgcid%3Acoffee_shop!2b0!3b0!6b0!8b0!9b0",
+   "width": 256,
+   "height": 256,
+   "bytes": 4090,
+   "format": "png"
+  },
+  {
+   "file": "images/pb-1m4-1m3-1i17-2i86716-3i56692-2m3-1e0-2sm-3i80-9a052dad.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/pb=!1m4!1m3!1i17!2i86716!3i56692!2m3!1e0!2sm!3i801567056!2m2!1e2!2sspotlit!3m8!2sar!3som!5e1105!12m4!1e68!2m2!1sset!2sRoadmap!4e0!5m1!1e0!23i1368782!23i1368785!23i4861626!23i10211310!23i1381938!23i47054629!23i47029525!23i72272233!23i72272234!23i72272236!23i94255677!23i72860224!23i100760045!23i100799651!23i72549439!27m16!299174093m15!14m14!1m8!1m2!1y4507508529253717233!2y17933610915923159320!2s%2Fg%2F11w44vw0f8!4m2!1x235900997!2x581705744!15sgcid%3Acoffee_shop!2b0!3b0!6b0!8b0!9b0",
+   "width": 256,
+   "height": 256,
+   "bytes": 6004,
+   "format": "png"
+  },
+  {
+   "file": "images/pb-1m4-1m3-1i17-2i86713-3i56694-2m3-1e0-2sm-3i80-e5d899ae.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/pb=!1m4!1m3!1i17!2i86713!3i56694!2m3!1e0!2sm!3i801567056!2m2!1e2!2sspotlit!3m8!2sar!3som!5e1105!12m4!1e68!2m2!1sset!2sRoadmap!4e0!5m1!1e0!23i1368782!23i1368785!23i4861626!23i10211310!23i1381938!23i47054629!23i47029525!23i72272233!23i72272234!23i72272236!23i94255677!23i72860224!23i100760045!23i100799651!23i72549439!27m16!299174093m15!14m14!1m8!1m2!1y4507508529253717233!2y17933610915923159320!2s%2Fg%2F11w44vw0f8!4m2!1x235900997!2x581705744!15sgcid%3Acoffee_shop!2b0!3b0!6b0!8b0!9b0",
+   "width": 256,
+   "height": 256,
+   "bytes": 8909,
+   "format": "png"
+  },
+  {
+   "file": "images/pb-1m4-1m3-1i17-2i86717-3i56694-2m3-1e0-2sm-3i80-59b572ca.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/pb=!1m4!1m3!1i17!2i86717!3i56694!2m3!1e0!2sm!3i801567056!2m2!1e2!2sspotlit!3m8!2sar!3som!5e1105!12m4!1e68!2m2!1sset!2sRoadmap!4e0!5m1!1e0!23i1368782!23i1368785!23i4861626!23i10211310!23i1381938!23i47054629!23i47029525!23i72272233!23i72272234!23i72272236!23i94255677!23i72860224!23i100760045!23i100799651!23i72549439!27m16!299174093m15!14m14!1m8!1m2!1y4507508529253717233!2y17933610915923159320!2s%2Fg%2F11w44vw0f8!4m2!1x235900997!2x581705744!15sgcid%3Acoffee_shop!2b0!3b0!6b0!8b0!9b0",
+   "width": 256,
+   "height": 256,
+   "bytes": 3832,
+   "format": "png"
+  },
+  {
+   "file": "images/pb-1m4-1m3-1i17-2i86714-3i56692-2m3-1e0-2sm-3i80-f951f8e6.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/pb=!1m4!1m3!1i17!2i86714!3i56692!2m3!1e0!2sm!3i801567056!2m2!1e2!2sspotlit!3m8!2sar!3som!5e1105!12m4!1e68!2m2!1sset!2sRoadmap!4e0!5m1!1e0!23i1368782!23i1368785!23i4861626!23i10211310!23i1381938!23i47054629!23i47029525!23i72272233!23i72272234!23i72272236!23i94255677!23i72860224!23i100760045!23i100799651!23i72549439!27m16!299174093m15!14m14!1m8!1m2!1y4507508529253717233!2y17933610915923159320!2s%2Fg%2F11w44vw0f8!4m2!1x235900997!2x581705744!15sgcid%3Acoffee_shop!2b0!3b0!6b0!8b0!9b0",
+   "width": 256,
+   "height": 256,
+   "bytes": 8092,
+   "format": "png"
+  },
+  {
+   "file": "images/pb-1m4-1m3-1i17-2i86716-3i56693-2m3-1e0-2sm-3i80-3f3fe32f.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/pb=!1m4!1m3!1i17!2i86716!3i56693!2m3!1e0!2sm!3i801567056!2m2!1e2!2sspotlit!3m8!2sar!3som!5e1105!12m4!1e68!2m2!1sset!2sRoadmap!4e0!5m1!1e0!23i1368782!23i1368785!23i4861626!23i10211310!23i1381938!23i47054629!23i47029525!23i72272233!23i72272234!23i72272236!23i94255677!23i72860224!23i100760045!23i100799651!23i72549439!27m16!299174093m15!14m14!1m8!1m2!1y4507508529253717233!2y17933610915923159320!2s%2Fg%2F11w44vw0f8!4m2!1x235900997!2x581705744!15sgcid%3Acoffee_shop!2b0!3b0!6b0!8b0!9b0",
+   "width": 256,
+   "height": 256,
+   "bytes": 7245,
+   "format": "png"
+  },
+  {
+   "file": "images/pb-1m4-1m3-1i17-2i86713-3i56692-2m3-1e0-2sm-3i80-255d6554.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/pb=!1m4!1m3!1i17!2i86713!3i56692!2m3!1e0!2sm!3i801567056!2m2!1e2!2sspotlit!3m8!2sar!3som!5e1105!12m4!1e68!2m2!1sset!2sRoadmap!4e0!5m1!1e0!23i1368782!23i1368785!23i4861626!23i10211310!23i1381938!23i47054629!23i47029525!23i72272233!23i72272234!23i72272236!23i94255677!23i72860224!23i100760045!23i100799651!23i72549439!27m16!299174093m15!14m14!1m8!1m2!1y4507508529253717233!2y17933610915923159320!2s%2Fg%2F11w44vw0f8!4m2!1x235900997!2x581705744!15sgcid%3Acoffee_shop!2b0!3b0!6b0!8b0!9b0",
+   "width": 256,
+   "height": 256,
+   "bytes": 10147,
+   "format": "png"
+  },
+  {
+   "file": "images/pb-1m4-1m3-1i17-2i86716-3i56695-2m3-1e0-2sm-3i80-6c7ea20e.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/pb=!1m4!1m3!1i17!2i86716!3i56695!2m3!1e0!2sm!3i801567056!2m2!1e2!2sspotlit!3m8!2sar!3som!5e1105!12m4!1e68!2m2!1sset!2sRoadmap!4e0!5m1!1e0!23i1368782!23i1368785!23i4861626!23i10211310!23i1381938!23i47054629!23i47029525!23i72272233!23i72272234!23i72272236!23i94255677!23i72860224!23i100760045!23i100799651!23i72549439!27m16!299174093m15!14m14!1m8!1m2!1y4507508529253717233!2y17933610915923159320!2s%2Fg%2F11w44vw0f8!4m2!1x235900997!2x581705744!15sgcid%3Acoffee_shop!2b0!3b0!6b0!8b0!9b0",
+   "width": 256,
+   "height": 256,
+   "bytes": 8950,
+   "format": "png"
+  },
+  {
+   "file": "images/pb-1m4-1m3-1i17-2i86713-3i56695-2m3-1e0-2sm-3i80-9916b86d.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/pb=!1m4!1m3!1i17!2i86713!3i56695!2m3!1e0!2sm!3i801567056!2m2!1e2!2sspotlit!3m8!2sar!3som!5e1105!12m4!1e68!2m2!1sset!2sRoadmap!4e0!5m1!1e0!23i1368782!23i1368785!23i4861626!23i10211310!23i1381938!23i47054629!23i47029525!23i72272233!23i72272234!23i72272236!23i94255677!23i72860224!23i100760045!23i100799651!23i72549439!27m16!299174093m15!14m14!1m8!1m2!1y4507508529253717233!2y17933610915923159320!2s%2Fg%2F11w44vw0f8!4m2!1x235900997!2x581705744!15sgcid%3Acoffee_shop!2b0!3b0!6b0!8b0!9b0",
+   "width": 256,
+   "height": 256,
+   "bytes": 12819,
+   "format": "png"
+  },
+  {
+   "file": "images/pb-1m4-1m3-1i17-2i86714-3i56695-2m3-1e0-2sm-3i80-1a8e6955.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/pb=!1m4!1m3!1i17!2i86714!3i56695!2m3!1e0!2sm!3i801567056!2m2!1e2!2sspotlit!3m8!2sar!3som!5e1105!12m4!1e68!2m2!1sset!2sRoadmap!4e0!5m1!1e0!23i1368782!23i1368785!23i4861626!23i10211310!23i1381938!23i47054629!23i47029525!23i72272233!23i72272234!23i72272236!23i94255677!23i72860224!23i100760045!23i100799651!23i72549439!27m16!299174093m15!14m14!1m8!1m2!1y4507508529253717233!2y17933610915923159320!2s%2Fg%2F11w44vw0f8!4m2!1x235900997!2x581705744!15sgcid%3Acoffee_shop!2b0!3b0!6b0!8b0!9b0",
+   "width": 256,
+   "height": 256,
+   "bytes": 11196,
+   "format": "png"
+  },
+  {
+   "file": "images/pb-1m4-1m3-1i17-2i86713-3i56691-2m3-1e0-2sm-3i80-acccbad6.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/pb=!1m4!1m3!1i17!2i86713!3i56691!2m3!1e0!2sm!3i801567056!2m2!1e2!2sspotlit!3m8!2sar!3som!5e1105!12m4!1e68!2m2!1sset!2sRoadmap!4e0!5m1!1e0!23i1368782!23i1368785!23i4861626!23i10211310!23i1381938!23i47054629!23i47029525!23i72272233!23i72272234!23i72272236!23i94255677!23i72860224!23i100760045!23i100799651!23i72549439!27m16!299174093m15!14m14!1m8!1m2!1y4507508529253717233!2y17933610915923159320!2s%2Fg%2F11w44vw0f8!4m2!1x235900997!2x581705744!15sgcid%3Acoffee_shop!2b0!3b0!6b0!8b0!9b0",
+   "width": 256,
+   "height": 256,
+   "bytes": 12388,
+   "format": "png"
+  },
+  {
+   "file": "images/pb-1m4-1m3-1i17-2i86715-3i56695-2m3-1e0-2sm-3i80-0bf581da.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/pb=!1m4!1m3!1i17!2i86715!3i56695!2m3!1e0!2sm!3i801567056!2m2!1e2!2sspotlit!3m8!2sar!3som!5e1105!12m4!1e68!2m2!1sset!2sRoadmap!4e0!5m1!1e0!23i1368782!23i1368785!23i4861626!23i10211310!23i1381938!23i47054629!23i47029525!23i72272233!23i72272234!23i72272236!23i94255677!23i72860224!23i100760045!23i100799651!23i72549439!27m16!299174093m15!14m14!1m8!1m2!1y4507508529253717233!2y17933610915923159320!2s%2Fg%2F11w44vw0f8!4m2!1x235900997!2x581705744!15sgcid%3Acoffee_shop!2b0!3b0!6b0!8b0!9b0",
+   "width": 256,
+   "height": 256,
+   "bytes": 15728,
+   "format": "png"
+  },
+  {
+   "file": "images/pb-1m4-1m3-1i17-2i86714-3i56691-2m3-1e0-2sm-3i80-4ab2204b.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/pb=!1m4!1m3!1i17!2i86714!3i56691!2m3!1e0!2sm!3i801567056!2m2!1e2!2sspotlit!3m8!2sar!3som!5e1105!12m4!1e68!2m2!1sset!2sRoadmap!4e0!5m1!1e0!23i1368782!23i1368785!23i4861626!23i10211310!23i1381938!23i47054629!23i47029525!23i72272233!23i72272234!23i72272236!23i94255677!23i72860224!23i100760045!23i100799651!23i72549439!27m16!299174093m15!14m14!1m8!1m2!1y4507508529253717233!2y17933610915923159320!2s%2Fg%2F11w44vw0f8!4m2!1x235900997!2x581705744!15sgcid%3Acoffee_shop!2b0!3b0!6b0!8b0!9b0",
+   "width": 256,
+   "height": 256,
+   "bytes": 11979,
+   "format": "png"
+  },
+  {
+   "file": "images/pb-1m4-1m3-1i17-2i86714-3i56694-2m3-1e0-2sm-3i80-e5cfe18b.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/pb=!1m4!1m3!1i17!2i86714!3i56694!2m3!1e0!2sm!3i801567056!2m2!1e2!2sspotlit!3m8!2sar!3som!5e1105!12m4!1e68!2m2!1sset!2sRoadmap!4e0!5m1!1e0!23i1368782!23i1368785!23i4861626!23i10211310!23i1381938!23i47054629!23i47029525!23i72272233!23i72272234!23i72272236!23i94255677!23i72860224!23i100760045!23i100799651!23i72549439!27m16!299174093m15!14m14!1m8!1m2!1y4507508529253717233!2y17933610915923159320!2s%2Fg%2F11w44vw0f8!4m2!1x235900997!2x581705744!15sgcid%3Acoffee_shop!2b0!3b0!6b0!8b0!9b0",
+   "width": 256,
+   "height": 256,
+   "bytes": 10439,
+   "format": "png"
+  },
+  {
+   "file": "images/pb-1m4-1m3-1i17-2i86712-3i56694-2m3-1e0-2sm-3i80-7e64330b.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/pb=!1m4!1m3!1i17!2i86712!3i56694!2m3!1e0!2sm!3i801567056!2m2!1e2!2sspotlit!3m8!2sar!3som!5e1105!12m4!1e68!2m2!1sset!2sRoadmap!4e0!5m1!1e0!23i1368782!23i1368785!23i4861626!23i10211310!23i1381938!23i47054629!23i47029525!23i72272233!23i72272234!23i72272236!23i94255677!23i72860224!23i100760045!23i100799651!23i72549439!27m16!299174093m15!14m14!1m8!1m2!1y4507508529253717233!2y17933610915923159320!2s%2Fg%2F11w44vw0f8!4m2!1x235900997!2x581705744!15sgcid%3Acoffee_shop!2b0!3b0!6b0!8b0!9b0",
+   "width": 256,
+   "height": 256,
+   "bytes": 11216,
+   "format": "png"
+  },
+  {
+   "file": "images/pb-1m5-1m4-1i14-2i21679-3i14173-4i128-2m2-1e1-3i-58eaf827.jpg",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/pb=!1m5!1m4!1i14!2i21679!3i14173!4i128!2m2!1e1!3i1016!3m9!2sar!3som!5e1105!12m1!1e4!12m1!1e47!12m1!1e3!4e0!5m2!1e0!5f2!23i1368782!23i1368785!23i4861626!23i10211310!23i1381938!23i47054629!23i47029525!23i72272233!23i72272234!23i72272236!23i94255677!23i72860224!23i100760045!23i100799651!23i72549439",
+   "height": 256,
+   "width": 256,
+   "bytes": 16986,
+   "format": "jpg"
+  },
+  {
+   "file": "images/pb-1m5-1m4-1i14-2i21678-3i14173-4i128-2m2-1e1-3i-35d03c31.jpg",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/pb=!1m5!1m4!1i14!2i21678!3i14173!4i128!2m2!1e1!3i1016!3m9!2sar!3som!5e1105!12m1!1e4!12m1!1e47!12m1!1e3!4e0!5m2!1e0!5f2!23i1368782!23i1368785!23i4861626!23i10211310!23i1381938!23i47054629!23i47029525!23i72272233!23i72272234!23i72272236!23i94255677!23i72860224!23i100760045!23i100799651!23i72549439",
+   "height": 256,
+   "width": 256,
+   "bytes": 20198,
+   "format": "jpg"
+  },
+  {
+   "file": "images/pb-1m5-1m4-1i14-2i21677-3i14173-4i128-2m2-1e1-3i-2c4cfb79.jpg",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/pb=!1m5!1m4!1i14!2i21677!3i14173!4i128!2m2!1e1!3i1016!3m9!2sar!3som!5e1105!12m1!1e4!12m1!1e47!12m1!1e3!4e0!5m2!1e0!5f2!23i1368782!23i1368785!23i4861626!23i10211310!23i1381938!23i47054629!23i47029525!23i72272233!23i72272234!23i72272236!23i94255677!23i72860224!23i100760045!23i100799651!23i72549439",
+   "height": 256,
+   "width": 256,
+   "bytes": 14584,
+   "format": "jpg"
+  },
+  {
+   "file": "images/grid-image-c9fea474.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://maps.gstatic.com/tactile/basepage/grid-image.png",
+   "width": 128,
+   "height": 128,
+   "bytes": 157,
+   "format": "png"
+  },
+  {
+   "file": "images/12443843956218829127-919ad305.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://tpc.googlesyndication.com/simgad/12443843956218829127",
+   "seenAs": "https://tpc.googlesyndication.com/simgad/12443843956218829127?w=40&h=40",
+   "width": 116,
+   "height": 116,
+   "bytes": 25675,
+   "format": "png"
+  },
+  {
+   "file": "images/googlemaps_logo_withlightoutline-76776495.png",
+   "type": "image",
+   "roles": [
+    "image",
+    "network"
+   ],
+   "url": "https://www.google.com/images/branding/mapslogo/2x/GoogleMaps_Logo_WithLightOutline.png",
+   "width": 210,
+   "height": 44,
+   "bytes": 2113,
+   "format": "png",
+   "hints": {
+    "hint": "kxgque j6jghf e9chtd kpx1dc",
+    "rect": {
+     "x": 422,
+     "y": 859,
+     "w": 105,
+     "h": 22
+    }
+   }
+  },
+  {
+   "file": "images/googlemaps_logo_withdarkoutline-e97daa8a.png",
+   "type": "image",
+   "roles": [
+    "image",
+    "network"
+   ],
+   "url": "https://www.google.com/images/branding/mapslogo/2x/GoogleMaps_Logo_WithDarkOutline.png",
+   "width": 210,
+   "height": 44,
+   "bytes": 2133,
+   "format": "png",
+   "hints": {
+    "hint": "ntfmr j6jghf e9chtd kpx1dc",
+    "rect": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0
+    }
+   }
+  },
+  {
+   "file": "images/shield-rectangle-fill-1-small.9.png-highlight-98-e7ba411f.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://mt0.google.com/vt/icon/text=15&psize=9&font=fonts/Roboto-Medium.hinted.ttf&color=ffffffff&name=assets/icons/road/shield-rectangle-outer-1-small.9.png,assets/icons/road/shield-rectangle-inner-1-small.9.png,assets/icons/road/shield-rectangle-fill-1-small.9.png&highlight=98accf,ffffff,3878c7&scale=4",
+   "width": 72,
+   "height": 60,
+   "bytes": 746,
+   "format": "png"
+  },
+  {
+   "file": "images/shield-rectangle-fill-1-small.9.png-highlight-98-12a8e674.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://mt0.google.com/vt/icon/text=1&psize=9&font=fonts/Roboto-Medium.hinted.ttf&color=ffffffff&name=assets/icons/road/shield-rectangle-outer-1-small.9.png,assets/icons/road/shield-rectangle-inner-1-small.9.png,assets/icons/road/shield-rectangle-fill-1-small.9.png&highlight=98accf,ffffff,3878c7&scale=4",
+   "width": 60,
+   "height": 60,
+   "bytes": 582,
+   "format": "png"
+  },
+  {
+   "file": "images/spotlight_pin_v4_dot-2-medium.png-highlight-c522-a5aa337b.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/icon/name=assets/icons/spotlight/spotlight_pin_v4_outline-2-medium.png,assets/icons/spotlight/spotlight_pin_v4-2-medium.png,assets/icons/spotlight/spotlight_pin_v4_dot-2-medium.png&highlight=c5221f,ea4335,b31412",
+   "seenAs": "https://www.google.com/maps/vt/icon/name=assets/icons/spotlight/spotlight_pin_v4_outline-2-medium.png,assets/icons/spotlight/spotlight_pin_v4-2-medium.png,assets/icons/spotlight/spotlight_pin_v4_dot-2-medium.png&highlight=c5221f,ea4335,b31412?scale=2",
+   "width": 28,
+   "height": 39,
+   "bytes": 623,
+   "format": "png"
+  },
+  {
+   "file": "images/loader_beige_1x-ebd1cf13.gif",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://maps.gstatic.com/tactile/basepage/loader_beige_1x.gif",
+   "width": 65,
+   "height": 15,
+   "bytes": 848,
+   "format": "gif",
+   "hints": {}
+  },
+  {
+   "file": "images/dot_pinlet-2-medium.png-highlight-ff000000-fffff-b47ed249.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/dot_pinlet-2-medium.png&highlight=ff000000,ffffff,78909c,ffffff",
+   "seenAs": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/dot_pinlet-2-medium.png&highlight=ff000000,ffffff,78909c,ffffff?scale=2",
+   "width": 28,
+   "height": 32,
+   "bytes": 665,
+   "format": "png"
+  },
+  {
+   "file": "images/cafe_pinlet_v3-2-medium.png-highlight-ff000000-f-80059b95.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/cafe_pinlet_v3-2-medium.png&highlight=ff000000,ffffff,ff8126,ffffff",
+   "seenAs": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/cafe_pinlet_v3-2-medium.png&highlight=ff000000,ffffff,ff8126,ffffff?scale=2",
+   "width": 28,
+   "height": 32,
+   "bytes": 680,
+   "format": "png"
+  },
+  {
+   "file": "images/school_pinlet-2-medium.png-highlight-ff000000-ff-bd3d4370.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/school_pinlet-2-medium.png&highlight=ff000000,ffffff,78909c,ffffff",
+   "seenAs": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/school_pinlet-2-medium.png&highlight=ff000000,ffffff,78909c,ffffff?scale=2",
+   "width": 28,
+   "height": 32,
+   "bytes": 776,
+   "format": "png"
+  },
+  {
+   "file": "images/event_venue_pinlet-2-medium.png-highlight-ff0000-eed0efa9.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/event_venue_pinlet-2-medium.png&highlight=ff000000,ffffff,b56aff,ffffff",
+   "seenAs": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/event_venue_pinlet-2-medium.png&highlight=ff000000,ffffff,b56aff,ffffff?scale=2",
+   "width": 28,
+   "height": 32,
+   "bytes": 658,
+   "format": "png"
+  },
+  {
+   "file": "images/restaurant_pinlet_v4-2-medium.png-highlight-ff00-1cb61a76.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/restaurant_pinlet_v4-2-medium.png&highlight=ff000000,ffffff,ff8126,ffffff",
+   "seenAs": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/restaurant_pinlet_v4-2-medium.png&highlight=ff000000,ffffff,ff8126,ffffff?scale=2",
+   "width": 28,
+   "height": 32,
+   "bytes": 686,
+   "format": "png"
+  },
+  {
+   "file": "images/worship_temple_pinlet-2-medium.png-highlight-ff0-90bfdef4.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/worship_temple_pinlet-2-medium.png&highlight=ff000000,ffffff,78909c,ffffff",
+   "seenAs": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/worship_temple_pinlet-2-medium.png&highlight=ff000000,ffffff,78909c,ffffff?scale=2",
+   "width": 28,
+   "height": 32,
+   "bytes": 696,
+   "format": "png"
+  },
+  {
+   "file": "images/bank_intl_pinlet-2-medium.png-highlight-ff000000-b9a79f20.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/bank_intl_pinlet-2-medium.png&highlight=ff000000,ffffff,697ad4,ffffff",
+   "seenAs": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/bank_intl_pinlet-2-medium.png&highlight=ff000000,ffffff,697ad4,ffffff?scale=2",
+   "width": 28,
+   "height": 32,
+   "bytes": 693,
+   "format": "png"
+  },
+  {
+   "file": "images/hospital_h_pinlet-2-medium.png-highlight-ff00000-94277776.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/hospital_H_pinlet-2-medium.png&highlight=ff000000,ffffff,f74a55,ffffff",
+   "seenAs": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/hospital_H_pinlet-2-medium.png&highlight=ff000000,ffffff,f74a55,ffffff?scale=2",
+   "width": 28,
+   "height": 32,
+   "bytes": 648,
+   "format": "png"
+  },
+  {
+   "file": "images/dot_pinlet-2-medium.png-highlight-ff000000-fffff-075b9781.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/dot_pinlet-2-medium.png&highlight=ff000000,ffffff,17a773,ffffff",
+   "seenAs": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/dot_pinlet-2-medium.png&highlight=ff000000,ffffff,17a773,ffffff?scale=2",
+   "width": 28,
+   "height": 32,
+   "bytes": 653,
+   "format": "png"
+  },
+  {
+   "file": "images/lodging_pinlet-2-medium.png-highlight-ff000000-f-a2a4ec59.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/lodging_pinlet-2-medium.png&highlight=ff000000,ffffff,f848c7,ffffff",
+   "seenAs": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/lodging_pinlet-2-medium.png&highlight=ff000000,ffffff,f848c7,ffffff?scale=2",
+   "width": 28,
+   "height": 32,
+   "bytes": 686,
+   "format": "png"
+  },
+  {
+   "file": "images/library_pinlet-2-medium.png-highlight-ff000000-f-2e57c565.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/library_pinlet-2-medium.png&highlight=ff000000,ffffff,78909c,ffffff",
+   "seenAs": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/library_pinlet-2-medium.png&highlight=ff000000,ffffff,78909c,ffffff?scale=2",
+   "width": 28,
+   "height": 32,
+   "bytes": 702,
+   "format": "png"
+  },
+  {
+   "file": "images/museum_pinlet-2-medium.png-highlight-ff000000-ff-59bb65dc.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/museum_pinlet-2-medium.png&highlight=ff000000,ffffff,b56aff,ffffff",
+   "seenAs": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/museum_pinlet-2-medium.png&highlight=ff000000,ffffff,b56aff,ffffff?scale=2",
+   "width": 28,
+   "height": 32,
+   "bytes": 698,
+   "format": "png"
+  },
+  {
+   "file": "images/hiking_pinlet-2-medium.png-highlight-ff000000-ff-db0ad83a.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/hiking_pinlet-2-medium.png&highlight=ff000000,ffffff,17a773,ffffff",
+   "seenAs": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/hiking_pinlet-2-medium.png&highlight=ff000000,ffffff,17a773,ffffff?scale=2",
+   "width": 28,
+   "height": 32,
+   "bytes": 814,
+   "format": "png"
+  },
+  {
+   "file": "images/shoppingbag_pinlet-2-medium.png-highlight-ff0000-a063726d.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/shoppingbag_pinlet-2-medium.png&highlight=ff000000,ffffff,597ff,ffffff",
+   "seenAs": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/shoppingbag_pinlet-2-medium.png&highlight=ff000000,ffffff,597ff,ffffff?scale=2",
+   "width": 28,
+   "height": 32,
+   "bytes": 771,
+   "format": "png"
+  },
+  {
+   "file": "images/shoppingcart_pinlet-2-medium.png-highlight-ff000-a51c9b07.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/shoppingcart_pinlet-2-medium.png&highlight=ff000000,ffffff,597ff,ffffff",
+   "seenAs": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/shoppingcart_pinlet-2-medium.png&highlight=ff000000,ffffff,597ff,ffffff?scale=2",
+   "width": 28,
+   "height": 32,
+   "bytes": 763,
+   "format": "png"
+  },
+  {
+   "file": "images/pharmacy_pinlet_v3-2-medium.png-highlight-ff0000-cd0e98dd.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/pharmacy_pinlet_v3-2-medium.png&highlight=ff000000,ffffff,f74a55,ffffff",
+   "seenAs": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/pharmacy_pinlet_v3-2-medium.png&highlight=ff000000,ffffff,f74a55,ffffff?scale=2",
+   "width": 28,
+   "height": 32,
+   "bytes": 700,
+   "format": "png"
+  },
+  {
+   "file": "images/historic_pinlet-2-medium.png-highlight-ff000000--3a29409d.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/historic_pinlet-2-medium.png&highlight=ff000000,ffffff,b56aff,ffffff",
+   "seenAs": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/historic_pinlet-2-medium.png&highlight=ff000000,ffffff,b56aff,ffffff?scale=2",
+   "width": 28,
+   "height": 32,
+   "bytes": 688,
+   "format": "png"
+  },
+  {
+   "file": "images/medical_pinlet_v3-2-medium.png-highlight-ff00000-148a8abb.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/medical_pinlet_v3-2-medium.png&highlight=ff000000,ffffff,f74a55,ffffff",
+   "seenAs": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/medical_pinlet_v3-2-medium.png&highlight=ff000000,ffffff,f74a55,ffffff?scale=2",
+   "width": 28,
+   "height": 32,
+   "bytes": 744,
+   "format": "png"
+  },
+  {
+   "file": "images/camera_pinlet-2-medium.png-highlight-ff000000-ff-9feb077b.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/camera_pinlet-2-medium.png&highlight=ff000000,ffffff,b56aff,ffffff",
+   "seenAs": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/camera_pinlet-2-medium.png&highlight=ff000000,ffffff,b56aff,ffffff?scale=2",
+   "width": 28,
+   "height": 32,
+   "bytes": 649,
+   "format": "png"
+  },
+  {
+   "file": "images/cemetery_pinlet-2-medium.png-highlight-ff000000--baa168ef.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/cemetery_pinlet-2-medium.png&highlight=ff000000,ffffff,78909c,ffffff",
+   "seenAs": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/cemetery_pinlet-2-medium.png&highlight=ff000000,ffffff,78909c,ffffff?scale=2",
+   "width": 28,
+   "height": 32,
+   "bytes": 673,
+   "format": "png"
+  },
+  {
+   "file": "images/resort_pinlet-2-medium.png-highlight-ff000000-ff-57adc506.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/resort_pinlet-2-medium.png&highlight=ff000000,ffffff,17a773,ffffff",
+   "seenAs": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/resort_pinlet-2-medium.png&highlight=ff000000,ffffff,17a773,ffffff?scale=2",
+   "width": 28,
+   "height": 32,
+   "bytes": 838,
+   "format": "png"
+  },
+  {
+   "file": "images/hospital_h_pinlet-2-medium.png-highlight-ff00000-5973b2ce.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/hospital_H_pinlet-2-medium.png&highlight=ff000000,ffffff,afb2b4,ffffff",
+   "seenAs": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/hospital_H_pinlet-2-medium.png&highlight=ff000000,ffffff,afb2b4,ffffff?scale=2",
+   "width": 28,
+   "height": 32,
+   "bytes": 643,
+   "format": "png"
+  },
+  {
+   "file": "images/airport_pinlet-2-medium.png-highlight-ff000000-f-7828c189.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/airport_pinlet-2-medium.png&highlight=ff000000,ffffff,1a73e8,ffffff",
+   "seenAs": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/airport_pinlet-2-medium.png&highlight=ff000000,ffffff,1a73e8,ffffff?scale=2",
+   "width": 28,
+   "height": 32,
+   "bytes": 722,
+   "format": "png"
+  },
+  {
+   "file": "images/civic_bldg_pinlet-2-medium.png-highlight-ff00000-556dec4b.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/civic_bldg_pinlet-2-medium.png&highlight=ff000000,ffffff,78909c,ffffff",
+   "seenAs": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/civic_bldg_pinlet-2-medium.png&highlight=ff000000,ffffff,78909c,ffffff?scale=2",
+   "width": 28,
+   "height": 32,
+   "bytes": 687,
+   "format": "png"
+  },
+  {
+   "file": "images/tree_pinlet-2-medium.png-highlight-ff000000-ffff-2f668e9b.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/tree_pinlet-2-medium.png&highlight=ff000000,ffffff,17a773,ffffff",
+   "seenAs": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/tree_pinlet-2-medium.png&highlight=ff000000,ffffff,17a773,ffffff?scale=2",
+   "width": 28,
+   "height": 32,
+   "bytes": 766,
+   "format": "png"
+  },
+  {
+   "file": "images/dot_pinlet-2-medium.png-highlight-ff000000-fffff-e9fd4a8a.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/dot_pinlet-2-medium.png&highlight=ff000000,ffffff,7b9eb0,ffffff",
+   "seenAs": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/dot_pinlet-2-medium.png&highlight=ff000000,ffffff,7b9eb0,ffffff?scale=2",
+   "width": 28,
+   "height": 32,
+   "bytes": 651,
+   "format": "png"
+  },
+  {
+   "file": "images/police_pinlet-2-medium.png-highlight-ff000000-ff-25ff17b8.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/police_pinlet-2-medium.png&highlight=ff000000,ffffff,78909c,ffffff",
+   "seenAs": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/police_pinlet-2-medium.png&highlight=ff000000,ffffff,78909c,ffffff?scale=2",
+   "width": 28,
+   "height": 32,
+   "bytes": 759,
+   "format": "png"
+  },
+  {
+   "file": "images/gas_pinlet-2-medium.png-highlight-ff000000-fffff-da0d22fb.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/gas_pinlet-2-medium.png&highlight=ff000000,ffffff,697ad4,ffffff",
+   "seenAs": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/gas_pinlet-2-medium.png&highlight=ff000000,ffffff,697ad4,ffffff?scale=2",
+   "width": 28,
+   "height": 32,
+   "bytes": 699,
+   "format": "png"
+  },
+  {
+   "file": "images/parking_pinlet_square-2-medium.png-highlight-ff0-6de06fbd.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_round_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_round_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_round_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/parking_pinlet_square-2-medium.png&highlight=ff000000,ffffff,b3c8ff,4c3cff",
+   "seenAs": "https://www.google.com/maps/vt/icon/name=assets/icons/poi/tactile/forage_round_shadow_v3-2-medium.png,assets/icons/poi/tactile/forage_round_outline_v1-2-medium.png,assets/icons/poi/tactile/forage_round_window_v1-2-medium.png,assets/icons/poi/quantum/modern_pinlet/parking_pinlet_square-2-medium.png&highlight=ff000000,ffffff,b3c8ff,4c3cff?scale=2",
+   "width": 28,
+   "height": 28,
+   "bytes": 663,
+   "format": "png"
+  },
+  {
+   "file": "images/parking_lot_stripes-4ce33be0.png",
+   "type": "image",
+   "roles": [
+    "network"
+   ],
+   "url": "https://www.google.com/maps/vt/texture/name=cartographic/parking_lot_stripes",
+   "width": 24,
+   "height": 24,
+   "bytes": 271,
+   "format": "png"
+  },
+  {
+   "file": "share/staticmap-5908a701.png",
+   "type": "og-image",
+   "roles": [
+    "og-image"
+   ],
+   "url": "https://maps.google.com/maps/api/staticmap?center=22.9998592%2C57.7929216&zoom=14&size=900x900&language=en&sensor=false&key=AIzaSyBoYjeRtfVI0Jd8Q_9mnflo9i4sOYpShB0&signature=3pVBh7bDL-6rEki3hNuQdlXDa3Y",
+   "width": 900,
+   "height": 900,
+   "bytes": 60224,
+   "format": "png"
+  },
+  {
+   "file": "screenshots/desktop-fold-01.png",
+   "type": "screenshot",
+   "view": "desktop",
+   "kind": "fold",
+   "scrollY": 0,
+   "width": 2880,
+   "height": 1800,
+   "scale": 2
+  }
+ ]
+}

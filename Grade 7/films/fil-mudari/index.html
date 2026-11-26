@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>film · fil-mudari</title>
+<style>
+  @font-face { font-family: "Naskh"; src: url("../../assets/fonts/noto-naskh-arabic/NotoNaskhArabic-Regular.ttf") format("truetype"); font-weight: 400; }
+  @font-face { font-family: "Naskh"; src: url("../../assets/fonts/noto-naskh-arabic/NotoNaskhArabic-Bold.ttf") format("truetype"); font-weight: 700; }
+
+  /* One face (Noto Naskh Arabic) for display and UI; one highlight colour plus the three case colours from the brief. */
+  :root {
+    --ink: #1E293B;
+    --dim: #475569;
+    --accent: #6D28D9;
+    --raf: #1D4ED8;
+    --nasb: #166534;
+    --jazm: #B23A0C;
+    --display: "Naskh", serif;
+    --ui: "Naskh", serif;
+  }
+  .L { --m: 9vmin; }
+  .P { --m: 7vmin; }
+
+  /* Render contract guard: nothing animates on its own. paint(t) sets every style. */
+  *, *::before, *::after { box-sizing: border-box; transition: none !important; animation: none !important; will-change: auto !important; }
+  html, body { margin: 0; height: 100%; background: #EFE9FB; overflow: hidden; }
+  #stage { position: fixed; inset: 0; overflow: hidden; color: var(--ink); font: 400 5vmin/1.8 var(--ui); direction: rtl; }
+  #bg, #wipe { position: absolute; inset: 0; z-index: 0; }
+  #wipe { z-index: 2; }
+  .scene { position: absolute; inset: 0; z-index: 3; transform-origin: 50% 50%; }
+  .blk { position: absolute; margin: 0; }
+
+  /* masked word reveal: the word slides up inside a box tall enough for tashkeel */
+  .w { display: inline-block; overflow: hidden; padding: .45em .08em .55em; margin: -.45em -.08em -.55em; }
+  .wi { display: inline-block; position: relative; white-space: nowrap; }
+  .bm { display: block; overflow: hidden; padding: .4em 0 .5em; margin: -.4em 0 -.5em; }
+  .bi { display: block; }
+
+  .b { font-weight: 700; }
+  .a { color: var(--accent); }
+  .g { color: var(--dim); }
+  .raf { color: var(--raf); }
+  .nasb { color: var(--nasb); }
+  .jazm { color: var(--jazm); }
+
+  .rule { display: block; height: .7vmin; width: 14vmin; background: var(--accent); transform-origin: 100% 50%; }
+
+  /* titles of the lesson screens */
+  .ttl { position: absolute; right: var(--m); margin: 0; font: 700 7vmin/1.8 var(--display); }
+  .L .ttl { top: 5vmin; }
+  .P .ttl { top: 15vmin; }
+  .ttl .rule { margin-top: -4vmin; }
+
+  /* intro */
+  #intro .greet { right: var(--m); font: 700 9.5vmin/1.7 var(--display); transform-origin: 100% 0; }
+  .L #intro .greet { top: 36vmin; }
+  .P #intro .greet { top: 64vmin; left: var(--m); }
+  #intro .title { right: var(--m); font: 700 12vmin/1.7 var(--display); color: var(--accent); }
+  .L #intro .title { top: 38vmin; width: 80vmin; }
+  .P #intro .title { top: 52vmin; }
+  #intro .list { font: 400 5vmin/1.8 var(--ui); }
+  .L #intro .list { left: var(--m); width: 78vmin; top: 32vmin; }
+  .P #intro .list { right: var(--m); left: var(--m); top: 92vmin; }
+  #intro .it { margin-bottom: 2.4vmin; }
+  #intro .num { font-weight: 700; color: var(--accent); margin-left: 2.4vmin; }
+
+  /* title cards */
+  .card { display: flex; flex-direction: column; align-items: center; justify-content: center; }
+  .card .word { font: 700 10vmin/1.8 var(--display); white-space: nowrap; }
+  .card .rule { width: 18vmin; margin-top: -3vmin; }
+
+  /* dialogue */
+  #dlg .ln { top: 0; }
+  .L #dlg .ln { width: 112vmin; }
+  .P #dlg .ln { width: 80vmin; }
+  #dlg .ln.r { right: var(--m); text-align: right; }
+  #dlg .ln.l { left: var(--m); text-align: left; }
+  .nm { font: 700 3.4vmin/1.6 var(--ui); color: var(--dim); }
+  .tx { font: 400 5vmin/1.8 var(--ui); }
+
+  /* lesson: definition */
+  #def .sent { font: 400 6vmin/1.8 var(--ui); }
+  .L #def .sent { right: var(--m); width: 100vmin; top: 24vmin; }
+  .P #def .sent { right: var(--m); left: var(--m); top: 36vmin; }
+  #def .ex { text-align: center; }
+  .L #def .ex { left: var(--m); width: 52vmin; top: 30vmin; }
+  .P #def .ex { left: 0; right: 0; top: 112vmin; }
+  #def .ex .lab { font: 400 4vmin/1.8 var(--ui); color: var(--dim); display: block; }
+  #def .ex .big { font: 700 13vmin/1.7 var(--display); display: block; }
+
+  /* lesson: letters of mudaraa */
+  #letters .cap { right: var(--m); left: var(--m); font: 400 5vmin/1.8 var(--ui); }
+  .L #letters .cap { top: 21vmin; }
+  .P #letters .cap { top: 35vmin; }
+  #letters .lt, #letters .exw, #letters .join { position: absolute; left: 50%; text-align: center; white-space: nowrap; }
+  #letters .lt { font: 700 17vmin/1.6 var(--display); color: var(--accent); }
+  #letters .join { font: 700 21vmin/1.6 var(--display); color: var(--accent); }
+  #letters .exw { font: 400 6vmin/1.8 var(--ui); }
+  .L #letters .lt, .L #letters .join { top: 34vmin; }
+  .L #letters .exw { top: 66vmin; }
+  .P #letters .lt, .P #letters .join { top: 66vmin; }
+  .P #letters .exw { top: 100vmin; }
+
+  /* lesson: sound / weak ending */
+  #types .col { text-align: center; }
+  .L #types .col.s { right: var(--m); width: 62vmin; top: 28vmin; }
+  .L #types .col.k { left: var(--m); width: 90vmin; top: 28vmin; }
+  .P #types .col.s { right: var(--m); left: var(--m); top: 34vmin; }
+  .P #types .col.k { right: var(--m); left: var(--m); top: 88vmin; }
+  #types .hd { font: 700 6vmin/1.8 var(--display); display: block; }
+  #types .col.s .vb { font: 700 11vmin/1.8 var(--display); display: block; margin-top: 3vmin; }
+  #types .row { display: flex; justify-content: space-around; margin-top: 4vmin; }
+  #types .sl { display: flex; flex-direction: column; align-items: center; }
+  #types .sl .vb { font: 700 9vmin/1.8 var(--display); }
+  #types .sl .lb { font: 400 3.6vmin/1.6 var(--ui); color: var(--dim); }
+
+  /* lesson: the three cases */
+  .cs .cond, .cs .tools, .cs .sign { right: var(--m); left: var(--m); }
+  .cs .cond { font: 400 5.4vmin/1.8 var(--ui); }
+  .cs .tools { font: 700 6.2vmin/1.8 var(--display); display: flex; flex-wrap: wrap; column-gap: 5vmin; }
+  .cs .sign { font: 400 5.4vmin/1.8 var(--ui); }
+  .cs .sign .b { font-size: 6.4vmin; }
+  .L .cs .cond { top: 20vmin; }
+  .L .cs .tools { top: 31vmin; }
+  .L .cs .sign { top: 42vmin; }
+  .L #raf .sign { top: 32vmin; }
+  .P .cs .cond { top: 33vmin; }
+  .P .cs .tools { top: 47vmin; }
+  .P .cs .sign { top: 72vmin; }
+  .P #raf .sign { top: 51vmin; }
+  .cs .slot { position: absolute; display: flex; flex-direction: column; align-items: center; transform: translateX(50%); }
+  .cs .vb { font: 700 8.6vmin/1.8 var(--display); white-space: nowrap; }
+  .cs .lb { font: 400 3.6vmin/1.6 var(--ui); color: var(--dim); }
+  .ring { position: absolute; border: .38vmin dashed currentColor; border-radius: 50%; }
+  .fbar { position: absolute; height: 0; border-top: .5vmin dashed currentColor; }
+  .st { position: absolute; height: .6vmin; background: var(--jazm); transform-origin: 100% 50%; }
+  .fl { position: absolute; top: 0; white-space: nowrap; }
+  .lyB { position: absolute; right: 0; top: 0; white-space: nowrap; }
+
+  /* recall */
+  #recall .blk { left: var(--m); right: var(--m); text-align: center; }
+  #recall .q { font: 400 5vmin/1.8 var(--ui); color: var(--dim); }
+  #recall .big { font: 700 11vmin/1.7 var(--display); }
+  #recall .think .tx { color: var(--dim); }
+  #recall .digit { position: absolute; left: 50%; font: 700 13vmin/1.6 var(--display); color: var(--accent); transform-origin: 50% 60%; }
+  #recall .bravo { font: 700 12vmin/1.7 var(--display); color: var(--accent); }
+  .L #recall .q { top: 9vmin; }
+  .L #recall .big { top: 22vmin; }
+  .L #recall .think, .L #recall .ans { top: 52vmin; }
+  .L #recall .digit { top: 62vmin; }
+  .L #recall .bravo { top: 56vmin; }
+  .P #recall .q { top: 24vmin; }
+  .P #recall .big { top: 50vmin; }
+  .P #recall .think, .P #recall .ans { top: 86vmin; }
+  .P #recall .digit { top: 100vmin; }
+  .P #recall .bravo { top: 92vmin; }
+
+  /* summary */
+  #sum .tbl { right: var(--m); left: var(--m); display: grid; grid-template-columns: 19fr 46fr 38fr 57fr; column-gap: 3vmin; top: 22vmin; }
+  #sum .th { font: 700 3.8vmin/1.7 var(--ui); color: var(--dim); padding-bottom: 1vmin; }
+  #sum .sep { grid-column: 1 / -1; height: .25vmin; background: rgba(71, 85, 105, .35); transform-origin: 100% 50%; }
+  #sum .td { font: 400 4.1vmin/1.75 var(--ui); padding: 1.6vmin 0 1.8vmin; }
+  #sum .td.case { font: 700 5.4vmin/1.6 var(--display); }
+  #sum .stack { right: var(--m); left: var(--m); top: 31vmin; }
+  #sum .cb { margin-bottom: 4.5vmin; }
+  #sum .cb .cn { font: 700 7vmin/1.6 var(--display); }
+  #sum .cb .cl { font: 400 4.2vmin/1.75 var(--ui); }
+
+  /* end */
+  #end .blk { left: var(--m); right: var(--m); text-align: center; }
+  #end .bye { font: 700 13vmin/1.7 var(--display); }
+  #end .ref { font: 400 3.4vmin/1.8 var(--ui); color: var(--dim); }
+  #end .rule { margin: 0 auto; }
+  .L #end .bye { top: 26vmin; }
+  .L #end .rl { top: 56vmin; }
+  .L #end .ref { top: 78vmin; }
+  .P #end .bye { top: 62vmin; }
+  .P #end .rl { top: 92vmin; }
+  .P #end .ref { top: 140vmin; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="bg"></div>
+  <div id="wipe"></div>
+</div>
+<script type="module" src="film.js"></script>
+</body>
+</html>

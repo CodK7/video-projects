@@ -1,0 +1,20 @@
+{
+  "name": "grade-7",
+  "version": "1.0.0",
+  "description": "Reusable motion design studio: films are HTML pages rendered frame-by-frame with Playwright + ffmpeg. See CLAUDE.md.",
+  "private": true,
+  "scripts": {
+    "render": "node render.mjs",
+    "sheet": "node tools/contact-sheet.mjs",
+    "capture": "node tools/capture.mjs",
+    "determinism": "node tools/check-determinism.mjs",
+    "serve": "node tools/serve.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "playwright": "^1.64.1"
+  }
+}

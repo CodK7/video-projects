@@ -1,0 +1,392 @@
+{
+ "knife_graft440": {
+  "file": "media/knife_graft440.png",
+  "src": "213bfcb01cb71dd8.jpg",
+  "kind": "cut",
+  "rect": [
+   80,
+   300,
+   1195,
+   1098
+  ],
+  "w": 1115,
+  "h": 798
+ },
+ "lemon_seedling": {
+  "file": "media/lemon_seedling.png",
+  "src": "f14ab4a58addd313.jpg",
+  "kind": "cut",
+  "rect": [
+   270,
+   130,
+   660,
+   895
+  ],
+  "w": 390,
+  "h": 765
+ },
+ "guava_fruit": {
+  "file": "media/guava_fruit.png",
+  "src": "6d326abcad23ccdf.jpg",
+  "kind": "photo",
+  "rect": [
+   80,
+   185,
+   575,
+   985
+  ],
+  "w": 495,
+  "h": 800
+ },
+ "knife_colombia": {
+  "file": "media/knife_colombia.png",
+  "src": "6631062688dea0f1.jpg",
+  "kind": "cut",
+  "rect": [
+   150,
+   340,
+   870,
+   742
+  ],
+  "w": 720,
+  "h": 402
+ },
+ "knife_graft_tw": {
+  "file": "media/knife_graft_tw.png",
+  "src": "fb3750b58415cc29.jpg",
+  "kind": "cut",
+  "rect": [
+   120,
+   290,
+   895,
+   606
+  ],
+  "w": 775,
+  "h": 316
+ },
+ "knife_saqar": {
+  "file": "media/knife_saqar.png",
+  "src": "410b319c7f88c531.jpg",
+  "kind": "photo",
+  "rect": [
+   165,
+   200,
+   775,
+   695
+  ],
+  "w": 610,
+  "h": 495
+ },
+ "timer_orange": {
+  "file": "media/timer_orange.png",
+  "src": "fd926f5d82eff30c.jpg",
+  "kind": "cut",
+  "rect": [
+   128,
+   202,
+   382,
+   634
+  ],
+  "w": 254,
+  "h": 432
+ },
+ "timer_mint": {
+  "file": "media/timer_mint.png",
+  "src": "b7bad2fed01e8a9f.jpg",
+  "kind": "cut",
+  "rect": [
+   98,
+   226,
+   412,
+   662
+  ],
+  "w": 314,
+  "h": 436
+ },
+ "timer_black": {
+  "file": "media/timer_black.png",
+  "src": "bd3d849a83cea45c.jpg",
+  "kind": "cut",
+  "rect": [
+   92,
+   206,
+   342,
+   684
+  ],
+  "w": 250,
+  "h": 478
+ },
+ "strawberry_pot": {
+  "file": "media/strawberry_pot.png",
+  "src": "d5b9476f69d10bd8.jpg",
+  "kind": "cut",
+  "rect": [
+   330,
+   315,
+   975,
+   940
+  ],
+  "w": 645,
+  "h": 625
+ },
+ "fruit_bags": {
+  "file": "media/fruit_bags.png",
+  "src": "deeff348f61f3814.jpg",
+  "kind": "photo",
+  "rect": [
+   790,
+   1000,
+   1250,
+   1445
+  ],
+  "w": 460,
+  "h": 445
+ },
+ "balang": {
+  "file": "media/balang.png",
+  "src": "7f5680f4cc6a0bda.jpg",
+  "kind": "cut",
+  "rect": [
+   0,
+   415,
+   782,
+   1450
+  ],
+  "w": 782,
+  "h": 1035
+ },
+ "moringa": {
+  "file": "media/moringa.png",
+  "src": "bf027193c5ddee76.jpg",
+  "kind": "cut",
+  "rect": [
+   360,
+   250,
+   680,
+   785
+  ],
+  "w": 320,
+  "h": 535
+ },
+ "watermelon_seed": {
+  "file": "media/watermelon_seed.png",
+  "src": "02f33a680de30d87.jpg",
+  "kind": "photo",
+  "rect": [
+   15,
+   400,
+   468,
+   940
+  ],
+  "w": 453,
+  "h": 540
+ },
+ "tiller_wm450": {
+  "file": "media/tiller_wm450.png",
+  "src": "54ce044108eb2afd.jpg",
+  "kind": "photo",
+  "rect": [
+   112,
+   188,
+   432,
+   376
+  ],
+  "w": 320,
+  "h": 188
+ },
+ "tillers_shop": {
+  "file": "media/tillers_shop.png",
+  "src": "0f36bee3471f833b.jpg",
+  "kind": "photo",
+  "rect": [
+   0,
+   392,
+   360,
+   625
+  ],
+  "w": 360,
+  "h": 233
+ },
+ "soil_bag": {
+  "file": "media/soil_bag.png",
+  "src": "2696310fe7c9b439.jpg",
+  "kind": "photo",
+  "rect": [
+   198,
+   222,
+   360,
+   556
+  ],
+  "w": 162,
+  "h": 334
+ },
+ "scatto": {
+  "file": "media/scatto.png",
+  "src": "41804d035f2390e2.jpg",
+  "kind": "photo",
+  "rect": [
+   148,
+   272,
+   425,
+   520
+  ],
+  "w": 277,
+  "h": 248
+ },
+ "corn_seed": {
+  "file": "media/corn_seed.png",
+  "src": "46e70c5e4745aaf9.jpg",
+  "kind": "photo",
+  "rect": [
+   846,
+   618,
+   1058,
+   864
+  ],
+  "w": 212,
+  "h": 246
+ },
+ "bean_seed": {
+  "file": "media/bean_seed.png",
+  "src": "150010df3978ebb4.jpg",
+  "kind": "photo",
+  "rect": [
+   0,
+   0,
+   480,
+   445
+  ],
+  "w": 480,
+  "h": 445
+ },
+ "bougainvillea": {
+  "file": "media/bougainvillea.png",
+  "src": "e56a60887bee0ba2.jpg",
+  "kind": "photo",
+  "rect": [
+   0,
+   128,
+   360,
+   512
+  ],
+  "w": 360,
+  "h": 384
+ },
+ "rose": {
+  "file": "media/rose.png",
+  "src": "f9bfc72da2d9e7a6.jpg",
+  "kind": "photo",
+  "rect": [
+   48,
+   105,
+   322,
+   555
+  ],
+  "w": 274,
+  "h": 450
+ },
+ "adenium": {
+  "file": "media/adenium.png",
+  "src": "5cb426d425c59a4a.jpg",
+  "kind": "photo",
+  "rect": [
+   0,
+   0,
+   360,
+   640
+  ],
+  "w": 360,
+  "h": 640
+ },
+ "lambaj_fruit": {
+  "file": "media/lambaj_fruit.png",
+  "src": "7288fd469b75b116.jpg",
+  "kind": "photo",
+  "rect": [
+   70,
+   180,
+   572,
+   1000
+  ],
+  "w": 502,
+  "h": 820
+ },
+ "picking_pole": {
+  "file": "media/picking_pole.png",
+  "src": "cd678d26dfbf1755.jpg",
+  "kind": "photo",
+  "rect": [
+   38,
+   120,
+   328,
+   562
+  ],
+  "w": 290,
+  "h": 442
+ },
+ "guava_worker": {
+  "file": "media/guava_worker.png",
+  "src": "4466877848f51063.jpg",
+  "kind": "photo",
+  "rect": [
+   45,
+   115,
+   325,
+   550
+  ],
+  "w": 280,
+  "h": 435
+ },
+ "lemon_rows": {
+  "file": "media/lemon_rows.png",
+  "src": "92ac672025ca184f.jpg",
+  "kind": "photo",
+  "rect": [
+   80,
+   160,
+   570,
+   995
+  ],
+  "w": 490,
+  "h": 835
+ },
+ "zam_rows": {
+  "file": "media/zam_rows.png",
+  "src": "b68ea021147360ee.jpg",
+  "kind": "photo",
+  "rect": [
+   40,
+   118,
+   335,
+   556
+  ],
+  "w": 295,
+  "h": 438
+ },
+ "storefront": {
+  "file": "media/storefront.png",
+  "src": "a523e73af3ea291d.jpg",
+  "kind": "photo",
+  "rect": [
+   0,
+   105,
+   345,
+   565
+  ],
+  "w": 345,
+  "h": 460
+ },
+ "logo_mark": {
+  "file": "media/logo_mark.png",
+  "src": "logo-rebuild-1200.png",
+  "kind": "logo",
+  "rect": [
+   436,
+   322,
+   735,
+   616
+  ],
+  "w": 299,
+  "h": 294
+ }
+}

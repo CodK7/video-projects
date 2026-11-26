@@ -1,0 +1,88 @@
+{
+  "source": "synth",
+  "style": "pulse",
+  "bpm_target": 120.0,
+  "key": "A minor",
+  "seed": 1,
+  "loudness_lufs": -14.01,
+  "peak_dbfs": -1.0,
+  "sfx": [
+    {
+      "type": "hit",
+      "beat": 0,
+      "time": 0.0348
+    },
+    {
+      "type": "tick",
+      "beat": 1,
+      "gain": -6,
+      "time": 0.5224
+    },
+    {
+      "type": "tick",
+      "beat": 2,
+      "gain": -6,
+      "time": 1.0217
+    },
+    {
+      "type": "whoosh",
+      "beat": 3,
+      "dur": 0.6,
+      "gain": -2,
+      "time": 1.5209
+    },
+    {
+      "type": "pop",
+      "beat": 4,
+      "gain": -4,
+      "time": 2.0317
+    },
+    {
+      "type": "pop",
+      "beat": 5,
+      "gain": -4,
+      "time": 2.531
+    }
+  ],
+  "audio": "audio.wav",
+  "duration": 3.0,
+  "sr": 48000,
+  "tempo": 120.185,
+  "beats": [
+    0.0348,
+    0.5224,
+    1.0217,
+    1.5209,
+    2.0317,
+    2.531,
+    2.9954
+  ],
+  "downbeats": [
+    0.0348,
+    2.0317
+  ],
+  "downbeat_method": "every 4th beat",
+  "onsets": [
+    0.1393,
+    0.267,
+    0.3947,
+    0.5108,
+    0.7779,
+    0.9056,
+    1.0101,
+    1.1494,
+    1.2655,
+    1.3932,
+    1.5093,
+    1.7763,
+    1.904,
+    2.0201,
+    2.1478,
+    2.2639,
+    2.3917,
+    2.5194,
+    2.7748,
+    2.8909
+  ],
+  "generated_by": "python tools/audio.py synth --duration 3 --bpm 120 --seed 1 --out films/_template/audio.wav --sfx films/_template/sfx.json"
+}

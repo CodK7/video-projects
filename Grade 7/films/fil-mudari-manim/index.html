@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>film · fil-mudari-manim</title>
+<link rel="stylesheet" href="drawings.css">
+<style>
+  /* One face (Noto Naskh Arabic, declared in drawings.css) for display and UI; one highlight colour plus the three case colours. */
+  :root {
+    --ink: #1E293B;
+    --dim: #475569;
+    --accent: #6D28D9;
+    --raf: #1D4ED8;
+    --nasb: #166534;
+    --jazm: #B23A0C;
+    --display: "Naskh", serif;
+    --ui: "Naskh", serif;
+  }
+  /* --sq: side of the drawing, beside the text in landscape and under it in portrait */
+  .L { --m: 7vmin; --sq: 84vmin; }
+  .P { --m: 7vmin; --sq: 86vmin; }
+
+  /* Render contract guard: nothing animates on its own. paint(t) sets every style. */
+  *, *::before, *::after { box-sizing: border-box; transition: none !important; animation: none !important; will-change: auto !important; }
+  html, body { margin: 0; height: 100%; background: #EFE9FB; overflow: hidden; }
+  #stage { position: fixed; inset: 0; overflow: hidden; color: var(--ink); font: 400 5vmin/1.8 var(--ui); direction: rtl; }
+  #bg, #wipe { position: absolute; inset: 0; z-index: 0; }
+  #wipe { z-index: 2; }
+  .scene { position: absolute; inset: 0; z-index: 3; transform-origin: 50% 50%; }
+  .blk { position: absolute; margin: 0; }
+
+  /* masked word reveal: the word slides up inside a box tall enough for tashkeel */
+  .w { display: inline-block; overflow: hidden; padding: .45em .08em .55em; margin: -.45em -.08em -.55em; }
+  .wi { display: inline-block; position: relative; white-space: nowrap; }
+  .bm { display: block; overflow: hidden; padding: .4em 0 .5em; margin: -.4em 0 -.5em; }
+  .bi { display: block; }
+
+  .b { font-weight: 700; }
+  .a { color: var(--accent); }
+  .g { color: var(--dim); }
+  .raf { color: var(--raf); }
+  .nasb { color: var(--nasb); }
+  .jazm { color: var(--jazm); }
+
+  .rule { display: block; height: .7vmin; width: 14vmin; background: var(--accent); transform-origin: 100% 50%; }
+
+  /* the drawing (frames + labels, see drawings.css) */
+  .L .draw { left: 5vmin; top: 8vmin; }
+  .P .draw { left: 7vmin; top: 87vmin; }
+  .sym { position: relative; display: inline-block; width: 1.25em; height: 1.25em; vertical-align: -.3em; margin-left: .35em; }
+  .sym > img { position: absolute; inset: 0; width: 100%; height: 100%; }
+
+  /* titles of the lesson screens */
+  .ttl { position: absolute; right: var(--m); margin: 0; font: 700 7vmin/1.8 var(--display); }
+  .ttl.sm { font-size: 5.8vmin; }
+  .L .ttl { top: 5vmin; width: 74vmin; }
+  .P .ttl { top: 8vmin; left: var(--m); }
+  .ttl .rule { margin-top: -4vmin; }
+  .ttl.sm .rule { margin-top: -3.2vmin; }
+
+  /* the text column: paragraphs flow, so each screen fits whatever its lines wrap to */
+  .col { right: var(--m); }
+  .L .col { width: 74vmin; top: 22vmin; }
+  .P .col { left: var(--m); top: 25vmin; }
+  .col .p { margin: 0 0 3vmin; font: 400 5.2vmin/1.8 var(--ui); }
+  .P .col .p { font-size: 4.9vmin; }
+  .col .p.lead { font-size: 5.6vmin; }
+  .col .p.sub { font-size: 4.6vmin; color: var(--dim); }
+  .col .p.tools { font: 700 6vmin/1.8 var(--display); display: flex; flex-wrap: wrap; column-gap: 4.4vmin; }
+  .col .sign .b { font-size: 1.18em; }
+  .col .ex .pre { font-size: 4.4vmin; color: var(--dim); }
+  .col .ex .big { font: 700 9vmin/1.6 var(--display); }
+
+  /* intro */
+  #intro .greet { right: var(--m); font: 700 8.6vmin/1.6 var(--display); transform-origin: 100% 0; }
+  .L #intro .greet { top: 34vmin; white-space: nowrap; }
+  .P #intro .greet { top: 30vmin; left: var(--m); font-size: 9vmin; }
+  #intro .list { font: 400 5vmin/1.8 var(--ui); right: var(--m); }
+  .L #intro .list { width: 74vmin; top: 33vmin; }
+  .P #intro .list { left: var(--m); top: 36vmin; }
+  #intro .it { margin-bottom: 2.4vmin; }
+  #intro .num { font-weight: 700; color: var(--accent); margin-left: 2.4vmin; }
+
+  /* title cards */
+  .card { display: flex; flex-direction: column; align-items: center; justify-content: center; }
+  .card .word { font: 700 10vmin/1.8 var(--display); white-space: nowrap; }
+  .card .rule { width: 18vmin; margin-top: -3vmin; }
+
+  /* dialogue: Salem (right) and Khalid (left) share the text column */
+  #dlg .ln { top: 0; right: var(--m); }
+  .L #dlg .ln { width: 74vmin; }
+  .P #dlg .ln { left: var(--m); }
+  #dlg .ln.r { text-align: right; }
+  #dlg .ln.l { text-align: left; }
+  .nm { font: 700 3.4vmin/1.6 var(--ui); color: var(--dim); }
+  .tx { font: 400 4.8vmin/1.8 var(--ui); }
+
+  /* recall */
+  #recall .blk { right: var(--m); text-align: center; }
+  .L #recall .blk { width: 74vmin; }
+  .P #recall .blk { left: var(--m); }
+  #recall .q { font: 400 5.2vmin/1.8 var(--ui); color: var(--dim); }
+  #recall .think .tx { color: var(--dim); }
+  #recall .bravo { font: 700 12vmin/1.7 var(--display); color: var(--accent); }
+  .L #recall .q { top: 14vmin; }
+  .L #recall .think, .L #recall .ans, .L #recall .bravo { top: 44vmin; }
+  .P #recall .q { top: 10vmin; }
+  .P #recall .think, .P #recall .ans, .P #recall .bravo { top: 38vmin; }
+
+  /* summary */
+  #sum .tbl { right: var(--m); left: var(--m); display: grid; grid-template-columns: 26fr 46fr 38fr 57fr; column-gap: 3vmin; top: 22vmin; }
+  #sum .th { font: 700 3.8vmin/1.7 var(--ui); color: var(--dim); padding-bottom: 1vmin; }
+  #sum .sep { grid-column: 1 / -1; height: .25vmin; background: rgba(71, 85, 105, .35); transform-origin: 100% 50%; }
+  #sum .td { font: 400 4.1vmin/1.75 var(--ui); padding: 1.6vmin 0 1.8vmin; }
+  #sum .td.case { font: 700 5.4vmin/1.6 var(--display); white-space: nowrap; }
+  #sum .stack { right: var(--m); left: var(--m); top: 31vmin; }
+  #sum .cb { margin-bottom: 4.5vmin; }
+  #sum .cb .cn { font: 700 7vmin/1.6 var(--display); }
+  #sum .cb .cl { font: 400 4.2vmin/1.75 var(--ui); }
+
+  /* end */
+  #end .blk { left: var(--m); right: var(--m); text-align: center; }
+  #end .bye { font: 700 13vmin/1.7 var(--display); }
+  #end .ref { font: 400 3.4vmin/1.8 var(--ui); color: var(--dim); }
+  #end .rule { margin: 0 auto; }
+  .L #end .bye { top: 26vmin; }
+  .L #end .rl { top: 56vmin; }
+  .L #end .ref { top: 78vmin; }
+  .P #end .bye { top: 62vmin; }
+  .P #end .rl { top: 92vmin; }
+  .P #end .ref { top: 140vmin; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="bg"></div>
+  <div id="wipe"></div>
+</div>
+<script type="module" src="film.js"></script>
+</body>
+</html>

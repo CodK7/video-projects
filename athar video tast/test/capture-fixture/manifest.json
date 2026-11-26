@@ -1,0 +1,510 @@
+{
+  "name": "fixture",
+  "source": "http://127.0.0.1:62682/test/fixtures/site/",
+  "finalUrl": "http://127.0.0.1:62682/test/fixtures/site/",
+  "capturedAt": "2026-10-28T15:17:57.198Z",
+  "kind": "website",
+  "title": "Fixture Studio",
+  "description": "Local test page for tools/capture.mjs",
+  "siteName": "Fixture Studio",
+  "logo": {
+    "file": "logo.svg",
+    "from": "svg/logo-0-eaf9e291.svg",
+    "type": "svg",
+    "reason": "SVG logo",
+    "width": 48,
+    "height": 48,
+    "source": "http://127.0.0.1:62682/test/fixtures/site/"
+  },
+  "icon": {
+    "file": "icon.png",
+    "from": "icons/icon-512-b86cc903.png",
+    "width": 512,
+    "height": 512
+  },
+  "logoCandidates": [
+    {
+      "file": "svg/logo-0-eaf9e291.svg",
+      "reason": "SVG logo",
+      "score": 1050,
+      "format": "svg",
+      "width": 48,
+      "height": 48
+    },
+    {
+      "file": "icons/icon-512-b86cc903.png",
+      "reason": "app icon",
+      "score": 591,
+      "format": "png",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "file": "icons/icon-192-edb1e1cf.png",
+      "reason": "app icon",
+      "score": 559,
+      "format": "png",
+      "width": 192,
+      "height": 192
+    },
+    {
+      "file": "icons/apple-touch-icon-347d8f6a.png",
+      "reason": "app icon",
+      "score": 558,
+      "format": "png",
+      "width": 180,
+      "height": 180
+    },
+    {
+      "file": "icons/favicon-d3f2c92e.png",
+      "reason": "app icon",
+      "score": 503,
+      "format": "png",
+      "width": 32,
+      "height": 32
+    },
+    {
+      "file": "images/logo-69d432b9.png",
+      "reason": "largest PNG logo",
+      "score": 201,
+      "format": "png",
+      "width": 600,
+      "height": 200
+    }
+  ],
+  "brand": {
+    "colors": {
+      "background": "#f6f1e7",
+      "text": "#1b1b1b",
+      "accent": "#e4572e",
+      "themeColor": "#e4572e",
+      "palette": [
+        {
+          "hex": "#f6f1e7",
+          "share": 88
+        },
+        {
+          "hex": "#222222",
+          "share": 11.7
+        },
+        {
+          "hex": "#e4572e",
+          "share": 0.3
+        },
+        {
+          "hex": "#ffffff",
+          "share": 0
+        },
+        {
+          "hex": "#000000",
+          "share": 0
+        }
+      ],
+      "cssVariables": {
+        "--brand-accent": "#e4572e",
+        "--brand-ink": "#1b1b1b",
+        "--brand-paper": "#f6f1e7",
+        "--font-display": "Georgia, serif"
+      }
+    },
+    "fonts": {
+      "display": "Georgia",
+      "ui": "Segoe UI",
+      "inUse": {
+        "h1": {
+          "family": "Georgia, serif",
+          "weight": "700",
+          "size": "96px",
+          "sample": "Make it move"
+        },
+        "h2": {
+          "family": "Georgia, serif",
+          "weight": "700",
+          "size": "27px",
+          "sample": "Selected work"
+        },
+        "h3": null,
+        "body": {
+          "family": "\"Segoe UI\", Arial, sans-serif",
+          "weight": "400",
+          "size": "18px",
+          "sample": "Fixture Studio WorkShopBook a call Make it move Test copy fo"
+        },
+        "p": {
+          "family": "\"Segoe UI\", Arial, sans-serif",
+          "weight": "400",
+          "size": "18px",
+          "sample": "Test copy for the capture tool. New"
+        },
+        "nav": {
+          "family": "\"Segoe UI\", Arial, sans-serif",
+          "weight": "700",
+          "size": "18px",
+          "sample": "Fixture Studio"
+        },
+        "button": {
+          "family": "\"Segoe UI\", Arial, sans-serif",
+          "weight": "400",
+          "size": "18px",
+          "sample": "Book a call"
+        },
+        "loaded": []
+      },
+      "loaded": [],
+      "files": []
+    }
+  },
+  "social": [
+    "https://www.instagram.com/fixture.example/",
+    "https://www.tiktok.com/@fixture.example"
+  ],
+  "embeds": [
+    {
+      "url": "https://www.youtube.com/embed/xxxxxxxxxxx",
+      "fetch": "py -m yt_dlp \"https://www.youtube.com/embed/xxxxxxxxxxx\""
+    }
+  ],
+  "counts": {
+    "og-image": 1,
+    "twitter-image": 1,
+    "icon": 1,
+    "app-icon": 3,
+    "image": 7,
+    "poster": 1,
+    "background": 3,
+    "video": 1,
+    "svg-inline": 1,
+    "screenshot": 9
+  },
+  "assets": [
+    {
+      "file": "images/og-39b1865e.png",
+      "type": "og-image",
+      "source": "http://127.0.0.1:62682/test/fixtures/site/media/og.png",
+      "context": "meta og:image",
+      "format": "png",
+      "bytes": 3806,
+      "width": 1200,
+      "height": 630
+    },
+    {
+      "file": "images/tw-49f86270.jpg",
+      "type": "twitter-image",
+      "source": "http://127.0.0.1:62682/test/fixtures/site/media/tw.jpg",
+      "context": "meta twitter:image",
+      "format": "jpg",
+      "bytes": 12562,
+      "height": 600,
+      "width": 1200
+    },
+    {
+      "file": "icons/favicon-d3f2c92e.png",
+      "type": "icon",
+      "source": "http://127.0.0.1:62682/test/fixtures/site/media/favicon.png",
+      "context": "link icon",
+      "format": "png",
+      "bytes": 138,
+      "width": 32,
+      "height": 32,
+      "sizes": "32x32"
+    },
+    {
+      "file": "icons/apple-touch-icon-347d8f6a.png",
+      "type": "app-icon",
+      "source": "http://127.0.0.1:62682/test/fixtures/site/media/apple-touch-icon.png",
+      "context": "link apple-touch-icon",
+      "format": "png",
+      "bytes": 520,
+      "width": 180,
+      "height": 180
+    },
+    {
+      "file": "icons/icon-192-edb1e1cf.png",
+      "type": "app-icon",
+      "source": "http://127.0.0.1:62682/test/fixtures/site/media/icon-192.png",
+      "context": "web manifest",
+      "format": "png",
+      "bytes": 568,
+      "width": 192,
+      "height": 192,
+      "sizes": "192x192"
+    },
+    {
+      "file": "icons/icon-512-b86cc903.png",
+      "type": "app-icon",
+      "source": "http://127.0.0.1:62682/test/fixtures/site/media/icon-512.png",
+      "context": "web manifest",
+      "format": "png",
+      "bytes": 1904,
+      "width": 512,
+      "height": 512,
+      "sizes": "512x512"
+    },
+    {
+      "file": "images/product-dccab6e5.jpg",
+      "type": "image",
+      "source": "http://127.0.0.1:62682/test/fixtures/site/media/product.jpg",
+      "foundAs": "http://127.0.0.1:62682/test/fixtures/site/media/product_400x.jpg",
+      "context": "img",
+      "format": "jpg",
+      "bytes": 55598,
+      "height": 2000,
+      "width": 2000,
+      "alt": "Product shot",
+      "rendered": [
+        400,
+        400
+      ]
+    },
+    {
+      "file": "images/lazy-0525b3d8.jpg",
+      "type": "image",
+      "source": "http://127.0.0.1:62682/test/fixtures/site/media/lazy.jpg",
+      "context": "img",
+      "format": "jpg",
+      "bytes": 101315,
+      "height": 1200,
+      "width": 1800,
+      "alt": "Lazy image",
+      "rendered": [
+        600,
+        400
+      ]
+    },
+    {
+      "file": "images/s-1600-1ac0a1f7.jpg",
+      "type": "image",
+      "source": "http://127.0.0.1:62682/test/fixtures/site/media/s-1600.jpg",
+      "context": "img srcset",
+      "format": "jpg",
+      "bytes": 33635,
+      "height": 1000,
+      "width": 1600,
+      "alt": "Responsive",
+      "rendered": [
+        400,
+        250
+      ]
+    },
+    {
+      "file": "images/wide-fd257a85.jpg",
+      "type": "image",
+      "source": "http://127.0.0.1:62682/test/fixtures/site/media/wide.jpg",
+      "foundAs": "http://127.0.0.1:62682/test/fixtures/site/media/wide.jpg?w=400&q=60",
+      "context": "img",
+      "format": "jpg",
+      "bytes": 314201,
+      "height": 1200,
+      "width": 3000,
+      "alt": "Panorama",
+      "rendered": [
+        400,
+        160
+      ]
+    },
+    {
+      "file": "images/photo-e2cdb810.jpg",
+      "type": "image",
+      "source": "http://127.0.0.1:62682/test/fixtures/site/media/photo.jpg",
+      "foundAs": "http://127.0.0.1:62682/test/fixtures/site/media/photo-300x200.jpg",
+      "context": "img",
+      "format": "jpg",
+      "bytes": 186320,
+      "height": 1600,
+      "width": 2400,
+      "alt": "Wide photo",
+      "rendered": [
+        300,
+        200
+      ]
+    },
+    {
+      "file": "images/logo-69d432b9.png",
+      "type": "image",
+      "source": "http://127.0.0.1:62682/test/fixtures/site/media/logo.png",
+      "context": "img",
+      "format": "png",
+      "bytes": 860,
+      "width": 600,
+      "height": 200,
+      "alt": "Fixture Studio logo",
+      "logo": "logo",
+      "rendered": [
+        300,
+        100
+      ]
+    },
+    {
+      "file": "images/poster-745831a3.jpg",
+      "type": "poster",
+      "source": "http://127.0.0.1:62682/test/fixtures/site/media/poster.jpg",
+      "context": "video poster",
+      "format": "jpg",
+      "bytes": 54480,
+      "height": 720,
+      "width": 1280
+    },
+    {
+      "file": "images/hero-bg-a3325bff.jpg",
+      "type": "background",
+      "source": "http://127.0.0.1:62682/test/fixtures/site/media/hero-bg.jpg",
+      "context": "css background",
+      "format": "jpg",
+      "bytes": 55078,
+      "height": 1440,
+      "width": 2560
+    },
+    {
+      "file": "videos/clip-7ca010f3.mp4",
+      "type": "video",
+      "source": "http://127.0.0.1:62682/test/fixtures/site/media/clip.mp4",
+      "context": "video",
+      "format": "mp4",
+      "bytes": 762068,
+      "width": 1280,
+      "height": 720,
+      "codec": "h264",
+      "duration": 2
+    },
+    {
+      "file": "images/missing-300x200-8d295e3e.png",
+      "type": "image",
+      "source": "http://127.0.0.1:62682/test/fixtures/site/media/missing-300x200.png",
+      "context": "img",
+      "format": "png",
+      "bytes": 1437,
+      "width": 300,
+      "height": 200,
+      "alt": "No original",
+      "rendered": [
+        300,
+        200
+      ]
+    },
+    {
+      "file": "images/badge-5f26fd60.png",
+      "type": "background",
+      "source": "http://127.0.0.1:62682/test/fixtures/site/media/badge.png",
+      "context": "css ::before/::after",
+      "format": "png",
+      "bytes": 784,
+      "width": 256,
+      "height": 256
+    },
+    {
+      "file": "images/lazy-bg-8b6e0adb.jpg",
+      "type": "background",
+      "source": "http://127.0.0.1:62682/test/fixtures/site/media/lazy-bg.jpg",
+      "context": "css background",
+      "format": "jpg",
+      "bytes": 19809,
+      "height": 800,
+      "width": 1600
+    },
+    {
+      "file": "svg/logo-0-eaf9e291.svg",
+      "type": "svg-inline",
+      "source": "http://127.0.0.1:62682/test/fixtures/site/",
+      "context": "inline <svg>",
+      "format": "svg",
+      "bytes": 528,
+      "width": 48,
+      "height": 48,
+      "viewBox": "0 0 64 64",
+      "rendered": [
+        48,
+        48
+      ],
+      "logo": "logo",
+      "header": true
+    },
+    {
+      "file": "screenshots/desktop-viewport.png",
+      "type": "screenshot",
+      "label": "desktop viewport (hero)",
+      "source": "http://127.0.0.1:62682/test/fixtures/site/",
+      "scale": 2,
+      "width": 2880,
+      "height": 1800
+    },
+    {
+      "file": "screenshots/desktop-full.jpg",
+      "type": "screenshot",
+      "label": "desktop full page",
+      "source": "http://127.0.0.1:62682/test/fixtures/site/",
+      "scale": 2,
+      "height": 11534,
+      "width": 2880
+    },
+    {
+      "file": "screenshots/section-01-make-it-move.png",
+      "type": "screenshot",
+      "label": "section 1: Make it move",
+      "source": "http://127.0.0.1:62682/test/fixtures/site/",
+      "scale": 2,
+      "width": 2880,
+      "height": 1120
+    },
+    {
+      "file": "screenshots/section-02-selected-work.png",
+      "type": "screenshot",
+      "label": "section 2: Selected work",
+      "source": "http://127.0.0.1:62682/test/fixtures/site/",
+      "scale": 2,
+      "width": 2880,
+      "height": 1728
+    },
+    {
+      "file": "screenshots/section-03-loaded-on-scroll.png",
+      "type": "screenshot",
+      "label": "section 3: Loaded on scroll",
+      "source": "http://127.0.0.1:62682/test/fixtures/site/",
+      "scale": 2,
+      "width": 2880,
+      "height": 1810
+    },
+    {
+      "file": "screenshots/section-04-reel.png",
+      "type": "screenshot",
+      "label": "section 4: Reel",
+      "source": "http://127.0.0.1:62682/test/fixtures/site/",
+      "scale": 2,
+      "width": 2880,
+      "height": 1098
+    },
+    {
+      "file": "screenshots/section-05-contact.png",
+      "type": "screenshot",
+      "label": "section 5: footer",
+      "source": "http://127.0.0.1:62682/test/fixtures/site/",
+      "scale": 2,
+      "width": 2880,
+      "height": 408
+    },
+    {
+      "file": "screenshots/mobile-viewport.png",
+      "type": "screenshot",
+      "label": "mobile viewport",
+      "source": "http://127.0.0.1:62682/test/fixtures/site/",
+      "scale": 2,
+      "width": 824,
+      "height": 1678
+    },
+    {
+      "file": "screenshots/mobile-full.jpg",
+      "type": "screenshot",
+      "label": "mobile full page",
+      "source": "http://127.0.0.1:62682/test/fixtures/site/",
+      "scale": 2,
+      "height": 13648,
+      "width": 1376
+    }
+  ],
+  "skipped": [
+    {
+      "url": "http://127.0.0.1:62682/test/fixtures/site/media/pixel.gif",
+      "reason": "tracker"
+    }
+  ],
+  "warnings": []
+}

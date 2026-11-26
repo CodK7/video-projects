@@ -1,0 +1,717 @@
+{
+ "visual": [
+  {
+   "k": 0,
+   "beat_frame": 0,
+   "peak_change_frame": 1,
+   "offset": 1,
+   "label": "hook frame 0: بالنج seedlings + \"ازرع\""
+  },
+  {
+   "k": 1,
+   "beat_frame": 15,
+   "peak_change_frame": 16,
+   "offset": 1,
+   "label": "slice 1 -> grafting knife 440A card + \"اعتنِ\""
+  },
+  {
+   "k": 2,
+   "beat_frame": 30,
+   "peak_change_frame": 31,
+   "offset": 1,
+   "label": "slice 2 -> guava with fruit in the leaf + \"اقطف\" (accent)"
+  },
+  {
+   "k": 3,
+   "beat_frame": 45,
+   "peak_change_frame": 44,
+   "offset": -1,
+   "label": "swash draws under \"اقطف\""
+  },
+  {
+   "k": 4,
+   "beat_frame": 60,
+   "peak_change_frame": 60,
+   "offset": 0,
+   "label": "cut to cream: headline \"ازرع\" + pill; lemon seedling"
+  },
+  {
+   "k": 6,
+   "beat_frame": 90,
+   "peak_change_frame": 89,
+   "offset": -1,
+   "label": "moringa slides in / pill \"شتلة المورنجا\""
+  },
+  {
+   "k": 8,
+   "beat_frame": 120,
+   "peak_change_frame": 118,
+   "offset": -2,
+   "label": "push: the pot replaces the seedlings / pill \"أصص\""
+  },
+  {
+   "k": 10,
+   "beat_frame": 150,
+   "peak_change_frame": 149,
+   "offset": -1,
+   "label": "burst card pops: watermelon_seed / pill \"بذور\""
+  },
+  {
+   "k": 10.5,
+   "beat_frame": 157,
+   "peak_change_frame": 156,
+   "offset": -1,
+   "label": "burst card pops: bean_seed / pill \"بذور\""
+  },
+  {
+   "k": 11,
+   "beat_frame": 165,
+   "peak_change_frame": 164,
+   "offset": -1,
+   "label": "burst card pops: corn_seed / pill \"بذور\""
+  },
+  {
+   "k": 11.5,
+   "beat_frame": 172,
+   "peak_change_frame": 171,
+   "offset": -1,
+   "label": "burst card pops: soil_bag / pill \"تربة\""
+  },
+  {
+   "k": 12,
+   "beat_frame": 180,
+   "peak_change_frame": 179,
+   "offset": -1,
+   "label": "burst card pops: tiller_wm450 / pill \"حراثات\""
+  },
+  {
+   "k": 12.5,
+   "beat_frame": 188,
+   "peak_change_frame": 186,
+   "offset": -2,
+   "label": "burst card pops: tillers_shop / pill \"حراثات\""
+  },
+  {
+   "k": 13,
+   "beat_frame": 195,
+   "peak_change_frame": 195,
+   "offset": 0,
+   "label": "flower card drops: bougainvillea / pill \"ورد جهنمي\" (burst cards fall away)"
+  },
+  {
+   "k": 14,
+   "beat_frame": 210,
+   "peak_change_frame": 210,
+   "offset": 0,
+   "label": "flower card drops: rose / pill \"ورد كشميري\""
+  },
+  {
+   "k": 15,
+   "beat_frame": 225,
+   "peak_change_frame": 225,
+   "offset": 0,
+   "label": "flower card drops: adenium / pill \"أدينيوم\""
+  },
+  {
+   "k": 16,
+   "beat_frame": 240,
+   "peak_change_frame": 241,
+   "offset": 1,
+   "label": "SLICE (blade line) -> olive, headline \"اعتنِ\"; grafting knife card"
+  },
+  {
+   "k": 18,
+   "beat_frame": 270,
+   "peak_change_frame": 270,
+   "offset": 0,
+   "label": "card drops: knife_saqar / pill \"سكين صقر\""
+  },
+  {
+   "k": 20,
+   "beat_frame": 300,
+   "peak_change_frame": 299,
+   "offset": -1,
+   "label": "card drops: knife_colombia / pill \"سكين كولومبيا\""
+  },
+  {
+   "k": 22,
+   "beat_frame": 330,
+   "peak_change_frame": 329,
+   "offset": -1,
+   "label": "card drops: timer_orange / pill \"ري\""
+  },
+  {
+   "k": 23,
+   "beat_frame": 345,
+   "peak_change_frame": 345,
+   "offset": 0,
+   "label": "card drops: timer_mint / pill \"ري\""
+  },
+  {
+   "k": 24,
+   "beat_frame": 360,
+   "peak_change_frame": 359,
+   "offset": -1,
+   "label": "card drops: timer_black / pill \"ري\""
+  },
+  {
+   "k": 25,
+   "beat_frame": 375,
+   "peak_change_frame": 374,
+   "offset": -1,
+   "label": "card drops: scatto / pill \"مبيدات\""
+  },
+  {
+   "k": 26,
+   "beat_frame": 390,
+   "peak_change_frame": 390,
+   "offset": 0,
+   "label": "card drops: fruit_bags / pill \"أكياس حماية الثمار\""
+  },
+  {
+   "k": 27,
+   "beat_frame": 405,
+   "peak_change_frame": 409,
+   "offset": 4,
+   "label": "motion start (not a hit): leaf begins to grow out of the fruit-bags card; its hit is beat 28"
+  },
+  {
+   "k": 28,
+   "beat_frame": 420,
+   "peak_change_frame": 418,
+   "offset": -2,
+   "label": "leaf fills the frame: لمبج عماني with fruit, headline \"اقطف\""
+  },
+  {
+   "k": 30,
+   "beat_frame": 450,
+   "peak_change_frame": 449,
+   "offset": -1,
+   "label": "pop \"شتلات\""
+  },
+  {
+   "k": 31,
+   "beat_frame": 465,
+   "peak_change_frame": 464,
+   "offset": -1,
+   "label": "pop \"تثمر\""
+  },
+  {
+   "k": 32,
+   "beat_frame": 480,
+   "peak_change_frame": 479,
+   "offset": -1,
+   "label": "pop \"فعلاً\" (accent) + swash, on the strongest lift"
+  },
+  {
+   "k": 34,
+   "beat_frame": 510,
+   "peak_change_frame": 509,
+   "offset": -1,
+   "label": "card drops: picking_pole / pill \"أداة قطف الثمار\""
+  },
+  {
+   "k": 36,
+   "beat_frame": 540,
+   "peak_change_frame": 539,
+   "offset": -1,
+   "label": "card drops: guava_worker / pill \"شتلات جوافة\""
+  },
+  {
+   "k": 37,
+   "beat_frame": 555,
+   "peak_change_frame": 555,
+   "offset": 0,
+   "label": "card drops: lemon_rows / pill \"ليمون عماني\""
+  },
+  {
+   "k": 38,
+   "beat_frame": 570,
+   "peak_change_frame": 569,
+   "offset": -1,
+   "label": "card drops: zam_rows / pill \"زام عماني\""
+  },
+  {
+   "k": 40,
+   "beat_frame": 600,
+   "peak_change_frame": 600,
+   "offset": 0,
+   "label": "cut to cream: \"فرعين\" + storefront card"
+  },
+  {
+   "k": 41,
+   "beat_frame": 615,
+   "peak_change_frame": 614,
+   "offset": -1,
+   "label": "pop \"لخدمتكم\""
+  },
+  {
+   "k": 42,
+   "beat_frame": 630,
+   "peak_change_frame": 628,
+   "offset": -2,
+   "label": "pin pill \"فرع إزكي\""
+  },
+  {
+   "k": 43,
+   "beat_frame": 645,
+   "peak_change_frame": 644,
+   "offset": -1,
+   "label": "pin pill \"فرع زكيت\""
+  },
+  {
+   "k": 44,
+   "beat_frame": 660,
+   "peak_change_frame": 661,
+   "offset": 1,
+   "label": "held breath: the leaf lifts off the storefront card"
+  },
+  {
+   "k": 46,
+   "beat_frame": 690,
+   "peak_change_frame": 690,
+   "offset": 0,
+   "label": "leaf closes into the badge, logo pops"
+  },
+  {
+   "k": 47,
+   "beat_frame": 705,
+   "peak_change_frame": 704,
+   "offset": -1,
+   "label": "pop \"مشتل أبو علي\""
+  },
+  {
+   "k": 48,
+   "beat_frame": 720,
+   "peak_change_frame": 719,
+   "offset": -1,
+   "label": "pop \"جودة..\""
+  },
+  {
+   "k": 49,
+   "beat_frame": 735,
+   "peak_change_frame": 734,
+   "offset": -1,
+   "label": "pop \"تنوع..\""
+  },
+  {
+   "k": 50,
+   "beat_frame": 750,
+   "peak_change_frame": 749,
+   "offset": -1,
+   "label": "pop \"ثقة\""
+  },
+  {
+   "k": 51,
+   "beat_frame": 765,
+   "peak_change_frame": 764,
+   "offset": -1,
+   "label": "phone pill"
+  },
+  {
+   "k": 52,
+   "beat_frame": 780,
+   "peak_change_frame": 779,
+   "offset": -1,
+   "label": "final hit: branches line + Google Maps line"
+  }
+ ],
+ "sfx": [
+  {
+   "beat": 1,
+   "sfx": "blade",
+   "align": "attack",
+   "cue_s": 0.512,
+   "measured_s": 0.516,
+   "offset_ms": 4.2,
+   "action": "slice 1: ازرع -> اعتنِ (grafting knife)"
+  },
+  {
+   "beat": 2,
+   "sfx": "blade",
+   "align": "attack",
+   "cue_s": 0.994,
+   "measured_s": 0.997,
+   "offset_ms": 3.4,
+   "action": "slice 2: اعتنِ -> اقطف (guava fruit)"
+  },
+  {
+   "beat": 4,
+   "sfx": "thump",
+   "align": "attack",
+   "cue_s": 1.995,
+   "measured_s": 1.996,
+   "offset_ms": 1.1,
+   "action": "section downbeat: ازرع"
+  },
+  {
+   "beat": 16,
+   "sfx": "sword",
+   "align": "attack",
+   "cue_s": 7.993,
+   "measured_s": 7.996,
+   "offset_ms": 3.1,
+   "action": "slice wipe: ازرع -> اعتنِ"
+  },
+  {
+   "beat": 16,
+   "sfx": "thump",
+   "align": "attack",
+   "cue_s": 7.993,
+   "measured_s": 7.994,
+   "offset_ms": 1.1,
+   "action": "section downbeat: اعتنِ"
+  },
+  {
+   "beat": 28,
+   "sfx": "air",
+   "align": "peak",
+   "cue_s": 13.995,
+   "measured_s": 13.997,
+   "offset_ms": 1.9,
+   "action": "leaf grows to fill the frame"
+  },
+  {
+   "beat": 28,
+   "sfx": "thump",
+   "align": "attack",
+   "cue_s": 13.995,
+   "measured_s": 13.997,
+   "offset_ms": 1.7,
+   "action": "section downbeat: اقطف"
+  },
+  {
+   "beat": 40,
+   "sfx": "thump",
+   "align": "attack",
+   "cue_s": 19.995,
+   "measured_s": 19.996,
+   "offset_ms": 1.2,
+   "action": "section downbeat: branches"
+  },
+  {
+   "beat": 42,
+   "sfx": "pop",
+   "align": "attack",
+   "cue_s": 20.993,
+   "measured_s": 20.994,
+   "offset_ms": 0.8,
+   "action": "pin pill فرع إزكي"
+  },
+  {
+   "beat": 46,
+   "sfx": "thin",
+   "align": "peak",
+   "cue_s": 22.996,
+   "measured_s": 22.996,
+   "offset_ms": 0.3,
+   "action": "leaf closes into the badge"
+  },
+  {
+   "beat": 46,
+   "sfx": "sparkle",
+   "align": "attack",
+   "cue_s": 22.996,
+   "measured_s": 22.997,
+   "offset_ms": 1.1,
+   "action": "reaction: badge + logo"
+  },
+  {
+   "beat": 51,
+   "sfx": "pop",
+   "align": "attack",
+   "cue_s": 25.505,
+   "measured_s": 25.506,
+   "offset_ms": 0.9,
+   "action": "phone pill"
+  }
+ ],
+ "safe_bands_fail": [],
+ "palette": [
+  {
+   "frame": 7,
+   "checked_px": 57582,
+   "off_palette_frac": 0.0
+  },
+  {
+   "frame": 22,
+   "checked_px": 58777,
+   "off_palette_frac": 0.0
+  },
+  {
+   "frame": 37,
+   "checked_px": 69539,
+   "off_palette_frac": 0.0003
+  },
+  {
+   "frame": 52,
+   "checked_px": 69539,
+   "off_palette_frac": 0.0004
+  },
+  {
+   "frame": 67,
+   "checked_px": 67148,
+   "off_palette_frac": 0.0
+  },
+  {
+   "frame": 82,
+   "checked_px": 67148,
+   "off_palette_frac": 0.0
+  },
+  {
+   "frame": 97,
+   "checked_px": 54848,
+   "off_palette_frac": 0.0
+  },
+  {
+   "frame": 112,
+   "checked_px": 54848,
+   "off_palette_frac": 0.0
+  },
+  {
+   "frame": 127,
+   "checked_px": 62706,
+   "off_palette_frac": 0.0
+  },
+  {
+   "frame": 142,
+   "checked_px": 62706,
+   "off_palette_frac": 0.0
+  },
+  {
+   "frame": 157,
+   "checked_px": 56990,
+   "off_palette_frac": 0.0
+  },
+  {
+   "frame": 172,
+   "checked_px": 57391,
+   "off_palette_frac": 0.0
+  },
+  {
+   "frame": 187,
+   "checked_px": 48789,
+   "off_palette_frac": 0.0
+  },
+  {
+   "frame": 202,
+   "checked_px": 65910,
+   "off_palette_frac": 0.0
+  },
+  {
+   "frame": 217,
+   "checked_px": 56802,
+   "off_palette_frac": 0.0
+  },
+  {
+   "frame": 232,
+   "checked_px": 52455,
+   "off_palette_frac": 0.0
+  },
+  {
+   "frame": 247,
+   "checked_px": 69029,
+   "off_palette_frac": 0.0
+  },
+  {
+   "frame": 263,
+   "checked_px": 69029,
+   "off_palette_frac": 0.0
+  },
+  {
+   "frame": 277,
+   "checked_px": 61039,
+   "off_palette_frac": 0.0
+  },
+  {
+   "frame": 292,
+   "checked_px": 61039,
+   "off_palette_frac": 0.0
+  },
+  {
+   "frame": 307,
+   "checked_px": 49445,
+   "off_palette_frac": 0.0
+  },
+  {
+   "frame": 322,
+   "checked_px": 49445,
+   "off_palette_frac": 0.0
+  },
+  {
+   "frame": 337,
+   "checked_px": 48902,
+   "off_palette_frac": 0.0
+  },
+  {
+   "frame": 352,
+   "checked_px": 48902,
+   "off_palette_frac": 0.0
+  },
+  {
+   "frame": 367,
+   "checked_px": 48892,
+   "off_palette_frac": 0.0
+  },
+  {
+   "frame": 382,
+   "checked_px": 48490,
+   "off_palette_frac": 0.0
+  },
+  {
+   "frame": 397,
+   "checked_px": 48490,
+   "off_palette_frac": 0.0
+  },
+  {
+   "frame": 412,
+   "checked_px": 47477,
+   "off_palette_frac": 0.0
+  },
+  {
+   "frame": 427,
+   "checked_px": 65721,
+   "off_palette_frac": 0.0
+  },
+  {
+   "frame": 442,
+   "checked_px": 65721,
+   "off_palette_frac": 0.0
+  },
+  {
+   "frame": 457,
+   "checked_px": 65721,
+   "off_palette_frac": 0.0
+  },
+  {
+   "frame": 472,
+   "checked_px": 65721,
+   "off_palette_frac": 0.0
+  },
+  {
+   "frame": 487,
+   "checked_px": 65721,
+   "off_palette_frac": 0.0001
+  },
+  {
+   "frame": 502,
+   "checked_px": 65721,
+   "off_palette_frac": 0.0001
+  },
+  {
+   "frame": 517,
+   "checked_px": 73023,
+   "off_palette_frac": 0.0
+  },
+  {
+   "frame": 532,
+   "checked_px": 73023,
+   "off_palette_frac": 0.0
+  },
+  {
+   "frame": 547,
+   "checked_px": 62669,
+   "off_palette_frac": 0.0
+  },
+  {
+   "frame": 562,
+   "checked_px": 57896,
+   "off_palette_frac": 0.0
+  },
+  {
+   "frame": 577,
+   "checked_px": 53644,
+   "off_palette_frac": 0.0
+  },
+  {
+   "frame": 592,
+   "checked_px": 53644,
+   "off_palette_frac": 0.0
+  },
+  {
+   "frame": 607,
+   "checked_px": 76991,
+   "off_palette_frac": 0.0
+  },
+  {
+   "frame": 622,
+   "checked_px": 76991,
+   "off_palette_frac": 0.0
+  },
+  {
+   "frame": 637,
+   "checked_px": 76991,
+   "off_palette_frac": 0.0
+  },
+  {
+   "frame": 652,
+   "checked_px": 76991,
+   "off_palette_frac": 0.0
+  },
+  {
+   "frame": 667,
+   "checked_px": 90157,
+   "off_palette_frac": 0.0
+  },
+  {
+   "frame": 682,
+   "checked_px": 90157,
+   "off_palette_frac": 0.0
+  },
+  {
+   "frame": 697,
+   "checked_px": 90157,
+   "off_palette_frac": 0.0
+  },
+  {
+   "frame": 712,
+   "checked_px": 90157,
+   "off_palette_frac": 0.0
+  },
+  {
+   "frame": 727,
+   "checked_px": 90157,
+   "off_palette_frac": 0.0
+  },
+  {
+   "frame": 742,
+   "checked_px": 90157,
+   "off_palette_frac": 0.0
+  },
+  {
+   "frame": 757,
+   "checked_px": 90157,
+   "off_palette_frac": 0.0
+  },
+  {
+   "frame": 772,
+   "checked_px": 90157,
+   "off_palette_frac": 0.0
+  },
+  {
+   "frame": 787,
+   "checked_px": 90157,
+   "off_palette_frac": 0.0001
+  },
+  {
+   "frame": 802,
+   "checked_px": 90157,
+   "off_palette_frac": 0.0
+  },
+  {
+   "frame": 817,
+   "checked_px": 90157,
+   "off_palette_frac": 0.0
+  },
+  {
+   "frame": 832,
+   "checked_px": 90157,
+   "off_palette_frac": 0.0001
+  }
+ ],
+ "loudness": {
+  "I_LUFS": -14.1,
+  "TP_dBTP": -1.7,
+  "LRA_LU": 4.2
+ }
+}

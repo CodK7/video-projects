@@ -1,0 +1,100 @@
+{
+  "source": "https://www.instagram.com/ratio_om/",
+  "platform": "instagram",
+  "method": "playwright public page, logged out",
+  "capturedAt": "2026-10-27T16:02:43.730Z",
+  "bio": "25K Followers, 23 Following, 241 Posts - Ratio cafe (@ratio_om) on Instagram: \"Speciality coffee\nCoffee , friends , Art\n📍Qurum , beach one\n📍Khuwair , Investment \n📍Khoudh , SQU\n📍Hail , almuzn mall\n📍Minstry of transport\n📍PDO\n📍AOU\"",
+  "avatarBest": "logo.jpg",
+  "assets": [
+    {
+      "file": "logo.jpg",
+      "bytes": 2661,
+      "url": "https://scontent.cdninstagram.com/v/t51.2885-19/307151080_569258884888365_5543769903798084455_n.jpg",
+      "type": "avatar",
+      "sourceUrl": "https://www.instagram.com/ratio_om/",
+      "role": "profile picture (logo)"
+    },
+    {
+      "file": "posts/01-DeOb5jgIHYm-0.jpg",
+      "bytes": 1184935,
+      "url": "https://instagram.fepu1-1.fna.fbcdn.net/v/t51.82787-15/839691711_18115373357021108_1384616909971589558_n.jpg",
+      "type": "image",
+      "sourceUrl": "https://www.instagram.com/ratio_om/p/DeOb5jgIHYm/",
+      "alt": "Photo by Ratio cafe on October 08, 2026. May be an image of cinnamon roll, babka, sweet roll, buns, caramel and text.",
+      "srcsetWidth": 1881
+    },
+    {
+      "file": "posts/02-DeGlBZgoPzY-0.jpg",
+      "bytes": 3997813,
+      "url": "https://instagram.fepu1-1.fna.fbcdn.net/v/t51.82787-15/834962097_18115086023021108_4983896733071035908_n.jpg",
+      "type": "image",
+      "sourceUrl": "https://www.instagram.com/ratio_om/p/DeGlBZgoPzY/",
+      "alt": "Photo by Ratio cafe on October 05, 2026. May be an image of text.",
+      "srcsetWidth": 3277
+    },
+    {
+      "file": "posts/03-DeBcW3woZn4-0.jpg",
+      "bytes": 4220695,
+      "url": "https://instagram.fepu1-1.fna.fbcdn.net/v/t51.82787-15/832040969_18114884855021108_6040015544081916408_n.jpg",
+      "type": "image",
+      "sourceUrl": "https://www.instagram.com/ratio_om/p/DeBcW3woZn4/",
+      "alt": "Photo by Ratio cafe on October 02, 2026. May be an image of coffee cup, granola, juice, tea and text.",
+      "srcsetWidth": 3274
+    },
+    {
+      "file": "posts/04-Dd6wCk3iBDK-0.jpg",
+      "bytes": 2329879,
+      "url": "https://instagram.fepu1-1.fna.fbcdn.net/v/t51.82787-15/828598081_18114629654021108_8444690639617666910_n.jpg",
+      "type": "image",
+      "sourceUrl": "https://www.instagram.com/ratio_om/p/Dd6wCk3iBDK/",
+      "alt": "Photo by Ratio cafe on September 30, 2026. May be an image of coffee cup, cup, tea, teacup, saucer and text.",
+      "srcsetWidth": 3277
+    },
+    {
+      "file": "posts/05-Dd4lcFWIPQg-0.jpg",
+      "bytes": 4275592,
+      "url": "https://instagram.fepu1-1.fna.fbcdn.net/v/t51.82787-15/826395558_18114555896021108_2003664729267132447_n.jpg",
+      "type": "image",
+      "sourceUrl": "https://www.instagram.com/ratio_om/p/Dd4lcFWIPQg/",
+      "alt": "Photo by Ratio cafe on September 29, 2026. May be an image of poached egg, egg yolk, scotch egg, hollandaise and text.",
+      "srcsetWidth": 3274
+    },
+    {
+      "file": "posts/06-Ddw1zF2oupa-0.jpg",
+      "bytes": 4492618,
+      "url": "https://instagram.fepu1-1.fna.fbcdn.net/v/t51.82787-15/825276940_18114243920021108_1698636779927802351_n.jpg",
+      "type": "image",
+      "sourceUrl": "https://www.instagram.com/ratio_om/p/Ddw1zF2oupa/",
+      "alt": "Photo by Ratio cafe on September 27, 2026. May be an image of wind chime, grocery bag, clothes hanger, rack, poster and text.",
+      "srcsetWidth": 3277
+    },
+    {
+      "file": "posts/07-Ddmp7dboTGj-0.jpg",
+      "bytes": 3873392,
+      "url": "https://instagram.fepu1-1.fna.fbcdn.net/v/t51.82787-15/819061876_18113850779021108_558744023315163686_n.jpg",
+      "type": "image",
+      "sourceUrl": "https://www.instagram.com/ratio_om/p/Ddmp7dboTGj/",
+      "alt": "Photo by Ratio cafe on September 23, 2026. May be an image of dessert, smoothie, tea, juice and text.",
+      "srcsetWidth": 3274
+    },
+    {
+      "file": "posts/08-DdfMixXorFD-0.jpg",
+      "bytes": 4276399,
+      "url": "https://instagram.fepu1-1.fna.fbcdn.net/v/t51.82787-15/809201573_18113561528021108_2375989754607268776_n.jpg",
+      "type": "image",
+      "sourceUrl": "https://www.instagram.com/ratio_om/p/DdfMixXorFD/",
+      "alt": "Photo by Ratio cafe on September 20, 2026. May be an image of banana, granola, juice, yogurt, bowl, strawberry, smoothie and text.",
+      "srcsetWidth": 3274
+    },
+    {
+      "file": "posts/09-DdYaLsbokJw-0.jpg",
+      "bytes": 2194907,
+      "url": "https://instagram.fepu1-1.fna.fbcdn.net/v/t51.82787-15/814452996_18113289077021108_7675218741441759515_n.jpg",
+      "type": "image",
+      "sourceUrl": "https://www.instagram.com/ratio_om/p/DdYaLsbokJw/",
+      "alt": "Photo by Ratio cafe on September 17, 2026. May be an image of text.",
+      "srcsetWidth": 3274
+    }
+  ],
+  "note": "Reels (De8t1C_I6Cm, DdTH-grNFRP, DdN-cmCNS9M) exposed no media logged out; avatar CDN only serves 150x150 logged out (larger renditions 403)."
+}
